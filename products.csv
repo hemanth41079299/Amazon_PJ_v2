@@ -1,0 +1,2005 @@
+product_id,product_name,category,subcategory,brand,product_weight_kg,product_rating,is_prime_eligible
+PROD_000021,Samsung Galaxy S6 16GB Black,Electronics,Smartphones,Samsung,0.19,4.7,True
+PROD_000055,OnePlus OnePlus 2 16GB White,Electronics,Smartphones,OnePlus,0.2,4.1,True
+PROD_000039,Samsung Galaxy Note 5 64GB Black,Electronics,Smartphones,Samsung,0.17,3.3,True
+PROD_000085,Motorola Moto G (3rd Gen) 16GB Black,Electronics,Smartphones,Motorola,0.22,3.5,True
+PROD_001665,Alienware MacBook 4GB RAM Black,Electronics,Laptops,Alienware,1.39,3.6,No
+PROD_000031,Samsung Galaxy S6 Edge 64GB Black,Electronics,Smartphones,Samsung,0.16,3.7,False
+PROD_000048,Samsung Galaxy J7 16GB White,Electronics,Smartphones,Samsung,0.19,4.6,False
+PROD_000082,Xiaomi Redmi Note 4G 32GB White,Electronics,Smartphones,Xiaomi,0.22,3.4,True
+PROD_000037,Samsung Galaxy Note 5 16GB Black,Electronics,Smartphones,Samsung,0.22,3.8,True
+PROD_001693,Samsung Galaxy Tab 8GB RAM Black,Electronics,Tablets,Samsung,0.45,3.7,True
+PROD_000052,OnePlus OnePlus 2 16GB Black,Electronics,Smartphones,OnePlus,0.21,3.6,True
+PROD_000006,Apple iPhone 6 16GB Blue,Electronics,Smartphones,Apple,0.17,3.3,True
+PROD_001935,Garmin Watch Deluxe,Electronics,Smart Watch,Garmin,0.08,4.8,False
+PROD_001849,Audio-Technica Bluetooth Speaker Deluxe,Electronics,Audio,Audio-Technica,0.78,3.0,True
+PROD_000009,Apple iPhone 6 Plus 16GB Black,Electronics,Smartphones,Apple,0.17,3.6,True
+PROD_001640,MSI Aspire 4GB RAM Black,Electronics,Laptops,MSI,2.66,3.2,True
+PROD_001983,Samsung OLED TV,Electronics,TV & Entertainment,Samsung,25.87,3.9,False
+PROD_001733,OnePlus Galaxy Tab 4GB RAM Silver,Electronics,Tablets,OnePlus,0.53,4.3,False
+PROD_001736,OnePlus Mi Pad 4GB RAM Silver,Electronics,Tablets,OnePlus,0.65,3.5,True
+PROD_000042,Samsung Galaxy Note 5 16GB Blue,Electronics,Smartphones,Samsung,0.16,3.7,True
+PROD_001639,MSI Aspire 4GB RAM Silver,Electronics,Laptops,MSI,2.68,4.1,True
+PROD_000070,Xiaomi Redmi 2 16GB Black,Electronics,Smartphones,Xiaomi,0.2,4.2,True
+PROD_002001,LG QLED TV,Electronics,TV & Entertainment,LG,33.52,4.5,True
+PROD_000087,Motorola Moto G (3rd Gen) 16GB White,Electronics,Smartphones,Motorola,0.22,3.8,True
+PROD_000003,Apple iPhone 6 64GB Black,Electronics,Smartphones,Apple,0.22,4.6,True
+PROD_000028,Samsung Galaxy S6 32GB Blue,Electronics,Smartphones,Samsung,0.19,4.5,TRUE
+PROD_001723,Xiaomi Tab M10 8GB RAM Silver,Electronics,Tablets,Xiaomi,0.57,3.2,True
+PROD_000060,OnePlus OnePlus X 16GB White,Electronics,Smartphones,OnePlus,0.24,3.3,True
+PROD_001751,Realme Slate 4GB RAM Black,Electronics,Tablets,Realme,0.59,3.9,True
+PROD_001957,Noise Sports Watch Premium,Electronics,Smart Watch,Noise,0.03,4.2,False
+PROD_000027,Samsung Galaxy S6 16GB Blue,Electronics,Smartphones,Samsung,0.18,3.4,True
+PROD_000045,Samsung Galaxy J7 16GB Black,Electronics,Smartphones,Samsung,0.17,3.6,True
+PROD_001685,Apple Pad 4GB RAM Silver,Electronics,Tablets,Apple,0.56,3.3,True
+PROD_001949,Noise Watch Premium,Electronics,Smart Watch,Noise,0.07,4.3,True
+PROD_001660,Alienware Aspire 4GB RAM Silver,Electronics,Laptops,Alienware,1.99,3.3,False
+PROD_001820,OnePlus Neckband Premium,Electronics,Audio,OnePlus,0.42,3.5,False
+PROD_001808,Realme Gaming Headset,Electronics,Audio,Realme,0.15,3.3,False
+PROD_000102,Motorola Moto E (2nd Gen) 32GB Black,Electronics,Smartphones,Motorola,0.16,3.3,False
+PROD_000084,Xiaomi Redmi Note 4G 32GB Blue,Electronics,Smartphones,Xiaomi,0.19,4.2,True
+PROD_000057,OnePlus OnePlus 2 64GB White,Electronics,Smartphones,OnePlus,0.22,4.6,True
+PROD_001710,Lenovo Tab M10 8GB RAM Black,Electronics,Tablets,Lenovo,0.49,4.1,Yes
+PROD_001892,Samsung Tracker Premium,Electronics,Smart Watch,Samsung,0.06,3.5,True
+PROD_000053,OnePlus OnePlus 2 32GB Black,Electronics,Smartphones,OnePlus,0.2,4.6,True
+PROD_001671,Alienware Ultrabook 4GB RAM Black,Electronics,Laptops,Alienware,2.33,4.7,True
+PROD_001713,Lenovo Pad 8GB RAM Silver,Electronics,Tablets,Lenovo,0.32,3.7,True
+PROD_000091,Motorola Moto G (3rd Gen) 64GB Blue,Electronics,Smartphones,Motorola,0.22,3.4,True
+PROD_001922,Fitbit Watch,Electronics,Smart Watch,Fitbit,0.03,3.0,True
+PROD_000090,Motorola Moto G (3rd Gen) 32GB Blue,Electronics,Smartphones,Motorola,0.2,3.8,True
+PROD_000058,OnePlus OnePlus X 16GB Black,Electronics,Smartphones,OnePlus,0.16,3.7,True
+PROD_001612,Apple Pavilion 8GB RAM Silver,Electronics,Laptops,Apple,2.69,3.7,True
+PROD_000083,Xiaomi Redmi Note 4G 16GB Blue,Electronics,Smartphones,Xiaomi,0.15,4.1,False
+PROD_000036,Samsung Galaxy S6 Edge 16GB Gold,Electronics,Smartphones,Samsung,0.16,3.9,False
+PROD_001523,HP Inspiron 8GB RAM Silver,Electronics,Laptops,HP,1.79,4.0,False
+PROD_001603,Acer Gaming 8GB RAM Silver,Electronics,Laptops,Acer,2.27,4.6,True
+PROD_000104,Motorola Moto E (2nd Gen) 32GB White,Electronics,Smartphones,Motorola,0.23,3.8,1
+PROD_000025,Samsung Galaxy S6 32GB White,Electronics,Smartphones,Samsung,0.21,4.0,True
+PROD_000062,OnePlus OnePlus X 16GB Blue,Electronics,Smartphones,OnePlus,0.23,3.4,TRUE
+PROD_000020,Apple iPhone 5s 32GB White,Electronics,Smartphones,Apple,0.16,3.7,True
+PROD_000105,Motorola Moto E (2nd Gen) 64GB White,Electronics,Smartphones,Motorola,0.21,3.8,False
+PROD_000047,Samsung Galaxy J7 64GB Black,Electronics,Smartphones,Samsung,0.24,4.4,True
+PROD_001884,Apple Fitness Band Premium,Electronics,Smart Watch,Apple,0.04,4.3,True
+PROD_000046,Samsung Galaxy J7 32GB Black,Electronics,Smartphones,Samsung,0.24,3.8,False
+PROD_000054,OnePlus OnePlus 2 64GB Black,Electronics,Smartphones,OnePlus,0.21,4.2,No
+PROD_001760,JBL Neckband Premium,Electronics,Audio,JBL,0.22,3.9,True
+PROD_000061,OnePlus OnePlus X 32GB White,Electronics,Smartphones,OnePlus,0.19,3.6,True
+PROD_001908,Xiaomi Fitness Band Premium,Electronics,Smart Watch,Xiaomi,0.03,4.6,TRUE
+PROD_000016,Apple iPhone 6 Plus 32GB Blue,Electronics,Smartphones,Apple,0.18,3.6,True
+PROD_000034,Samsung Galaxy S6 Edge 16GB Blue,Electronics,Smartphones,Samsung,0.18,3.3,True
+PROD_000075,Xiaomi Redmi 2 64GB White,Electronics,Smartphones,Xiaomi,0.22,3.6,False
+PROD_000066,Xiaomi Mi 4i 64GB Black,Electronics,Smartphones,Xiaomi,0.19,4.2,True
+PROD_000051,Samsung Galaxy J7 32GB Blue,Electronics,Smartphones,Samsung,0.19,4.3,True
+PROD_000004,Apple iPhone 6 16GB White,Electronics,Smartphones,Apple,0.21,4.1,True
+PROD_000065,Xiaomi Mi 4i 32GB Black,Electronics,Smartphones,Xiaomi,0.16,4.5,True
+PROD_001691,Samsung Galaxy Tab 4GB RAM Silver,Electronics,Tablets,Samsung,0.65,4.8,True
+PROD_000093,Motorola Moto X Play 16GB Black,Electronics,Smartphones,Motorola,0.24,4.0,True
+PROD_001546,Dell MacBook 4GB RAM Silver,Electronics,Laptops,Dell,1.21,3.4,True
+PROD_000014,Apple iPhone 6 Plus 64GB White,Electronics,Smartphones,Apple,0.2,4.6,True
+PROD_001927,Fitbit Tracker,Electronics,Smart Watch,Fitbit,0.05,4.0,True
+PROD_001899,Xiaomi Watch Premium,Electronics,Smart Watch,Xiaomi,0.06,4.2,True
+PROD_000081,Xiaomi Redmi Note 4G 16GB White,Electronics,Smartphones,Xiaomi,0.19,4.1,True
+PROD_000063,OnePlus OnePlus X 32GB Blue,Electronics,Smartphones,OnePlus,0.18,3.8,True
+PROD_001701,Samsung Slate 8GB RAM Silver,Electronics,Tablets,Samsung,0.47,3.6,True
+PROD_001775,Sony Neckband Premium,Electronics,Audio,Sony,0.35,3.6,True
+PROD_000096,Motorola Moto X Play 32GB White,Electronics,Smartphones,Motorola,0.21,4.1,True
+PROD_000073,Xiaomi Redmi 2 16GB White,Electronics,Smartphones,Xiaomi,0.23,4.2,True
+PROD_001737,OnePlus Pad 4GB RAM Silver,Electronics,Tablets,OnePlus,0.58,3.6,True
+PROD_001975,Fire-Boltt Fitness Band Premium,Electronics,Smart Watch,Fire-Boltt,0.04,4.4,0
+PROD_000049,Samsung Galaxy J7 32GB White,Electronics,Smartphones,Samsung,0.18,3.9,True
+PROD_000080,Xiaomi Redmi Note 4G 64GB Black,Electronics,Smartphones,Xiaomi,0.19,4.1,True
+PROD_000029,Samsung Galaxy S6 Edge 16GB Black,Electronics,Smartphones,Samsung,0.17,3.8,True
+PROD_000032,Samsung Galaxy S6 Edge 16GB White,Electronics,Smartphones,Samsung,0.2,4.3,True
+PROD_001943,Garmin Sports Watch Premium,Electronics,Smart Watch,Garmin,0.07,4.2,True
+PROD_000056,OnePlus OnePlus 2 32GB White,Electronics,Smartphones,OnePlus,0.25,3.9,True
+PROD_000077,Xiaomi Redmi 2 32GB Blue,Electronics,Smartphones,Xiaomi,0.19,4.3,True
+PROD_000038,Samsung Galaxy Note 5 32GB Black,Electronics,Smartphones,Samsung,0.2,3.3,True
+PROD_000069,Xiaomi Mi 4i 64GB White,Electronics,Smartphones,Xiaomi,0.23,3.6,False
+PROD_000040,Samsung Galaxy Note 5 16GB White,Electronics,Smartphones,Samsung,0.15,4.0,True
+PROD_000095,Motorola Moto X Play 16GB White,Electronics,Smartphones,Motorola,0.16,3.7,FALSE
+PROD_000092,Motorola Moto G (3rd Gen) 16GB Gold,Electronics,Smartphones,Motorola,0.24,4.0,True
+PROD_000076,Xiaomi Redmi 2 16GB Blue,Electronics,Smartphones,Xiaomi,0.21,4.1,True
+PROD_000059,OnePlus OnePlus X 32GB Black,Electronics,Smartphones,OnePlus,0.2,3.8,True
+PROD_001692,Samsung Galaxy Tab 8GB RAM Silver,Electronics,Tablets,Samsung,0.43,4.8,No
+PROD_001652,Alienware Inspiron 4GB RAM Black,Electronics,Laptops,Alienware,1.62,4.6,True
+PROD_002002,LG Android TV,Electronics,TV & Entertainment,LG,26.43,4.0,TRUE
+PROD_000033,Samsung Galaxy S6 Edge 32GB White,Electronics,Smartphones,Samsung,0.25,3.6,True
+PROD_000005,Apple iPhone 6 32GB White,Electronics,Smartphones,Apple,0.2,3.8,True
+PROD_001839,Sennheiser TWS,Electronics,Audio,Sennheiser,0.75,3.7,True
+PROD_001887,Samsung Watch Premium,Electronics,Smart Watch,Samsung,0.06,3.7,True
+PROD_000035,Samsung Galaxy S6 Edge 32GB Blue,Electronics,Smartphones,Samsung,0.16,3.6,False
+PROD_000101,Motorola Moto E (2nd Gen) 16GB Black,Electronics,Smartphones,Motorola,0.22,3.3,True
+PROD_001614,Apple VivoBook 4GB RAM Silver,Electronics,Laptops,Apple,1.98,3.2,No
+PROD_000026,Samsung Galaxy S6 64GB White,Electronics,Smartphones,Samsung,0.21,4.2,False
+PROD_000008,Apple iPhone 6 16GB Gold,Electronics,Smartphones,Apple,0.2,3.2,False
+PROD_000098,Motorola Moto X Play 32GB Blue,Electronics,Smartphones,Motorola,0.23,3.3,True
+PROD_001585,ASUS Ultrabook 4GB RAM Black,Electronics,Laptops,ASUS,1.62,3.1,True
+PROD_000030,Samsung Galaxy S6 Edge 32GB Black,Electronics,Smartphones,Samsung,0.15,4.0,True
+PROD_000074,Xiaomi Redmi 2 32GB White,Electronics,Smartphones,Xiaomi,0.17,3.6,True
+PROD_000067,Xiaomi Mi 4i 16GB White,Electronics,Smartphones,Xiaomi,0.25,4.5,False
+PROD_000018,Apple iPhone 5s 32GB Black,Electronics,Smartphones,Apple,0.22,4.4,TRUE
+PROD_001581,ASUS Gaming 4GB RAM Black,Electronics,Laptops,ASUS,2.57,3.0,False
+PROD_000007,Apple iPhone 6 32GB Blue,Electronics,Smartphones,Apple,0.25,3.9,False
+PROD_001729,Xiaomi Slate 8GB RAM Silver,Electronics,Tablets,Xiaomi,0.33,4.5,True
+PROD_001719,Xiaomi iPad 4GB RAM Black,Electronics,Tablets,Xiaomi,0.57,3.3,True
+PROD_000068,Xiaomi Mi 4i 32GB White,Electronics,Smartphones,Xiaomi,0.15,3.7,True
+PROD_000050,Samsung Galaxy J7 16GB Blue,Electronics,Smartphones,Samsung,0.17,3.2,True
+PROD_000024,Samsung Galaxy S6 16GB White,Electronics,Smartphones,Samsung,0.2,4.0,True
+PROD_000011,Apple iPhone 6 Plus 64GB Black,Electronics,Smartphones,Apple,0.23,3.8,True
+PROD_000079,Xiaomi Redmi Note 4G 32GB Black,Electronics,Smartphones,Xiaomi,0.2,3.9,True
+PROD_001661,Alienware Aspire 4GB RAM Black,Electronics,Laptops,Alienware,1.76,4.7,0
+PROD_001846,Audio-Technica Headphones Premium,Electronics,Audio,Audio-Technica,0.64,4.1,True
+PROD_000002,Apple iPhone 6 32GB Black,Electronics,Smartphones,Apple,0.18,3.4,True
+PROD_000099,Motorola Moto X Play 16GB Gold,Electronics,Smartphones,Motorola,0.2,3.9,False
+PROD_000078,Xiaomi Redmi Note 4G 16GB Black,Electronics,Smartphones,Xiaomi,0.24,4.3,True
+PROD_000100,Motorola Moto X Play 32GB Gold,Electronics,Smartphones,Motorola,0.16,3.4,True
+PROD_000071,Xiaomi Redmi 2 32GB Black,Electronics,Smartphones,Xiaomi,0.2,3.7,True
+PROD_000012,Apple iPhone 6 Plus 16GB White,Electronics,Smartphones,Apple,0.15,4.5,True
+PROD_000064,Xiaomi Mi 4i 16GB Black,Electronics,Smartphones,Xiaomi,0.21,3.5,True
+PROD_000097,Motorola Moto X Play 16GB Blue,Electronics,Smartphones,Motorola,0.18,4.2,1
+PROD_000088,Motorola Moto G (3rd Gen) 32GB White,Electronics,Smartphones,Motorola,0.18,3.9,True
+PROD_000010,Apple iPhone 6 Plus 32GB Black,Electronics,Smartphones,Apple,0.23,3.5,True
+PROD_000041,Samsung Galaxy Note 5 32GB White,Electronics,Smartphones,Samsung,0.17,4.2,True
+PROD_000023,Samsung Galaxy S6 64GB Black,Electronics,Smartphones,Samsung,0.16,3.9,True
+PROD_000094,Motorola Moto X Play 32GB Black,Electronics,Smartphones,Motorola,0.24,3.8,1
+PROD_000017,Apple iPhone 5s 16GB Black,Electronics,Smartphones,Apple,0.17,3.2,True
+PROD_000086,Motorola Moto G (3rd Gen) 32GB Black,Electronics,Smartphones,Motorola,0.19,3.3,True
+PROD_000043,Samsung Galaxy Note 5 32GB Blue,Electronics,Smartphones,Samsung,0.24,3.6,True
+PROD_000022,Samsung Galaxy S6 32GB Black,Electronics,Smartphones,Samsung,0.17,3.6,True
+PROD_001835,Sennheiser Bluetooth Speaker Deluxe,Electronics,Audio,Sennheiser,0.05,3.4,True
+PROD_001817,OnePlus Bluetooth Speaker Premium,Electronics,Audio,OnePlus,0.29,4.6,True
+PROD_001755,JBL Headphones Premium,Electronics,Audio,JBL,0.56,3.7,True
+PROD_001524,HP Inspiron 8GB RAM Black,Electronics,Laptops,HP,2.6,3.9,True
+PROD_000019,Apple iPhone 5s 16GB White,Electronics,Smartphones,Apple,0.16,4.5,True
+PROD_000072,Xiaomi Redmi 2 64GB Black,Electronics,Smartphones,Xiaomi,0.19,3.3,True
+PROD_000089,Motorola Moto G (3rd Gen) 16GB Blue,Electronics,Smartphones,Motorola,0.24,3.3,True
+PROD_000013,Apple iPhone 6 Plus 32GB White,Electronics,Smartphones,Apple,0.24,4.3,True
+PROD_000044,Samsung Galaxy Note 5 16GB Gold,Electronics,Smartphones,Samsung,0.21,4.0,True
+PROD_001896,Samsung Fitness Band,Electronics,Smart Watch,Samsung,0.08,3.2,True
+PROD_000103,Motorola Moto E (2nd Gen) 16GB White,Electronics,Smartphones,Motorola,0.19,4.4,False
+PROD_000015,Apple iPhone 6 Plus 16GB Blue,Electronics,Smartphones,Apple,0.2,4.1,False
+PROD_000001,Apple iPhone 6 16GB Black,Electronics,Smartphones,Apple,0.21,3.9,True
+PROD_001782,Boat Earbuds Deluxe,Electronics,Audio,Boat,0.78,3.1,True
+PROD_001872,Skullcandy Gaming Headset,Electronics,Audio,Skullcandy,0.64,4.1,True
+PROD_001854,Audio-Technica TWS Premium,Electronics,Audio,Audio-Technica,0.17,3.1,True
+PROD_001781,Boat Earbuds Premium,Electronics,Audio,Boat,0.14,3.2,True
+PROD_000193,Motorola Moto G4 32GB White,Electronics,Smartphones,Motorola,0.16,3.5,True
+PROD_000136,Samsung Galaxy S7 Edge 16GB Blue,Electronics,Smartphones,Samsung,0.16,3.4,True
+PROD_000273,OnePlus OnePlus 5T 16GB White,Electronics,Smartphones,OnePlus,0.16,4.3,True
+PROD_001986,Samsung QLED TV,Electronics,TV & Entertainment,Samsung,44.26,3.7,True
+PROD_000216,Apple iPhone 8 64GB Black,Electronics,Smartphones,Apple,0.23,4.7,True
+PROD_001536,Dell ThinkPad 8GB RAM Silver,Electronics,Laptops,Dell,1.5,4.6,True
+PROD_000205,Motorola Moto G4 Plus 16GB Gold,Electronics,Smartphones,Motorola,0.21,3.7,True
+PROD_000163,OnePlus OnePlus 3T 16GB Black,Electronics,Smartphones,OnePlus,0.16,4.7,True
+PROD_001873,Skullcandy Gaming Headset Premium,Electronics,Audio,Skullcandy,0.57,4.1,True
+PROD_001680,Apple Tab M10 4GB RAM Silver,Electronics,Tablets,Apple,0.66,4.2,True
+PROD_001704,Lenovo iPad 8GB RAM Silver,Electronics,Tablets,Lenovo,0.52,4.3,True
+PROD_001605,Acer Ultrabook 4GB RAM Silver,Electronics,Laptops,Acer,1.2,3.4,True
+PROD_000274,OnePlus OnePlus 5T 32GB White,Electronics,Smartphones,OnePlus,0.18,4.1,False
+PROD_000141,Samsung Galaxy Note 7 32GB Black,Electronics,Smartphones,Samsung,0.18,3.7,True
+PROD_000250,Samsung Galaxy Note 8 16GB Black,Electronics,Smartphones,Samsung,0.16,4.6,True
+PROD_001672,Alienware Ultrabook 8GB RAM Silver,Electronics,Laptops,Alienware,1.46,4.8,True
+PROD_001582,ASUS Gaming 8GB RAM Silver,Electronics,Laptops,ASUS,2.02,3.8,False
+PROD_000302,Vivo V7+ 64GB White,Electronics,Smartphones,Vivo,0.21,3.6,No
+PROD_001750,Realme Slate 4GB RAM Silver,Electronics,Tablets,Realme,0.69,4.0,True
+PROD_000262,OnePlus OnePlus 5 16GB Black,Electronics,Smartphones,OnePlus,0.2,4.6,True
+PROD_001579,ASUS MacBook 4GB RAM Silver,Electronics,Laptops,ASUS,1.74,4.5,Yes
+PROD_000271,OnePlus OnePlus 5T 32GB Black,Electronics,Smartphones,OnePlus,0.18,4.1,False
+PROD_000297,Vivo V7+ 16GB Black,Electronics,Smartphones,Vivo,0.23,4.6,True
+PROD_000183,Xiaomi Redmi 3s 32GB Black,Electronics,Smartphones,Xiaomi,0.21,4.6,True
+PROD_000143,Samsung Galaxy Note 7 32GB White,Electronics,Smartphones,Samsung,0.15,4.5,True
+PROD_000322,Oppo A71 16GB White,Electronics,Smartphones,Oppo,0.2,3.6,True
+PROD_000207,Motorola Moto Z 32GB Black,Electronics,Smartphones,Motorola,0.19,4.2,True
+PROD_000263,OnePlus OnePlus 5 32GB Black,Electronics,Smartphones,OnePlus,0.25,3.3,False
+PROD_000132,Samsung Galaxy S7 Edge 16GB Black,Electronics,Smartphones,Samsung,0.2,4.4,True
+PROD_000160,OnePlus OnePlus 3 64GB White,Electronics,Smartphones,OnePlus,0.25,4.3,True
+PROD_000268,OnePlus OnePlus 5 16GB Blue,Electronics,Smartphones,OnePlus,0.17,4.5,False
+PROD_000309,Vivo Y69 32GB White,Electronics,Smartphones,Vivo,0.18,4.0,True
+PROD_000240,Samsung Galaxy S8 16GB White,Electronics,Smartphones,Samsung,0.16,4.2,True
+PROD_000164,OnePlus OnePlus 3T 32GB Black,Electronics,Smartphones,OnePlus,0.18,4.2,True
+PROD_000304,Vivo V7+ 32GB Blue,Electronics,Smartphones,Vivo,0.22,4.0,True
+PROD_000185,Xiaomi Redmi 3s 32GB White,Electronics,Smartphones,Xiaomi,0.24,4.4,True
+PROD_000298,Vivo V7+ 32GB Black,Electronics,Smartphones,Vivo,0.24,3.3,True
+PROD_000321,Oppo A71 32GB Black,Electronics,Smartphones,Oppo,0.18,4.4,True
+PROD_000253,Samsung Galaxy Note 8 32GB White,Electronics,Smartphones,Samsung,0.19,4.5,True
+PROD_000308,Vivo Y69 16GB White,Electronics,Smartphones,Vivo,0.15,3.4,True
+PROD_000140,Samsung Galaxy Note 7 16GB Black,Electronics,Smartphones,Samsung,0.2,3.7,False
+PROD_000259,Samsung Galaxy J7 Max 16GB Blue,Electronics,Smartphones,Samsung,0.16,4.5,True
+PROD_000307,Vivo Y69 64GB Black,Electronics,Smartphones,Vivo,0.2,4.3,No
+PROD_000167,OnePlus OnePlus 3T 64GB White,Electronics,Smartphones,OnePlus,0.24,3.5,True
+PROD_000213,Motorola Moto Z 16GB Gold,Electronics,Smartphones,Motorola,0.24,4.3,True
+PROD_001923,Fitbit Watch Premium,Electronics,Smart Watch,Fitbit,0.06,4.8,True
+PROD_000319,Oppo F5 64GB Blue,Electronics,Smartphones,Oppo,0.16,3.8,True
+PROD_000203,Motorola Moto G4 Plus 32GB Blue,Electronics,Smartphones,Motorola,0.25,4.5,False
+PROD_000245,Samsung Galaxy S8+ 32GB Black,Electronics,Smartphones,Samsung,0.23,3.8,True
+PROD_000120,Apple iPhone 7 Plus 16GB Blue,Electronics,Smartphones,Apple,0.23,3.9,False
+PROD_001980,Samsung 4K TV,Electronics,TV & Entertainment,Samsung,41.77,4.4,True
+PROD_000196,Motorola Moto G4 16GB Gold,Electronics,Smartphones,Motorola,0.16,3.8,True
+PROD_000127,Samsung Galaxy S7 32GB Black,Electronics,Smartphones,Samsung,0.2,3.9,True
+PROD_000265,OnePlus OnePlus 5 16GB White,Electronics,Smartphones,OnePlus,0.24,4.3,True
+PROD_000176,Xiaomi Mi 5 16GB Black,Electronics,Smartphones,Xiaomi,0.23,3.4,True
+PROD_001965,Fire-Boltt Band,Electronics,Smart Watch,Fire-Boltt,0.05,3.7,True
+PROD_000278,Xiaomi Redmi 4A 16GB White,Electronics,Smartphones,Xiaomi,0.21,4.1,True
+PROD_001542,Dell Pavilion 8GB RAM Silver,Electronics,Laptops,Dell,2.04,4.2,True
+PROD_001676,Apple iPad 8GB RAM Black,Electronics,Tablets,Apple,0.54,3.2,True
+PROD_000226,Apple iPhone 8 Plus 64GB White,Electronics,Smartphones,Apple,0.17,3.2,True
+PROD_000188,Xiaomi Redmi 3s 64GB Blue,Electronics,Smartphones,Xiaomi,0.17,3.4,TRUE
+PROD_001765,JBL Gaming Headset Premium,Electronics,Audio,JBL,0.68,3.8,True
+PROD_001731,OnePlus iPad 4GB RAM Black,Electronics,Tablets,OnePlus,0.42,3.6,True
+PROD_001871,Skullcandy TWS Deluxe,Electronics,Audio,Skullcandy,0.23,3.8,True
+PROD_000279,Xiaomi Redmi 4A 32GB White,Electronics,Smartphones,Xiaomi,0.23,3.8,True
+PROD_000229,Apple iPhone 8 Plus 64GB Blue,Electronics,Smartphones,Apple,0.2,4.2,True
+PROD_000170,OnePlus OnePlus 3T 64GB Blue,Electronics,Smartphones,OnePlus,0.22,4.0,True
+PROD_000241,Samsung Galaxy S8 32GB White,Electronics,Smartphones,Samsung,0.16,3.7,True
+PROD_000306,Vivo Y69 32GB Black,Electronics,Smartphones,Vivo,0.22,3.9,True
+PROD_000161,OnePlus OnePlus 3 16GB Blue,Electronics,Smartphones,OnePlus,0.2,4.3,True
+PROD_000182,Xiaomi Redmi 3s 16GB Black,Electronics,Smartphones,Xiaomi,0.18,3.5,True
+PROD_000317,Oppo F5 16GB Blue,Electronics,Smartphones,Oppo,0.19,4.1,True
+PROD_000113,Apple iPhone 7 16GB Gold,Electronics,Smartphones,Apple,0.22,4.6,False
+PROD_000326,Oppo A71 32GB Blue,Electronics,Smartphones,Oppo,0.2,4.5,True
+PROD_000314,Oppo F5 16GB White,Electronics,Smartphones,Oppo,0.21,4.1,True
+PROD_000261,Samsung Galaxy J7 Max 64GB Blue,Electronics,Smartphones,Samsung,0.22,4.0,True
+PROD_000142,Samsung Galaxy Note 7 16GB White,Electronics,Smartphones,Samsung,0.22,4.0,True
+PROD_000235,Apple iPhone X 32GB Blue,Electronics,Smartphones,Apple,0.16,4.2,True
+PROD_000236,Apple iPhone X 64GB Blue,Electronics,Smartphones,Apple,0.25,4.0,True
+PROD_000119,Apple iPhone 7 Plus 64GB White,Electronics,Smartphones,Apple,0.24,4.0,Yes
+PROD_000173,Xiaomi Redmi Note 3 64GB Black,Electronics,Smartphones,Xiaomi,0.19,4.0,True
+PROD_001724,Xiaomi Tab M10 8GB RAM Black,Electronics,Tablets,Xiaomi,0.56,4.6,True
+PROD_000122,Apple iPhone SE 16GB Black,Electronics,Smartphones,Apple,0.19,3.6,True
+PROD_001787,Boat Bluetooth Speaker Premium,Electronics,Audio,Boat,0.52,4.3,False
+PROD_000177,Xiaomi Mi 5 32GB Black,Electronics,Smartphones,Xiaomi,0.22,3.3,True
+PROD_000212,Motorola Moto Z 32GB Blue,Electronics,Smartphones,Motorola,0.19,4.0,True
+PROD_000260,Samsung Galaxy J7 Max 32GB Blue,Electronics,Smartphones,Samsung,0.24,4.6,False
+PROD_000267,OnePlus OnePlus 5 64GB White,Electronics,Smartphones,OnePlus,0.17,4.6,True
+PROD_000222,Apple iPhone 8 Plus 16GB Black,Electronics,Smartphones,Apple,0.15,3.4,True
+PROD_001766,Sony Earbuds,Electronics,Audio,Sony,0.15,4.2,False
+PROD_000276,Xiaomi Redmi 4A 32GB Black,Electronics,Smartphones,Xiaomi,0.22,3.9,True
+PROD_000324,Oppo A71 64GB White,Electronics,Smartphones,Oppo,0.17,4.1,Yes
+PROD_000171,Xiaomi Redmi Note 3 16GB Black,Electronics,Smartphones,Xiaomi,0.2,4.3,False
+PROD_000270,OnePlus OnePlus 5T 16GB Black,Electronics,Smartphones,OnePlus,0.23,4.4,True
+PROD_000335,Oppo F3 Plus 32GB Blue,Electronics,Smartphones,Oppo,0.19,4.5,True
+PROD_001761,JBL Neckband Deluxe,Electronics,Audio,JBL,0.1,4.1,0
+PROD_000137,Samsung Galaxy S7 Edge 32GB Blue,Electronics,Smartphones,Samsung,0.16,4.2,True
+PROD_002000,LG OLED TV Premium,Electronics,TV & Entertainment,LG,21.84,4.0,True
+PROD_000145,Samsung Galaxy Note 7 16GB Blue,Electronics,Smartphones,Samsung,0.23,4.0,True
+PROD_000181,Xiaomi Mi 5 64GB White,Electronics,Smartphones,Xiaomi,0.21,4.2,True
+PROD_000221,Apple iPhone 8 32GB Blue,Electronics,Smartphones,Apple,0.22,3.5,False
+PROD_000327,Oppo A71 64GB Blue,Electronics,Smartphones,Oppo,0.24,3.5,True
+PROD_000318,Oppo F5 32GB Blue,Electronics,Smartphones,Oppo,0.2,3.8,True
+PROD_001567,Lenovo Ultrabook 8GB RAM Silver,Electronics,Laptops,Lenovo,1.29,4.2,False
+PROD_000130,Samsung Galaxy S7 32GB White,Electronics,Smartphones,Samsung,0.21,4.4,False
+PROD_000220,Apple iPhone 8 16GB Blue,Electronics,Smartphones,Apple,0.24,4.5,True
+PROD_000172,Xiaomi Redmi Note 3 32GB Black,Electronics,Smartphones,Xiaomi,0.2,3.9,True
+PROD_000116,Apple iPhone 7 Plus 64GB Black,Electronics,Smartphones,Apple,0.15,3.6,True
+PROD_000157,OnePlus OnePlus 3 64GB Black,Electronics,Smartphones,OnePlus,0.21,4.6,True
+PROD_000312,Oppo F5 16GB Black,Electronics,Smartphones,Oppo,0.22,4.4,True
+PROD_001538,Dell Inspiron 4GB RAM Black,Electronics,Laptops,Dell,2.37,4.0,True
+PROD_001900,Xiaomi Watch Deluxe,Electronics,Smart Watch,Xiaomi,0.08,3.5,True
+PROD_001600,Acer MacBook 4GB RAM Black,Electronics,Laptops,Acer,2.06,4.7,False
+PROD_000168,OnePlus OnePlus 3T 16GB Blue,Electronics,Smartphones,OnePlus,0.21,4.5,True
+PROD_000218,Apple iPhone 8 32GB White,Electronics,Smartphones,Apple,0.21,3.6,True
+PROD_000150,Samsung Galaxy J7 Prime 16GB White,Electronics,Smartphones,Samsung,0.22,4.4,True
+PROD_000146,Samsung Galaxy Note 7 32GB Blue,Electronics,Smartphones,Samsung,0.16,3.4,True
+PROD_000257,Samsung Galaxy J7 Max 32GB White,Electronics,Smartphones,Samsung,0.22,3.4,True
+PROD_001948,Noise Watch,Electronics,Smart Watch,Noise,0.06,3.3,True
+PROD_001759,JBL Neckband,Electronics,Audio,JBL,0.23,3.7,True
+PROD_000144,Samsung Galaxy Note 7 64GB White,Electronics,Smartphones,Samsung,0.25,4.0,False
+PROD_000244,Samsung Galaxy S8+ 16GB Black,Electronics,Smartphones,Samsung,0.24,4.4,No
+PROD_001930,Fitbit Sports Watch Premium,Electronics,Smart Watch,Fitbit,0.06,3.4,True
+PROD_001806,Realme TWS,Electronics,Audio,Realme,0.78,3.5,True
+PROD_000249,Samsung Galaxy S8+ 32GB Blue,Electronics,Smartphones,Samsung,0.15,3.2,False
+PROD_001687,Apple Slate 8GB RAM Silver,Electronics,Tablets,Apple,0.63,4.5,True
+PROD_000162,OnePlus OnePlus 3 32GB Blue,Electronics,Smartphones,OnePlus,0.2,4.6,True
+PROD_000169,OnePlus OnePlus 3T 32GB Blue,Electronics,Smartphones,OnePlus,0.17,3.4,True
+PROD_000264,OnePlus OnePlus 5 64GB Black,Electronics,Smartphones,OnePlus,0.24,4.1,True
+PROD_000316,Oppo F5 64GB White,Electronics,Smartphones,Oppo,0.2,4.5,TRUE
+PROD_000313,Oppo F5 32GB Black,Electronics,Smartphones,Oppo,0.2,4.1,True
+PROD_000266,OnePlus OnePlus 5 32GB White,Electronics,Smartphones,OnePlus,0.17,3.4,True
+PROD_000288,Xiaomi Redmi Note 4 32GB White,Electronics,Smartphones,Xiaomi,0.23,4.5,True
+PROD_000251,Samsung Galaxy Note 8 32GB Black,Electronics,Smartphones,Samsung,0.21,4.7,False
+PROD_000281,Xiaomi Mi A1 16GB Black,Electronics,Smartphones,Xiaomi,0.2,4.4,True
+PROD_000138,Samsung Galaxy S7 Edge 16GB Gold,Electronics,Smartphones,Samsung,0.24,3.9,True
+PROD_000201,Motorola Moto G4 Plus 32GB White,Electronics,Smartphones,Motorola,0.16,3.7,Yes
+PROD_001698,Samsung Pad 4GB RAM Black,Electronics,Tablets,Samsung,0.46,3.6,True
+PROD_000247,Samsung Galaxy S8+ 32GB White,Electronics,Smartphones,Samsung,0.19,4.3,True
+PROD_000300,Vivo V7+ 16GB White,Electronics,Smartphones,Vivo,0.23,3.3,True
+PROD_000175,Xiaomi Redmi Note 3 32GB White,Electronics,Smartphones,Xiaomi,0.22,3.5,FALSE
+PROD_000310,Vivo Y69 16GB Blue,Electronics,Smartphones,Vivo,0.19,3.5,True
+PROD_001562,Lenovo MacBook 4GB RAM Black,Electronics,Laptops,Lenovo,2.7,4.4,No
+PROD_001596,Acer VivoBook 4GB RAM Silver,Electronics,Laptops,Acer,2.01,3.6,False
+PROD_001599,Acer MacBook 4GB RAM Silver,Electronics,Laptops,Acer,1.81,3.6,True
+PROD_000301,Vivo V7+ 32GB White,Electronics,Smartphones,Vivo,0.16,4.5,True
+PROD_000238,Samsung Galaxy S8 16GB Black,Electronics,Smartphones,Samsung,0.24,4.5,TRUE
+PROD_000123,Apple iPhone SE 32GB Black,Electronics,Smartphones,Apple,0.23,4.7,No
+PROD_000209,Motorola Moto Z 32GB White,Electronics,Smartphones,Motorola,0.15,3.5,True
+PROD_000202,Motorola Moto G4 Plus 16GB Blue,Electronics,Smartphones,Motorola,0.18,4.5,True
+PROD_001746,Realme Tab M10 4GB RAM Black,Electronics,Tablets,Realme,0.62,4.8,True
+PROD_000124,Apple iPhone SE 16GB White,Electronics,Smartphones,Apple,0.23,4.6,True
+PROD_000109,Apple iPhone 7 16GB White,Electronics,Smartphones,Apple,0.23,4.7,True
+PROD_000155,OnePlus OnePlus 3 16GB Black,Electronics,Smartphones,OnePlus,0.23,3.3,True
+PROD_001830,Sennheiser Headphones,Electronics,Audio,Sennheiser,0.35,4.4,False
+PROD_000291,Vivo V7 16GB White,Electronics,Smartphones,Vivo,0.17,3.4,True
+PROD_001570,ASUS Inspiron 4GB RAM Black,Electronics,Laptops,ASUS,1.4,4.7,True
+PROD_000230,Apple iPhone X 16GB Black,Electronics,Smartphones,Apple,0.25,3.2,True
+PROD_000189,Xiaomi Redmi 3s 16GB Gold,Electronics,Smartphones,Xiaomi,0.18,3.7,True
+PROD_001569,ASUS Inspiron 4GB RAM Silver,Electronics,Laptops,ASUS,2.75,3.4,False
+PROD_000156,OnePlus OnePlus 3 32GB Black,Electronics,Smartphones,OnePlus,0.15,4.2,False
+PROD_001683,Apple Mi Pad 8GB RAM Silver,Electronics,Tablets,Apple,0.4,4.5,True
+PROD_000117,Apple iPhone 7 Plus 16GB White,Electronics,Smartphones,Apple,0.18,3.4,True
+PROD_000258,Samsung Galaxy J7 Max 64GB White,Electronics,Smartphones,Samsung,0.17,4.0,True
+PROD_000239,Samsung Galaxy S8 32GB Black,Electronics,Smartphones,Samsung,0.15,4.1,True
+PROD_000275,Xiaomi Redmi 4A 16GB Black,Electronics,Smartphones,Xiaomi,0.23,4.6,True
+PROD_000295,Vivo V7 32GB Blue,Electronics,Smartphones,Vivo,0.24,4.3,True
+PROD_001573,ASUS Pavilion 4GB RAM Silver,Electronics,Laptops,ASUS,1.39,3.2,False
+PROD_000151,Samsung Galaxy J7 Prime 32GB White,Electronics,Smartphones,Samsung,0.2,4.1,True
+PROD_000184,Xiaomi Redmi 3s 16GB White,Electronics,Smartphones,Xiaomi,0.18,4.3,True
+PROD_000165,OnePlus OnePlus 3T 16GB White,Electronics,Smartphones,OnePlus,0.2,3.8,True
+PROD_001564,Lenovo Gaming 4GB RAM Silver,Electronics,Laptops,Lenovo,2.8,3.3,True
+PROD_001717,Lenovo Slate 8GB RAM Black,Electronics,Tablets,Lenovo,0.48,4.7,TRUE
+PROD_001677,Apple Galaxy Tab 4GB RAM Silver,Electronics,Tablets,Apple,0.34,3.8,True
+PROD_000108,Apple iPhone 7 64GB Black,Electronics,Smartphones,Apple,0.2,3.3,True
+PROD_000283,Xiaomi Mi A1 16GB White,Electronics,Smartphones,Xiaomi,0.25,3.2,True
+PROD_000191,Motorola Moto G4 32GB Black,Electronics,Smartphones,Motorola,0.2,4.6,True
+PROD_000296,Vivo V7 64GB Blue,Electronics,Smartphones,Vivo,0.16,4.1,True
+PROD_000330,Oppo F3 Plus 64GB Black,Electronics,Smartphones,Oppo,0.16,4.7,False
+PROD_001619,Apple MacBook 8GB RAM Silver,Electronics,Laptops,Apple,2.42,3.8,True
+PROD_000114,Apple iPhone 7 Plus 16GB Black,Electronics,Smartphones,Apple,0.17,4.2,True
+PROD_000115,Apple iPhone 7 Plus 32GB Black,Electronics,Smartphones,Apple,0.18,3.7,True
+PROD_000125,Apple iPhone SE 32GB White,Electronics,Smartphones,Apple,0.2,3.4,False
+PROD_000158,OnePlus OnePlus 3 16GB White,Electronics,Smartphones,OnePlus,0.2,4.3,True
+PROD_000225,Apple iPhone 8 Plus 32GB White,Electronics,Smartphones,Apple,0.2,4.2,False
+PROD_000147,Samsung Galaxy J7 Prime 16GB Black,Electronics,Smartphones,Samsung,0.19,4.0,True
+PROD_000246,Samsung Galaxy S8+ 16GB White,Electronics,Smartphones,Samsung,0.24,4.7,True
+PROD_000128,Samsung Galaxy S7 64GB Black,Electronics,Smartphones,Samsung,0.23,4.7,True
+PROD_000256,Samsung Galaxy J7 Max 16GB White,Electronics,Smartphones,Samsung,0.25,3.5,True
+PROD_000294,Vivo V7 16GB Blue,Electronics,Smartphones,Vivo,0.22,4.2,True
+PROD_001529,HP MacBook 4GB RAM Silver,Electronics,Laptops,HP,2.17,3.1,True
+PROD_000248,Samsung Galaxy S8+ 16GB Blue,Electronics,Smartphones,Samsung,0.19,3.6,True
+PROD_000233,Apple iPhone X 32GB White,Electronics,Smartphones,Apple,0.21,4.3,1
+PROD_000194,Motorola Moto G4 16GB Blue,Electronics,Smartphones,Motorola,0.24,3.7,True
+PROD_000328,Oppo F3 Plus 16GB Black,Electronics,Smartphones,Oppo,0.24,3.3,True
+PROD_000254,Samsung Galaxy J7 Max 16GB Black,Electronics,Smartphones,Samsung,0.17,3.5,True
+PROD_000255,Samsung Galaxy J7 Max 32GB Black,Electronics,Smartphones,Samsung,0.16,4.7,False
+PROD_001728,Xiaomi Slate 4GB RAM Silver,Electronics,Tablets,Xiaomi,0.49,4.2,True
+PROD_001778,Sony Gaming Headset,Electronics,Audio,Sony,0.25,4.4,True
+PROD_000292,Vivo V7 32GB White,Electronics,Smartphones,Vivo,0.21,3.8,False
+PROD_000287,Xiaomi Redmi Note 4 16GB White,Electronics,Smartphones,Xiaomi,0.25,3.5,False
+PROD_000289,Vivo V7 16GB Black,Electronics,Smartphones,Vivo,0.25,3.5,True
+PROD_000186,Xiaomi Redmi 3s 16GB Blue,Electronics,Smartphones,Xiaomi,0.23,3.8,True
+PROD_000232,Apple iPhone X 16GB White,Electronics,Smartphones,Apple,0.2,3.3,FALSE
+PROD_000154,Samsung Galaxy J7 Prime 16GB Gold,Electronics,Smartphones,Samsung,0.17,3.4,True
+PROD_000197,Motorola Moto G4 32GB Gold,Electronics,Smartphones,Motorola,0.2,4.1,True
+PROD_000215,Apple iPhone 8 32GB Black,Electronics,Smartphones,Apple,0.2,4.2,TRUE
+PROD_001826,OnePlus Gaming Headset Premium,Electronics,Audio,OnePlus,0.35,4.6,True
+PROD_000284,Xiaomi Mi A1 32GB White,Electronics,Smartphones,Xiaomi,0.24,4.6,True
+PROD_000106,Apple iPhone 7 16GB Black,Electronics,Smartphones,Apple,0.21,4.3,True
+PROD_000280,Xiaomi Redmi 4A 64GB White,Electronics,Smartphones,Xiaomi,0.15,3.4,True
+PROD_000174,Xiaomi Redmi Note 3 16GB White,Electronics,Smartphones,Xiaomi,0.2,3.8,True
+PROD_000153,Samsung Galaxy J7 Prime 32GB Blue,Electronics,Smartphones,Samsung,0.21,3.7,False
+PROD_000204,Motorola Moto G4 Plus 64GB Blue,Electronics,Smartphones,Motorola,0.21,3.6,True
+PROD_000149,Samsung Galaxy J7 Prime 64GB Black,Electronics,Smartphones,Samsung,0.18,3.4,No
+PROD_000243,Samsung Galaxy S8 32GB Blue,Electronics,Smartphones,Samsung,0.17,3.2,FALSE
+PROD_000269,OnePlus OnePlus 5 32GB Blue,Electronics,Smartphones,OnePlus,0.24,3.2,True
+PROD_000148,Samsung Galaxy J7 Prime 32GB Black,Electronics,Smartphones,Samsung,0.19,3.2,True
+PROD_001851,Audio-Technica Neckband Premium,Electronics,Audio,Audio-Technica,0.19,4.4,True
+PROD_000199,Motorola Moto G4 Plus 32GB Black,Electronics,Smartphones,Motorola,0.21,3.6,True
+PROD_000231,Apple iPhone X 32GB Black,Electronics,Smartphones,Apple,0.23,4.6,True
+PROD_000107,Apple iPhone 7 32GB Black,Electronics,Smartphones,Apple,0.22,4.2,Yes
+PROD_000159,OnePlus OnePlus 3 32GB White,Electronics,Smartphones,OnePlus,0.2,3.9,True
+PROD_000290,Vivo V7 32GB Black,Electronics,Smartphones,Vivo,0.21,4.1,True
+PROD_001636,MSI VivoBook 4GB RAM Black,Electronics,Laptops,MSI,1.62,3.4,True
+PROD_001571,ASUS Inspiron 8GB RAM Silver,Electronics,Laptops,ASUS,2.02,4.7,False
+PROD_000180,Xiaomi Mi 5 32GB White,Electronics,Smartphones,Xiaomi,0.16,3.5,True
+PROD_000299,Vivo V7+ 64GB Black,Electronics,Smartphones,Vivo,0.18,4.7,True
+PROD_000110,Apple iPhone 7 32GB White,Electronics,Smartphones,Apple,0.15,4.6,False
+PROD_001998,LG 4K TV Premium,Electronics,TV & Entertainment,LG,38.27,4.1,Yes
+PROD_001534,HP Ultrabook 4GB RAM Black,Electronics,Laptops,HP,2.18,3.5,True
+PROD_000303,Vivo V7+ 16GB Blue,Electronics,Smartphones,Vivo,0.21,4.4,True
+PROD_001772,Sony Bluetooth Speaker,Electronics,Audio,Sony,0.72,4.0,True
+PROD_001997,LG 4K TV,Electronics,TV & Entertainment,LG,24.86,4.1,Yes
+PROD_001916,Amazfit Tracker Deluxe,Electronics,Smart Watch,Amazfit,0.07,4.0,True
+PROD_000152,Samsung Galaxy J7 Prime 16GB Blue,Electronics,Smartphones,Samsung,0.16,3.6,True
+PROD_001882,Apple Sports Watch Premium,Electronics,Smart Watch,Apple,0.07,4.0,True
+PROD_001914,Amazfit Tracker,Electronics,Smart Watch,Amazfit,0.04,3.4,True
+PROD_001947,Garmin Fitness Band Deluxe,Electronics,Smart Watch,Garmin,0.05,3.5,Yes
+PROD_000139,Samsung Galaxy S7 Edge 32GB Gold,Electronics,Smartphones,Samsung,0.17,3.3,True
+PROD_000219,Apple iPhone 8 64GB White,Electronics,Smartphones,Apple,0.23,3.5,True
+PROD_000329,Oppo F3 Plus 32GB Black,Electronics,Smartphones,Oppo,0.24,3.7,True
+PROD_000293,Vivo V7 64GB White,Electronics,Smartphones,Vivo,0.2,4.2,True
+PROD_000332,Oppo F3 Plus 32GB White,Electronics,Smartphones,Oppo,0.2,3.9,True
+PROD_000178,Xiaomi Mi 5 64GB Black,Electronics,Smartphones,Xiaomi,0.24,3.7,True
+PROD_000166,OnePlus OnePlus 3T 32GB White,Electronics,Smartphones,OnePlus,0.23,4.6,True
+PROD_000320,Oppo A71 16GB Black,Electronics,Smartphones,Oppo,0.19,4.7,True
+PROD_000200,Motorola Moto G4 Plus 16GB White,Electronics,Smartphones,Motorola,0.2,3.9,True
+PROD_000272,OnePlus OnePlus 5T 64GB Black,Electronics,Smartphones,OnePlus,0.18,4.2,True
+PROD_000285,Xiaomi Redmi Note 4 16GB Black,Electronics,Smartphones,Xiaomi,0.24,3.5,True
+PROD_000190,Motorola Moto G4 16GB Black,Electronics,Smartphones,Motorola,0.23,3.2,True
+PROD_000214,Apple iPhone 8 16GB Black,Electronics,Smartphones,Apple,0.23,3.8,True
+PROD_000224,Apple iPhone 8 Plus 16GB White,Electronics,Smartphones,Apple,0.19,4.3,True
+PROD_000118,Apple iPhone 7 Plus 32GB White,Electronics,Smartphones,Apple,0.19,4.1,False
+PROD_000282,Xiaomi Mi A1 32GB Black,Electronics,Smartphones,Xiaomi,0.23,3.5,True
+PROD_000315,Oppo F5 32GB White,Electronics,Smartphones,Oppo,0.25,3.6,Yes
+PROD_000242,Samsung Galaxy S8 16GB Blue,Electronics,Smartphones,Samsung,0.18,4.1,False
+PROD_000126,Samsung Galaxy S7 16GB Black,Electronics,Smartphones,Samsung,0.23,3.3,True
+PROD_000237,Apple iPhone X 16GB Gold,Electronics,Smartphones,Apple,0.16,4.3,True
+PROD_000323,Oppo A71 32GB White,Electronics,Smartphones,Oppo,0.2,3.7,True
+PROD_001763,JBL TWS Premium,Electronics,Audio,JBL,0.47,3.2,True
+PROD_000223,Apple iPhone 8 Plus 32GB Black,Electronics,Smartphones,Apple,0.21,3.6,True
+PROD_000286,Xiaomi Redmi Note 4 32GB Black,Electronics,Smartphones,Xiaomi,0.22,3.8,False
+PROD_001843,Audio-Technica Earbuds,Electronics,Audio,Audio-Technica,0.12,4.6,True
+PROD_001560,Lenovo Aspire 8GB RAM Silver,Electronics,Laptops,Lenovo,2.49,3.3,1
+PROD_000217,Apple iPhone 8 16GB White,Electronics,Smartphones,Apple,0.18,3.2,False
+PROD_000198,Motorola Moto G4 Plus 16GB Black,Electronics,Smartphones,Motorola,0.2,4.1,True
+PROD_000331,Oppo F3 Plus 16GB White,Electronics,Smartphones,Oppo,0.25,4.2,False
+PROD_000129,Samsung Galaxy S7 16GB White,Electronics,Smartphones,Samsung,0.21,3.9,True
+PROD_000234,Apple iPhone X 16GB Blue,Electronics,Smartphones,Apple,0.25,4.6,True
+PROD_000206,Motorola Moto Z 16GB Black,Electronics,Smartphones,Motorola,0.17,4.3,False
+PROD_000277,Xiaomi Redmi 4A 64GB Black,Electronics,Smartphones,Xiaomi,0.24,4.7,TRUE
+PROD_000121,Apple iPhone 7 Plus 32GB Blue,Electronics,Smartphones,Apple,0.22,3.8,True
+PROD_000252,Samsung Galaxy Note 8 16GB White,Electronics,Smartphones,Samsung,0.24,4.7,True
+PROD_000210,Motorola Moto Z 64GB White,Electronics,Smartphones,Motorola,0.24,4.4,True
+PROD_000131,Samsung Galaxy S7 64GB White,Electronics,Smartphones,Samsung,0.25,4.1,True
+PROD_000305,Vivo Y69 16GB Black,Electronics,Smartphones,Vivo,0.17,3.9,True
+PROD_000179,Xiaomi Mi 5 16GB White,Electronics,Smartphones,Xiaomi,0.23,3.4,True
+PROD_000227,Apple iPhone 8 Plus 16GB Blue,Electronics,Smartphones,Apple,0.16,3.9,True
+PROD_001768,Sony Earbuds Deluxe,Electronics,Audio,Sony,0.64,3.5,True
+PROD_001545,Dell Aspire 4GB RAM Black,Electronics,Laptops,Dell,2.26,3.6,False
+PROD_000112,Apple iPhone 7 32GB Blue,Electronics,Smartphones,Apple,0.18,4.7,True
+PROD_000228,Apple iPhone 8 Plus 32GB Blue,Electronics,Smartphones,Apple,0.23,3.4,True
+PROD_000111,Apple iPhone 7 16GB Blue,Electronics,Smartphones,Apple,0.22,3.3,True
+PROD_000325,Oppo A71 16GB Blue,Electronics,Smartphones,Oppo,0.17,3.3,True
+PROD_000133,Samsung Galaxy S7 Edge 32GB Black,Electronics,Smartphones,Samsung,0.24,4.6,True
+PROD_001796,Realme Earbuds Premium,Electronics,Audio,Realme,0.73,4.1,True
+PROD_001932,Fitbit Fitness Band Premium,Electronics,Smart Watch,Fitbit,0.04,4.2,True
+PROD_000333,Oppo F3 Plus 64GB White,Electronics,Smartphones,Oppo,0.15,3.7,True
+PROD_000192,Motorola Moto G4 16GB White,Electronics,Smartphones,Motorola,0.22,3.9,True
+PROD_000134,Samsung Galaxy S7 Edge 16GB White,Electronics,Smartphones,Samsung,0.2,3.6,True
+PROD_000195,Motorola Moto G4 32GB Blue,Electronics,Smartphones,Motorola,0.15,4.2,Yes
+PROD_000311,Vivo Y69 32GB Blue,Electronics,Smartphones,Vivo,0.23,3.5,False
+PROD_001774,Sony Neckband,Electronics,Audio,Sony,0.43,4.0,True
+PROD_001758,JBL Bluetooth Speaker Deluxe,Electronics,Audio,JBL,0.55,3.6,True
+PROD_001925,Fitbit Band,Electronics,Smart Watch,Fitbit,0.07,4.0,False
+PROD_000334,Oppo F3 Plus 16GB Blue,Electronics,Smartphones,Oppo,0.22,4.7,True
+PROD_000187,Xiaomi Redmi 3s 32GB Blue,Electronics,Smartphones,Xiaomi,0.16,4.5,False
+PROD_001632,MSI Inspiron 8GB RAM Black,Electronics,Laptops,MSI,2.01,3.1,True
+PROD_001738,OnePlus Slate 4GB RAM Silver,Electronics,Tablets,OnePlus,0.52,4.3,True
+PROD_000208,Motorola Moto Z 16GB White,Electronics,Smartphones,Motorola,0.24,3.2,True
+PROD_000135,Samsung Galaxy S7 Edge 32GB White,Electronics,Smartphones,Samsung,0.2,3.7,True
+PROD_000211,Motorola Moto Z 16GB Blue,Electronics,Smartphones,Motorola,0.19,4.1,True
+PROD_001821,OnePlus Neckband Deluxe,Electronics,Audio,OnePlus,0.3,4.3,True
+PROD_000610,Vivo V15 Pro 256GB White,Electronics,Smartphones,Vivo,0.19,4.1,True
+PROD_000404,Xiaomi Poco F1 128GB Gold,Electronics,Smartphones,Xiaomi,0.22,4.4,True
+PROD_000664,Apple iPhone SE (2nd gen) 64GB Gold,Electronics,Smartphones,Apple,0.17,3.8,True
+PROD_000466,Oppo A3s 64GB Black,Electronics,Smartphones,Oppo,0.24,3.3,1
+PROD_000858,OnePlus OnePlus Nord 2 128GB Black,Electronics,Smartphones,OnePlus,0.22,3.7,True
+PROD_000393,OnePlus OnePlus 6T 128GB White,Electronics,Smartphones,OnePlus,0.19,3.3,True
+PROD_000920,Vivo Y33s 64GB Black,Electronics,Smartphones,Vivo,0.15,3.3,True
+PROD_000728,Xiaomi Poco X2 128GB Black,Electronics,Smartphones,Xiaomi,0.23,3.8,True
+PROD_000714,OnePlus OnePlus Nord 256GB White,Electronics,Smartphones,OnePlus,0.16,3.9,True
+PROD_000899,Realme Realme GT 128GB Blue,Electronics,Smartphones,Realme,0.2,4.3,True
+PROD_001749,Realme Pad 4GB RAM Silver,Electronics,Tablets,Realme,0.52,3.0,True
+PROD_000432,Realme Realme C1 64GB Black,Electronics,Smartphones,Realme,0.25,4.6,True
+PROD_000366,Samsung Galaxy S9+ 64GB White,Electronics,Smartphones,Samsung,0.21,4.0,True
+PROD_000491,Apple iPhone 11 Pro 64GB White,Electronics,Smartphones,Apple,0.23,4.7,False
+PROD_000516,Samsung Galaxy S10+ 128GB White,Electronics,Smartphones,Samsung,0.15,4.1,True
+PROD_000842,Samsung Galaxy A52 64GB White,Electronics,Smartphones,Samsung,0.17,3.6,True
+PROD_000533,OnePlus OnePlus 7 64GB Black,Electronics,Smartphones,OnePlus,0.16,3.7,True
+PROD_000360,Samsung Galaxy S9 256GB Black,Electronics,Smartphones,Samsung,0.23,4.5,True
+PROD_000903,Realme Realme Narzo 30 128GB White,Electronics,Smartphones,Realme,0.16,4.4,True
+PROD_000909,Vivo V21 128GB Black,Electronics,Smartphones,Vivo,0.23,3.6,0
+PROD_000896,Realme Realme GT 128GB White,Electronics,Smartphones,Realme,0.19,4.3,True
+PROD_000844,OnePlus OnePlus 9 64GB Black,Electronics,Smartphones,OnePlus,0.24,3.9,1
+PROD_000793,Oppo Reno 4 Pro 128GB Blue,Electronics,Smartphones,Oppo,0.15,3.2,No
+PROD_000771,Vivo Y20 128GB Black,Electronics,Smartphones,Vivo,0.19,4.2,True
+PROD_000943,Oppo Reno 6 64GB White,Electronics,Smartphones,Oppo,0.22,4.5,True
+PROD_000547,OnePlus OnePlus 7 Pro 128GB Blue,Electronics,Smartphones,OnePlus,0.2,4.4,False
+PROD_000546,OnePlus OnePlus 7 Pro 64GB Blue,Electronics,Smartphones,OnePlus,0.17,3.5,True
+PROD_001985,Samsung OLED TV Deluxe,Electronics,TV & Entertainment,Samsung,13.83,4.1,True
+PROD_000662,Apple iPhone SE (2nd gen) 64GB Blue,Electronics,Smartphones,Apple,0.25,3.2,True
+PROD_001966,Fire-Boltt Band Premium,Electronics,Smart Watch,Fire-Boltt,0.07,3.9,False
+PROD_000628,Oppo F11 Pro 256GB Black,Electronics,Smartphones,Oppo,0.18,3.2,True
+PROD_001875,Apple Watch,Electronics,Smart Watch,Apple,0.04,4.2,False
+PROD_000463,Oppo F9 64GB White,Electronics,Smartphones,Oppo,0.25,3.3,True
+PROD_000827,Samsung Galaxy S21 256GB White,Electronics,Smartphones,Samsung,0.18,4.0,False
+PROD_000442,Vivo V11 64GB White,Electronics,Smartphones,Vivo,0.23,4.2,True
+PROD_000367,Samsung Galaxy S9+ 128GB White,Electronics,Smartphones,Samsung,0.21,3.9,False
+PROD_000563,Xiaomi Redmi Note 7 128GB Blue,Electronics,Smartphones,Xiaomi,0.23,3.8,True
+PROD_001587,ASUS Ultrabook 8GB RAM Black,Electronics,Laptops,ASUS,2.24,3.7,True
+PROD_001568,ASUS ThinkPad 4GB RAM Silver,Electronics,Laptops,ASUS,2.69,4.5,True
+PROD_000808,Apple iPhone 13 Pro Max 256GB Black,Electronics,Smartphones,Apple,0.21,3.7,True
+PROD_001876,Apple Watch Premium,Electronics,Smart Watch,Apple,0.05,4.1,True
+PROD_000898,Realme Realme GT 64GB Blue,Electronics,Smartphones,Realme,0.15,4.6,True
+PROD_001663,Alienware Aspire 8GB RAM Black,Electronics,Laptops,Alienware,2.34,3.9,True
+PROD_000621,Oppo F11 128GB Black,Electronics,Smartphones,Oppo,0.23,4.4,True
+PROD_001831,Sennheiser Headphones Premium,Electronics,Audio,Sennheiser,0.59,4.7,True
+PROD_001634,MSI Pavilion 4GB RAM Black,Electronics,Laptops,MSI,2.37,3.5,True
+PROD_000622,Oppo F11 256GB Black,Electronics,Smartphones,Oppo,0.22,3.6,False
+PROD_000633,Oppo Reno 64GB White,Electronics,Smartphones,Oppo,0.2,3.3,True
+PROD_000897,Realme Realme GT 256GB White,Electronics,Smartphones,Realme,0.18,3.5,True
+PROD_000825,Samsung Galaxy S21 64GB White,Electronics,Smartphones,Samsung,0.24,3.9,False
+PROD_000476,Oppo R17 Pro 64GB Blue,Electronics,Smartphones,Oppo,0.17,4.6,True
+PROD_000470,Oppo A3s 128GB White,Electronics,Smartphones,Oppo,0.21,3.9,False
+PROD_000402,Xiaomi Poco F1 128GB Blue,Electronics,Smartphones,Xiaomi,0.19,3.4,False
+PROD_000573,Xiaomi Redmi K20 128GB Black,Electronics,Smartphones,Xiaomi,0.24,3.4,True
+PROD_000520,Samsung Galaxy Note 10 64GB Black,Electronics,Smartphones,Samsung,0.19,3.6,True
+PROD_000457,Vivo Y95 128GB White,Electronics,Smartphones,Vivo,0.21,4.1,TRUE
+PROD_001907,Xiaomi Fitness Band,Electronics,Smart Watch,Xiaomi,0.06,3.6,False
+PROD_000757,Realme Realme Narzo 10 64GB Blue,Electronics,Smartphones,Realme,0.21,4.5,True
+PROD_000572,Xiaomi Redmi K20 64GB Black,Electronics,Smartphones,Xiaomi,0.22,3.4,False
+PROD_001909,Xiaomi Fitness Band Deluxe,Electronics,Smart Watch,Xiaomi,0.05,4.2,True
+PROD_001905,Xiaomi Sports Watch,Electronics,Smart Watch,Xiaomi,0.07,4.0,True
+PROD_000552,OnePlus OnePlus 7T 128GB White,Electronics,Smartphones,OnePlus,0.23,4.4,No
+PROD_000370,Samsung Galaxy S9+ 256GB Blue,Electronics,Smartphones,Samsung,0.22,4.1,True
+PROD_000575,Xiaomi Redmi K20 64GB White,Electronics,Smartphones,Xiaomi,0.2,3.3,True
+PROD_000534,OnePlus OnePlus 7 128GB Black,Electronics,Smartphones,OnePlus,0.2,3.6,No
+PROD_000512,Samsung Galaxy S10+ 64GB Black,Electronics,Smartphones,Samsung,0.22,4.7,True
+PROD_000789,Oppo Reno 4 Pro 64GB White,Electronics,Smartphones,Oppo,0.24,4.6,True
+PROD_001891,Samsung Tracker,Electronics,Smart Watch,Samsung,0.04,4.4,False
+PROD_000773,Vivo Y20 128GB White,Electronics,Smartphones,Vivo,0.18,3.8,True
+PROD_000860,OnePlus OnePlus Nord 2 128GB White,Electronics,Smartphones,OnePlus,0.25,3.2,True
+PROD_000550,OnePlus OnePlus 7T 128GB Black,Electronics,Smartphones,OnePlus,0.23,4.2,True
+PROD_000889,Realme Realme 8 64GB White,Electronics,Smartphones,Realme,0.18,3.5,1
+PROD_000734,Xiaomi Poco X2 64GB Gold,Electronics,Smartphones,Xiaomi,0.19,3.9,True
+PROD_000717,Xiaomi Redmi Note 9 256GB Black,Electronics,Smartphones,Xiaomi,0.25,3.8,Yes
+PROD_000427,Realme Realme 2 256GB Black,Electronics,Smartphones,Realme,0.21,3.8,True
+PROD_001617,Apple Aspire 8GB RAM Silver,Electronics,Laptops,Apple,1.78,3.8,True
+PROD_000504,Samsung Galaxy S10 64GB Black,Electronics,Smartphones,Samsung,0.24,3.5,True
+PROD_000756,Realme Realme Narzo 10 256GB White,Electronics,Smartphones,Realme,0.22,4.4,False
+PROD_001928,Fitbit Tracker Premium,Electronics,Smart Watch,Fitbit,0.05,3.2,True
+PROD_000596,Realme Realme XT 128GB White,Electronics,Smartphones,Realme,0.24,3.8,False
+PROD_000556,OnePlus OnePlus 7T 64GB Gold,Electronics,Smartphones,OnePlus,0.18,3.4,True
+PROD_000794,Oppo Reno 4 Pro 256GB Blue,Electronics,Smartphones,Oppo,0.18,3.4,True
+PROD_000688,Samsung Galaxy Note 20 256GB Blue,Electronics,Smartphones,Samsung,0.22,4.3,True
+PROD_001776,Sony TWS,Electronics,Audio,Sony,0.11,4.3,True
+PROD_000710,OnePlus OnePlus Nord 64GB Black,Electronics,Smartphones,OnePlus,0.19,4.2,True
+PROD_000655,Apple iPhone 12 Pro Max 128GB Blue,Electronics,Smartphones,Apple,0.17,3.7,True
+PROD_000707,OnePlus OnePlus 8 Pro 64GB White,Electronics,Smartphones,OnePlus,0.18,3.8,True
+PROD_000582,Realme Realme 3 128GB White,Electronics,Smartphones,Realme,0.23,4.5,True
+PROD_000626,Oppo F11 Pro 64GB Black,Electronics,Smartphones,Oppo,0.23,4.0,False
+PROD_000389,OnePlus OnePlus 6T 64GB Black,Electronics,Smartphones,OnePlus,0.17,4.2,True
+PROD_001711,Lenovo Mi Pad 4GB RAM Silver,Electronics,Tablets,Lenovo,0.53,4.5,True
+PROD_001595,Acer Pavilion 8GB RAM Black,Electronics,Laptops,Acer,2.51,3.6,True
+PROD_000585,Realme Realme 3 128GB Blue,Electronics,Smartphones,Realme,0.22,3.4,True
+PROD_000694,Samsung Galaxy M31 64GB Blue,Electronics,Smartphones,Samsung,0.22,4.6,True
+PROD_000894,Realme Realme GT 256GB Black,Electronics,Smartphones,Realme,0.17,4.2,False
+PROD_001856,Audio-Technica Gaming Headset,Electronics,Audio,Audio-Technica,0.15,4.6,True
+PROD_000372,Samsung Galaxy Note 9 128GB Black,Electronics,Smartphones,Samsung,0.16,4.0,True
+PROD_000832,Samsung Galaxy S21+ 256GB Black,Electronics,Smartphones,Samsung,0.23,3.4,True
+PROD_001591,Acer Inspiron 8GB RAM Silver,Electronics,Laptops,Acer,2.72,3.9,True
+PROD_000687,Samsung Galaxy Note 20 128GB Blue,Electronics,Smartphones,Samsung,0.18,3.7,False
+PROD_000792,Oppo Reno 4 Pro 64GB Blue,Electronics,Smartphones,Oppo,0.19,3.2,True
+PROD_000613,Vivo S1 64GB Black,Electronics,Smartphones,Vivo,0.21,3.3,True
+PROD_001990,Samsung Fire Stick,Electronics,TV & Entertainment,Samsung,17.09,4.0,True
+PROD_001725,Xiaomi Mi Pad 4GB RAM Silver,Electronics,Tablets,Xiaomi,0.32,3.9,False
+PROD_001790,Boat Neckband Deluxe,Electronics,Audio,Boat,0.49,3.5,False
+PROD_000902,Realme Realme Narzo 30 64GB White,Electronics,Smartphones,Realme,0.22,3.8,True
+PROD_000564,Xiaomi Mi A3 64GB Black,Electronics,Smartphones,Xiaomi,0.25,3.6,False
+PROD_000658,Apple iPhone SE (2nd gen) 128GB Black,Electronics,Smartphones,Apple,0.2,3.9,True
+PROD_000358,Samsung Galaxy S9 64GB Black,Electronics,Smartphones,Samsung,0.25,3.9,True
+PROD_000828,Samsung Galaxy S21 64GB Blue,Electronics,Smartphones,Samsung,0.17,3.3,True
+PROD_000592,Realme Realme X 128GB Blue,Electronics,Smartphones,Realme,0.16,4.4,False
+PROD_000422,Realme Realme 1 128GB Blue,Electronics,Smartphones,Realme,0.19,3.5,True
+PROD_000413,Xiaomi Mi A2 128GB Black,Electronics,Smartphones,Xiaomi,0.18,4.4,True
+PROD_000686,Samsung Galaxy Note 20 64GB Blue,Electronics,Smartphones,Samsung,0.24,3.6,True
+PROD_001934,Garmin Watch Premium,Electronics,Smart Watch,Garmin,0.04,4.3,True
+PROD_000597,Realme Realme XT 64GB Blue,Electronics,Smartphones,Realme,0.2,3.5,True
+PROD_000675,Samsung Galaxy S20+ 256GB Black,Electronics,Smartphones,Samsung,0.15,4.3,False
+PROD_001557,Lenovo VivoBook 4GB RAM Silver,Electronics,Laptops,Lenovo,1.66,3.5,True
+PROD_001978,Samsung Smart TV Premium,Electronics,TV & Entertainment,Samsung,14.46,4.5,True
+PROD_000666,Samsung Galaxy S20 128GB Black,Electronics,Smartphones,Samsung,0.19,4.3,True
+PROD_000716,Xiaomi Redmi Note 9 128GB Black,Electronics,Smartphones,Xiaomi,0.15,4.1,TRUE
+PROD_000720,Xiaomi Redmi Note 9 64GB Blue,Electronics,Smartphones,Xiaomi,0.19,3.6,True
+PROD_001706,Lenovo Galaxy Tab 4GB RAM Silver,Electronics,Tablets,Lenovo,0.5,4.5,True
+PROD_000856,OnePlus OnePlus 9 Pro 256GB White,Electronics,Smartphones,OnePlus,0.19,3.3,True
+PROD_000862,OnePlus OnePlus Nord 2 64GB Blue,Electronics,Smartphones,OnePlus,0.16,3.9,True
+PROD_000722,Xiaomi Redmi Note 9 256GB Blue,Electronics,Smartphones,Xiaomi,0.17,4.3,TRUE
+PROD_000868,Xiaomi Mi 11 64GB White,Electronics,Smartphones,Xiaomi,0.17,4.2,True
+PROD_000730,Xiaomi Poco X2 128GB White,Electronics,Smartphones,Xiaomi,0.15,4.4,True
+PROD_000847,OnePlus OnePlus 9 64GB White,Electronics,Smartphones,OnePlus,0.17,3.2,Yes
+PROD_000670,Samsung Galaxy S20 128GB Blue,Electronics,Smartphones,Samsung,0.23,3.3,True
+PROD_000783,Oppo A52 128GB Black,Electronics,Smartphones,Oppo,0.25,4.4,True
+PROD_000877,Xiaomi Redmi Note 10 128GB White,Electronics,Smartphones,Xiaomi,0.18,4.4,True
+PROD_000579,Realme Realme 3 128GB Black,Electronics,Smartphones,Realme,0.21,4.5,False
+PROD_000926,Vivo Y33s 64GB Blue,Electronics,Smartphones,Vivo,0.23,4.3,True
+PROD_000549,OnePlus OnePlus 7T 64GB Black,Electronics,Smartphones,OnePlus,0.21,3.7,True
+PROD_000518,Samsung Galaxy S10+ 64GB Blue,Electronics,Smartphones,Samsung,0.16,4.5,False
+PROD_000540,OnePlus OnePlus 7 256GB Blue,Electronics,Smartphones,OnePlus,0.23,3.2,True
+PROD_000814,Apple iPhone 13 mini 64GB Black,Electronics,Smartphones,Apple,0.19,3.8,True
+PROD_000487,Apple iPhone 11 256GB Blue,Electronics,Smartphones,Apple,0.21,3.5,False
+PROD_000388,OnePlus OnePlus 6 128GB White,Electronics,Smartphones,OnePlus,0.24,4.5,True
+PROD_000713,OnePlus OnePlus Nord 128GB White,Electronics,Smartphones,OnePlus,0.2,3.6,True
+PROD_000764,Vivo V19 256GB White,Electronics,Smartphones,Vivo,0.22,4.5,True
+PROD_000743,Realme Realme X50 Pro 64GB Black,Electronics,Smartphones,Realme,0.23,4.5,True
+PROD_000891,Realme Realme 8 256GB White,Electronics,Smartphones,Realme,0.18,3.6,True
+PROD_000916,Vivo X60 64GB Blue,Electronics,Smartphones,Vivo,0.18,3.6,True
+PROD_000698,OnePlus OnePlus 8 128GB Black,Electronics,Smartphones,OnePlus,0.17,3.2,True
+PROD_000855,OnePlus OnePlus 9 Pro 128GB White,Electronics,Smartphones,OnePlus,0.24,3.7,1
+PROD_001979,Samsung Smart TV Deluxe,Electronics,TV & Entertainment,Samsung,19.92,4.0,True
+PROD_000385,OnePlus OnePlus 6 64GB Black,Electronics,Smartphones,OnePlus,0.19,4.1,Yes
+PROD_000384,Samsung Galaxy A8+ 256GB White,Electronics,Smartphones,Samsung,0.19,3.7,True
+PROD_000752,Realme Realme Narzo 10 128GB Black,Electronics,Smartphones,Realme,0.19,4.3,True
+PROD_000467,Oppo A3s 128GB Black,Electronics,Smartphones,Oppo,0.18,3.7,True
+PROD_000857,OnePlus OnePlus Nord 2 64GB Black,Electronics,Smartphones,OnePlus,0.22,4.6,TRUE
+PROD_000509,Samsung Galaxy S10 256GB White,Electronics,Smartphones,Samsung,0.21,3.4,True
+PROD_000536,OnePlus OnePlus 7 128GB White,Electronics,Smartphones,OnePlus,0.2,4.5,True
+PROD_001697,Samsung Pad 4GB RAM Silver,Electronics,Tablets,Samsung,0.65,4.5,0
+PROD_001828,Sennheiser Earbuds Premium,Electronics,Audio,Sennheiser,0.32,3.4,True
+PROD_000390,OnePlus OnePlus 6T 128GB Black,Electronics,Smartphones,OnePlus,0.21,4.4,True
+PROD_000703,OnePlus OnePlus 8 128GB Blue,Electronics,Smartphones,OnePlus,0.16,4.4,True
+PROD_001563,Lenovo MacBook 8GB RAM Silver,Electronics,Laptops,Lenovo,1.73,3.2,True
+PROD_001537,Dell Inspiron 4GB RAM Silver,Electronics,Laptops,Dell,1.58,3.8,True
+PROD_000941,Oppo Reno 6 128GB Black,Electronics,Smartphones,Oppo,0.18,3.5,True
+PROD_000912,Vivo X60 64GB Black,Electronics,Smartphones,Vivo,0.23,3.4,True
+PROD_000846,OnePlus OnePlus 9 256GB Black,Electronics,Smartphones,OnePlus,0.25,4.4,True
+PROD_000660,Apple iPhone SE (2nd gen) 64GB White,Electronics,Smartphones,Apple,0.21,4.7,True
+PROD_001816,OnePlus Bluetooth Speaker,Electronics,Audio,OnePlus,0.7,3.8,True
+PROD_000435,Realme Realme C1 64GB White,Electronics,Smartphones,Realme,0.21,4.0,True
+PROD_000938,Oppo A74 256GB Blue,Electronics,Smartphones,Oppo,0.22,4.0,True
+PROD_000700,OnePlus OnePlus 8 64GB White,Electronics,Smartphones,OnePlus,0.21,3.6,True
+PROD_000458,Vivo Y95 64GB Blue,Electronics,Smartphones,Vivo,0.23,3.3,False
+PROD_001788,Boat Neckband,Electronics,Audio,Boat,0.11,4.2,True
+PROD_000410,Xiaomi Redmi 5A 64GB Blue,Electronics,Smartphones,Xiaomi,0.2,3.8,True
+PROD_001939,Garmin Tracker,Electronics,Smart Watch,Garmin,0.05,3.6,True
+PROD_001699,Samsung Slate 4GB RAM Silver,Electronics,Tablets,Samsung,0.64,3.4,True
+PROD_001841,Sennheiser Gaming Headset,Electronics,Audio,Sennheiser,0.06,4.0,True
+PROD_000919,Vivo X60 64GB Gold,Electronics,Smartphones,Vivo,0.23,3.7,True
+PROD_000786,Oppo A52 256GB White,Electronics,Smartphones,Oppo,0.24,4.4,TRUE
+PROD_000419,Realme Realme 1 64GB White,Electronics,Smartphones,Realme,0.17,3.5,True
+PROD_000568,Xiaomi Mi A3 256GB White,Electronics,Smartphones,Xiaomi,0.16,3.7,True
+PROD_000497,Apple iPhone 11 Pro Max 128GB Black,Electronics,Smartphones,Apple,0.23,4.7,False
+PROD_001915,Amazfit Tracker Premium,Electronics,Smart Watch,Amazfit,0.04,3.8,True
+PROD_000767,Vivo V20 64GB White,Electronics,Smartphones,Vivo,0.16,3.8,True
+PROD_000396,OnePlus OnePlus 6T 128GB Blue,Electronics,Smartphones,OnePlus,0.21,3.5,True
+PROD_000407,Xiaomi Redmi 5A 256GB Black,Electronics,Smartphones,Xiaomi,0.23,4.6,True
+PROD_001592,Acer Pavilion 4GB RAM Silver,Electronics,Laptops,Acer,2.5,4.6,True
+PROD_001561,Lenovo MacBook 4GB RAM Silver,Electronics,Laptops,Lenovo,1.97,3.9,True
+PROD_000834,Samsung Galaxy S21+ 128GB White,Electronics,Smartphones,Samsung,0.21,3.5,True
+PROD_000612,Vivo V15 Pro 128GB Blue,Electronics,Smartphones,Vivo,0.23,4.6,True
+PROD_001549,Dell Ultrabook 4GB RAM Silver,Electronics,Laptops,Dell,1.57,3.5,1
+PROD_000426,Realme Realme 2 128GB Black,Electronics,Smartphones,Realme,0.16,4.1,True
+PROD_000908,Vivo V21 64GB Black,Electronics,Smartphones,Vivo,0.22,4.4,False
+PROD_000766,Vivo V20 128GB Black,Electronics,Smartphones,Vivo,0.18,3.5,True
+PROD_001610,Apple Pavilion 4GB RAM Silver,Electronics,Laptops,Apple,1.93,4.6,False
+PROD_001898,Xiaomi Watch,Electronics,Smart Watch,Xiaomi,0.04,3.6,True
+PROD_000729,Xiaomi Poco X2 64GB White,Electronics,Smartphones,Xiaomi,0.18,4.5,False
+PROD_000692,Samsung Galaxy M31 64GB White,Electronics,Smartphones,Samsung,0.22,4.0,True
+PROD_000727,Xiaomi Poco X2 64GB Black,Electronics,Smartphones,Xiaomi,0.2,3.6,False
+PROD_001643,MSI Gaming 4GB RAM Silver,Electronics,Laptops,MSI,1.99,3.8,True
+PROD_001783,Boat Headphones,Electronics,Audio,Boat,0.13,4.1,1
+PROD_001803,Realme Neckband,Electronics,Audio,Realme,0.21,3.0,True
+PROD_000440,Vivo V11 64GB Black,Electronics,Smartphones,Vivo,0.19,4.0,True
+PROD_000901,Realme Realme Narzo 30 128GB Black,Electronics,Smartphones,Realme,0.21,3.8,True
+PROD_000525,Samsung Galaxy A50 64GB Black,Electronics,Smartphones,Samsung,0.21,4.1,True
+PROD_000548,OnePlus OnePlus 7 Pro 64GB Gold,Electronics,Smartphones,OnePlus,0.22,4.0,True
+PROD_000830,Samsung Galaxy S21+ 64GB Black,Electronics,Smartphones,Samsung,0.2,3.9,True
+PROD_000521,Samsung Galaxy Note 10 128GB Black,Electronics,Smartphones,Samsung,0.22,3.6,True
+PROD_001793,Boat Gaming Headset,Electronics,Audio,Boat,0.36,3.0,True
+PROD_000733,Xiaomi Poco X2 256GB Blue,Electronics,Smartphones,Xiaomi,0.23,4.1,True
+PROD_000561,Xiaomi Redmi Note 7 128GB White,Electronics,Smartphones,Xiaomi,0.17,4.6,True
+PROD_000387,OnePlus OnePlus 6 64GB White,Electronics,Smartphones,OnePlus,0.24,3.4,True
+PROD_000652,Apple iPhone 12 Pro Max 128GB White,Electronics,Smartphones,Apple,0.21,4.2,True
+PROD_000411,Xiaomi Redmi 5A 128GB Blue,Electronics,Smartphones,Xiaomi,0.23,4.5,False
+PROD_000906,Realme Realme Narzo 30 64GB Gold,Electronics,Smartphones,Realme,0.21,3.7,True
+PROD_000684,Samsung Galaxy Note 20 64GB White,Electronics,Smartphones,Samsung,0.24,4.4,True
+PROD_000403,Xiaomi Poco F1 64GB Gold,Electronics,Smartphones,Xiaomi,0.17,3.8,True
+PROD_000788,Oppo Reno 4 Pro 128GB Black,Electronics,Smartphones,Oppo,0.23,4.3,False
+PROD_000583,Realme Realme 3 256GB White,Electronics,Smartphones,Realme,0.19,4.0,True
+PROD_000790,Oppo Reno 4 Pro 128GB White,Electronics,Smartphones,Oppo,0.15,3.9,True
+PROD_001864,Skullcandy Bluetooth Speaker,Electronics,Audio,Skullcandy,0.58,4.0,False
+PROD_001601,Acer MacBook 8GB RAM Silver,Electronics,Laptops,Acer,2.6,3.1,False
+PROD_000584,Realme Realme 3 64GB Blue,Electronics,Smartphones,Realme,0.15,3.9,True
+PROD_001960,Noise Fitness Band Premium,Electronics,Smart Watch,Noise,0.04,4.0,True
+PROD_000869,Xiaomi Mi 11 128GB White,Electronics,Smartphones,Xiaomi,0.24,4.5,0
+PROD_000538,OnePlus OnePlus 7 64GB Blue,Electronics,Smartphones,OnePlus,0.19,3.8,False
+PROD_000383,Samsung Galaxy A8+ 128GB White,Electronics,Smartphones,Samsung,0.16,3.4,True
+PROD_000593,Realme Realme XT 64GB Black,Electronics,Smartphones,Realme,0.18,3.3,True
+PROD_000406,Xiaomi Redmi 5A 128GB Black,Electronics,Smartphones,Xiaomi,0.17,3.2,True
+PROD_001530,HP Gaming 4GB RAM Silver,Electronics,Laptops,HP,1.88,3.4,True
+PROD_000763,Vivo V19 128GB White,Electronics,Smartphones,Vivo,0.17,3.3,True
+PROD_000429,Realme Realme 2 128GB White,Electronics,Smartphones,Realme,0.25,4.2,True
+PROD_000918,Vivo X60 256GB Blue,Electronics,Smartphones,Vivo,0.15,4.5,True
+PROD_001742,Realme Galaxy Tab 4GB RAM Black,Electronics,Tablets,Realme,0.53,4.7,True
+PROD_000709,OnePlus OnePlus 8 Pro 256GB White,Electronics,Smartphones,OnePlus,0.25,4.1,True
+PROD_000415,Xiaomi Mi A2 64GB White,Electronics,Smartphones,Xiaomi,0.2,4.5,True
+PROD_000638,Oppo Reno 64GB Gold,Electronics,Smartphones,Oppo,0.24,3.4,Yes
+PROD_001708,Lenovo Tab M10 4GB RAM Black,Electronics,Tablets,Lenovo,0.37,3.1,True
+PROD_000775,Vivo Y20 64GB Blue,Electronics,Smartphones,Vivo,0.2,4.3,True
+PROD_000866,Xiaomi Mi 11 128GB Black,Electronics,Smartphones,Xiaomi,0.23,4.3,True
+PROD_000741,Realme Realme 6 64GB Gold,Electronics,Smartphones,Realme,0.19,3.6,True
+PROD_000475,Oppo R17 Pro 128GB White,Electronics,Smartphones,Oppo,0.2,3.3,True
+PROD_000657,Apple iPhone SE (2nd gen) 64GB Black,Electronics,Smartphones,Apple,0.17,4.7,False
+PROD_000437,Realme Realme C1 256GB White,Electronics,Smartphones,Realme,0.17,3.9,True
+PROD_001940,Garmin Tracker Premium,Electronics,Smart Watch,Garmin,0.04,3.9,Yes
+PROD_000527,Samsung Galaxy A50 64GB White,Electronics,Smartphones,Samsung,0.2,4.2,False
+PROD_001863,Skullcandy Headphones Premium,Electronics,Audio,Skullcandy,0.31,4.0,True
+PROD_000544,OnePlus OnePlus 7 Pro 64GB White,Electronics,Smartphones,OnePlus,0.19,4.2,True
+PROD_001702,Lenovo iPad 4GB RAM Silver,Electronics,Tablets,Lenovo,0.31,3.2,True
+PROD_001548,Dell Gaming 4GB RAM Silver,Electronics,Laptops,Dell,1.55,3.2,True
+PROD_000519,Samsung Galaxy S10+ 128GB Blue,Electronics,Smartphones,Samsung,0.18,4.7,True
+PROD_000779,Oppo F17 256GB Black,Electronics,Smartphones,Oppo,0.22,4.4,True
+PROD_000363,Samsung Galaxy S9+ 64GB Black,Electronics,Smartphones,Samsung,0.22,3.3,True
+PROD_000875,Xiaomi Redmi Note 10 256GB Black,Electronics,Smartphones,Xiaomi,0.16,4.5,True
+PROD_001888,Samsung Watch Deluxe,Electronics,Smart Watch,Samsung,0.07,3.2,True
+PROD_000374,Samsung Galaxy Note 9 64GB White,Electronics,Smartphones,Samsung,0.2,3.7,True
+PROD_000607,Vivo V15 Pro 256GB Black,Electronics,Smartphones,Vivo,0.18,4.5,True
+PROD_000942,Oppo Reno 6 256GB Black,Electronics,Smartphones,Oppo,0.24,3.4,True
+PROD_000927,Vivo Y33s 128GB Blue,Electronics,Smartphones,Vivo,0.21,3.5,True
+PROD_000608,Vivo V15 Pro 64GB White,Electronics,Smartphones,Vivo,0.24,3.9,False
+PROD_001902,Xiaomi Band Premium,Electronics,Smart Watch,Xiaomi,0.04,3.6,True
+PROD_001917,Amazfit Sports Watch,Electronics,Smart Watch,Amazfit,0.08,4.3,True
+PROD_000776,Vivo Y20 128GB Blue,Electronics,Smartphones,Vivo,0.22,3.8,True
+PROD_001541,Dell Pavilion 4GB RAM Black,Electronics,Laptops,Dell,2.11,4.1,True
+PROD_000408,Xiaomi Redmi 5A 64GB White,Electronics,Smartphones,Xiaomi,0.2,3.9,Yes
+PROD_000505,Samsung Galaxy S10 128GB Black,Electronics,Smartphones,Samsung,0.21,4.2,True
+PROD_001897,Samsung Fitness Band Premium,Electronics,Smart Watch,Samsung,0.08,3.3,False
+PROD_000753,Realme Realme Narzo 10 256GB Black,Electronics,Smartphones,Realme,0.2,4.1,True
+PROD_000705,OnePlus OnePlus 8 Pro 128GB Black,Electronics,Smartphones,OnePlus,0.2,3.5,False
+PROD_000852,OnePlus OnePlus 9 Pro 64GB Black,Electronics,Smartphones,OnePlus,0.17,4.6,True
+PROD_000816,Apple iPhone 13 mini 64GB White,Electronics,Smartphones,Apple,0.17,3.9,True
+PROD_000506,Samsung Galaxy S10 256GB Black,Electronics,Smartphones,Samsung,0.17,3.2,True
+PROD_000530,Samsung Galaxy A50 128GB Blue,Electronics,Smartphones,Samsung,0.16,3.6,False
+PROD_001739,Realme iPad 4GB RAM Silver,Electronics,Tablets,Realme,0.51,4.5,True
+PROD_000391,OnePlus OnePlus 6T 256GB Black,Electronics,Smartphones,OnePlus,0.24,3.9,Yes
+PROD_000791,Oppo Reno 4 Pro 256GB White,Electronics,Smartphones,Oppo,0.18,4.6,False
+PROD_001688,Apple Slate 8GB RAM Black,Electronics,Tablets,Apple,0.41,3.2,True
+PROD_000892,Realme Realme GT 64GB Black,Electronics,Smartphones,Realme,0.23,3.5,True
+PROD_000522,Samsung Galaxy Note 10 256GB Black,Electronics,Smartphones,Samsung,0.22,4.0,True
+PROD_000444,Vivo V11 64GB Blue,Electronics,Smartphones,Vivo,0.21,4.4,True
+PROD_000726,Xiaomi Mi 10 128GB White,Electronics,Smartphones,Xiaomi,0.18,4.5,True
+PROD_000711,OnePlus OnePlus Nord 128GB Black,Electronics,Smartphones,OnePlus,0.21,4.2,True
+PROD_000554,OnePlus OnePlus 7T 128GB Blue,Electronics,Smartphones,OnePlus,0.21,4.3,True
+PROD_000849,OnePlus OnePlus 9 256GB White,Electronics,Smartphones,OnePlus,0.2,3.3,True
+PROD_000932,Oppo A74 64GB Black,Electronics,Smartphones,Oppo,0.23,3.4,True
+PROD_001924,Fitbit Watch Deluxe,Electronics,Smart Watch,Fitbit,0.05,3.5,True
+PROD_000851,OnePlus OnePlus 9 128GB Blue,Electronics,Smartphones,OnePlus,0.19,3.6,True
+PROD_000483,Apple iPhone 11 128GB White,Electronics,Smartphones,Apple,0.18,3.6,True
+PROD_000620,Oppo F11 64GB Black,Electronics,Smartphones,Oppo,0.21,3.3,True
+PROD_000661,Apple iPhone SE (2nd gen) 128GB White,Electronics,Smartphones,Apple,0.19,4.5,False
+PROD_000732,Xiaomi Poco X2 128GB Blue,Electronics,Smartphones,Xiaomi,0.16,4.4,1
+PROD_000416,Xiaomi Mi A2 128GB White,Electronics,Smartphones,Xiaomi,0.19,3.3,True
+PROD_000338,Apple iPhone XR 64GB White,Electronics,Smartphones,Apple,0.22,3.5,True
+PROD_000928,Oppo F19 64GB Black,Electronics,Smartphones,Oppo,0.16,3.6,True
+PROD_000378,Samsung Galaxy Note 9 128GB Blue,Electronics,Smartphones,Samsung,0.16,3.9,True
+PROD_000364,Samsung Galaxy S9+ 128GB Black,Electronics,Smartphones,Samsung,0.21,3.5,True
+PROD_000826,Samsung Galaxy S21 128GB White,Electronics,Smartphones,Samsung,0.22,3.6,True
+PROD_000850,OnePlus OnePlus 9 64GB Blue,Electronics,Smartphones,OnePlus,0.19,4.5,True
+PROD_000629,Oppo F11 Pro 64GB White,Electronics,Smartphones,Oppo,0.2,3.7,True
+PROD_000359,Samsung Galaxy S9 128GB Black,Electronics,Smartphones,Samsung,0.15,4.1,False
+PROD_000678,Samsung Galaxy S20+ 64GB Blue,Electronics,Smartphones,Samsung,0.17,3.8,False
+PROD_000555,OnePlus OnePlus 7T 256GB Blue,Electronics,Smartphones,OnePlus,0.17,3.8,True
+PROD_001981,Samsung 4K TV Premium,Electronics,TV & Entertainment,Samsung,40.26,4.2,True
+PROD_000376,Samsung Galaxy Note 9 256GB White,Electronics,Smartphones,Samsung,0.2,3.3,True
+PROD_001679,Apple Galaxy Tab 8GB RAM Silver,Electronics,Tablets,Apple,0.47,4.2,True
+PROD_001973,Fire-Boltt Sports Watch Deluxe,Electronics,Smart Watch,Fire-Boltt,0.05,4.0,True
+PROD_000523,Samsung Galaxy Note 10 64GB White,Electronics,Smartphones,Samsung,0.16,4.6,True
+PROD_000340,Apple iPhone XR 64GB Blue,Electronics,Smartphones,Apple,0.15,4.7,TRUE
+PROD_000740,Realme Realme 6 128GB Blue,Electronics,Smartphones,Realme,0.17,4.4,True
+PROD_000865,Xiaomi Mi 11 64GB Black,Electronics,Smartphones,Xiaomi,0.2,3.6,True
+PROD_001727,Xiaomi Pad 8GB RAM Silver,Electronics,Tablets,Xiaomi,0.43,3.8,True
+PROD_000706,OnePlus OnePlus 8 Pro 256GB Black,Electronics,Smartphones,OnePlus,0.19,4.3,True
+PROD_000725,Xiaomi Mi 10 64GB White,Electronics,Smartphones,Xiaomi,0.17,4.1,True
+PROD_000780,Oppo F17 64GB White,Electronics,Smartphones,Oppo,0.18,4.6,True
+PROD_000587,Realme Realme X 128GB Black,Electronics,Smartphones,Realme,0.23,3.6,True
+PROD_000456,Vivo Y95 64GB White,Electronics,Smartphones,Vivo,0.21,4.7,True
+PROD_000731,Xiaomi Poco X2 64GB Blue,Electronics,Smartphones,Xiaomi,0.21,4.5,True
+PROD_000430,Realme Realme 2 64GB Blue,Electronics,Smartphones,Realme,0.18,4.0,True
+PROD_000890,Realme Realme 8 128GB White,Electronics,Smartphones,Realme,0.16,3.8,True
+PROD_001919,Amazfit Sports Watch Deluxe,Electronics,Smart Watch,Amazfit,0.07,3.3,True
+PROD_001784,Boat Headphones Premium,Electronics,Audio,Boat,0.63,4.1,True
+PROD_001539,Dell Inspiron 8GB RAM Silver,Electronics,Laptops,Dell,2.39,4.6,True
+PROD_000414,Xiaomi Mi A2 256GB Black,Electronics,Smartphones,Xiaomi,0.19,3.9,True
+PROD_000574,Xiaomi Redmi K20 256GB Black,Electronics,Smartphones,Xiaomi,0.19,3.9,True
+PROD_000513,Samsung Galaxy S10+ 128GB Black,Electronics,Smartphones,Samsung,0.23,4.7,True
+PROD_000386,OnePlus OnePlus 6 128GB Black,Electronics,Smartphones,OnePlus,0.2,4.7,False
+PROD_000812,Apple iPhone 13 Pro Max 64GB Blue,Electronics,Smartphones,Apple,0.23,4.7,True
+PROD_000605,Vivo V15 Pro 64GB Black,Electronics,Smartphones,Vivo,0.16,4.5,True
+PROD_000841,Samsung Galaxy A52 128GB Black,Electronics,Smartphones,Samsung,0.21,4.1,True
+PROD_001682,Apple Mi Pad 4GB RAM Silver,Electronics,Tablets,Apple,0.43,3.1,True
+PROD_001705,Lenovo iPad 8GB RAM Black,Electronics,Tablets,Lenovo,0.41,4.5,True
+PROD_000681,Samsung Galaxy Note 20 64GB Black,Electronics,Smartphones,Samsung,0.21,4.6,True
+PROD_000448,Vivo V11 Pro 256GB Black,Electronics,Smartphones,Vivo,0.16,3.9,True
+PROD_001753,JBL Earbuds Premium,Electronics,Audio,JBL,0.38,4.7,True
+PROD_001696,Samsung Mi Pad 4GB RAM Silver,Electronics,Tablets,Samsung,0.44,3.2,True
+PROD_001995,LG Smart TV,Electronics,TV & Entertainment,LG,22.58,3.5,True
+PROD_000562,Xiaomi Redmi Note 7 64GB Blue,Electronics,Smartphones,Xiaomi,0.18,3.4,True
+PROD_000529,Samsung Galaxy A50 64GB Blue,Electronics,Smartphones,Samsung,0.18,3.7,True
+PROD_000614,Vivo S1 128GB Black,Electronics,Smartphones,Vivo,0.2,3.8,True
+PROD_000913,Vivo X60 128GB Black,Electronics,Smartphones,Vivo,0.23,4.3,True
+PROD_001832,Sennheiser Headphones Deluxe,Electronics,Audio,Sennheiser,0.56,3.8,True
+PROD_000349,Apple iPhone XS 256GB Blue,Electronics,Smartphones,Apple,0.16,3.4,True
+PROD_001961,Noise Fitness Band Deluxe,Electronics,Smart Watch,Noise,0.07,3.1,True
+PROD_000478,Oppo R17 Pro 256GB Blue,Electronics,Smartphones,Oppo,0.16,4.0,True
+PROD_000744,Realme Realme X50 Pro 128GB Black,Electronics,Smartphones,Realme,0.21,3.4,Yes
+PROD_001618,Apple MacBook 4GB RAM Silver,Electronics,Laptops,Apple,2.67,4.6,True
+PROD_000737,Realme Realme 6 64GB White,Electronics,Smartphones,Realme,0.23,3.9,True
+PROD_001748,Realme Mi Pad 4GB RAM Black,Electronics,Tablets,Realme,0.66,3.9,True
+PROD_000602,Vivo V15 128GB White,Electronics,Smartphones,Vivo,0.23,3.6,True
+PROD_000893,Realme Realme GT 128GB Black,Electronics,Smartphones,Realme,0.23,3.3,True
+PROD_000361,Samsung Galaxy S9 64GB White,Electronics,Smartphones,Samsung,0.21,3.8,True
+PROD_000751,Realme Realme Narzo 10 64GB Black,Electronics,Smartphones,Realme,0.19,4.3,False
+PROD_000885,Xiaomi Poco F3 256GB White,Electronics,Smartphones,Xiaomi,0.23,4.4,True
+PROD_001861,Skullcandy Earbuds Deluxe,Electronics,Audio,Skullcandy,0.53,4.5,False
+PROD_000934,Oppo A74 64GB White,Electronics,Smartphones,Oppo,0.15,4.7,True
+PROD_000739,Realme Realme 6 64GB Blue,Electronics,Smartphones,Realme,0.22,3.3,False
+PROD_000914,Vivo X60 64GB White,Electronics,Smartphones,Vivo,0.23,3.3,TRUE
+PROD_000829,Samsung Galaxy S21 128GB Blue,Electronics,Smartphones,Samsung,0.23,4.6,True
+PROD_000881,Xiaomi Poco F3 64GB Black,Electronics,Smartphones,Xiaomi,0.24,4.4,False
+PROD_000859,OnePlus OnePlus Nord 2 64GB White,Electronics,Smartphones,OnePlus,0.24,4.3,True
+PROD_000742,Realme Realme 6 128GB Gold,Electronics,Smartphones,Realme,0.24,3.3,True
+PROD_000580,Realme Realme 3 256GB Black,Electronics,Smartphones,Realme,0.23,4.3,True
+PROD_000400,Xiaomi Poco F1 128GB White,Electronics,Smartphones,Xiaomi,0.16,4.0,False
+PROD_000917,Vivo X60 128GB Blue,Electronics,Smartphones,Vivo,0.15,4.6,True
+PROD_000637,Oppo Reno 256GB Blue,Electronics,Smartphones,Oppo,0.18,3.6,False
+PROD_001597,Acer Aspire 4GB RAM Silver,Electronics,Laptops,Acer,2.55,3.7,True
+PROD_000347,Apple iPhone XS 64GB Blue,Electronics,Smartphones,Apple,0.21,4.3,True
+PROD_000346,Apple iPhone XS 256GB White,Electronics,Smartphones,Apple,0.19,3.2,True
+PROD_000863,OnePlus OnePlus Nord 2 128GB Blue,Electronics,Smartphones,OnePlus,0.23,4.6,True
+PROD_001577,ASUS VivoBook 8GB RAM Black,Electronics,Laptops,ASUS,2.73,3.1,True
+PROD_000418,Realme Realme 1 128GB Black,Electronics,Smartphones,Realme,0.18,3.7,True
+PROD_000486,Apple iPhone 11 128GB Blue,Electronics,Smartphones,Apple,0.19,4.3,True
+PROD_000702,OnePlus OnePlus 8 64GB Blue,Electronics,Smartphones,OnePlus,0.19,4.7,True
+PROD_000588,Realme Realme X 64GB White,Electronics,Smartphones,Realme,0.23,4.3,True
+PROD_000401,Xiaomi Poco F1 64GB Blue,Electronics,Smartphones,Xiaomi,0.21,3.7,True
+PROD_001642,MSI MacBook 4GB RAM Black,Electronics,Laptops,MSI,2.37,4.1,FALSE
+PROD_001838,Sennheiser Neckband Deluxe,Electronics,Audio,Sennheiser,0.27,4.0,True
+PROD_000567,Xiaomi Mi A3 128GB White,Electronics,Smartphones,Xiaomi,0.19,3.7,True
+PROD_000489,Apple iPhone 11 Pro 128GB Black,Electronics,Smartphones,Apple,0.17,4.0,True
+PROD_000559,Xiaomi Redmi Note 7 256GB Black,Electronics,Smartphones,Xiaomi,0.16,3.5,False
+PROD_000439,Realme Realme C1 128GB Blue,Electronics,Smartphones,Realme,0.23,3.5,True
+PROD_000663,Apple iPhone SE (2nd gen) 128GB Blue,Electronics,Smartphones,Apple,0.17,4.6,True
+PROD_001890,Samsung Band Premium,Electronics,Smart Watch,Samsung,0.04,4.5,True
+PROD_001800,Realme Bluetooth Speaker,Electronics,Audio,Realme,0.39,4.1,True
+PROD_001993,Samsung Chromecast Premium,Electronics,TV & Entertainment,Samsung,8.43,4.0,True
+PROD_000434,Realme Realme C1 256GB Black,Electronics,Smartphones,Realme,0.2,4.5,True
+PROD_000674,Samsung Galaxy S20+ 128GB Black,Electronics,Smartphones,Samsung,0.17,3.7,True
+PROD_000907,Realme Realme Narzo 30 128GB Gold,Electronics,Smartphones,Realme,0.15,4.7,False
+PROD_000471,Oppo A3s 256GB White,Electronics,Smartphones,Oppo,0.22,3.5,TRUE
+PROD_000539,OnePlus OnePlus 7 128GB Blue,Electronics,Smartphones,OnePlus,0.21,3.7,True
+PROD_000394,OnePlus OnePlus 6T 256GB White,Electronics,Smartphones,OnePlus,0.25,4.0,False
+PROD_001686,Apple Slate 4GB RAM Silver,Electronics,Tablets,Apple,0.57,3.5,True
+PROD_000581,Realme Realme 3 64GB White,Electronics,Smartphones,Realme,0.17,3.4,False
+PROD_000873,Xiaomi Redmi Note 10 64GB Black,Electronics,Smartphones,Xiaomi,0.21,4.1,True
+PROD_000685,Samsung Galaxy Note 20 128GB White,Electronics,Smartphones,Samsung,0.2,4.6,True
+PROD_001558,Lenovo VivoBook 4GB RAM Black,Electronics,Laptops,Lenovo,2.76,4.0,True
+PROD_000911,Vivo V21 128GB White,Electronics,Smartphones,Vivo,0.24,3.5,True
+PROD_000449,Vivo V11 Pro 64GB White,Electronics,Smartphones,Vivo,0.15,3.7,True
+PROD_000616,Vivo S1 128GB White,Electronics,Smartphones,Vivo,0.19,4.4,False
+PROD_000452,Vivo V11 Pro 64GB Blue,Electronics,Smartphones,Vivo,0.22,3.6,True
+PROD_000876,Xiaomi Redmi Note 10 64GB White,Electronics,Smartphones,Xiaomi,0.19,4.0,False
+PROD_000526,Samsung Galaxy A50 128GB Black,Electronics,Smartphones,Samsung,0.17,4.0,True
+PROD_000765,Vivo V20 64GB Black,Electronics,Smartphones,Vivo,0.23,3.9,False
+PROD_000845,OnePlus OnePlus 9 128GB Black,Electronics,Smartphones,OnePlus,0.17,3.9,True
+PROD_000673,Samsung Galaxy S20+ 64GB Black,Electronics,Smartphones,Samsung,0.19,4.0,True
+PROD_000837,Samsung Galaxy Note 21 64GB White,Electronics,Smartphones,Samsung,0.21,4.0,True
+PROD_001707,Lenovo Tab M10 4GB RAM Silver,Electronics,Tablets,Lenovo,0.46,3.3,True
+PROD_000935,Oppo A74 128GB White,Electronics,Smartphones,Oppo,0.2,3.4,True
+PROD_000484,Apple iPhone 11 256GB White,Electronics,Smartphones,Apple,0.19,3.9,True
+PROD_000749,Realme Realme X50 Pro 128GB Blue,Electronics,Smartphones,Realme,0.17,4.0,True
+PROD_000696,Samsung Galaxy M31 64GB Gold,Electronics,Smartphones,Samsung,0.23,4.0,True
+PROD_001824,OnePlus TWS Deluxe,Electronics,Audio,OnePlus,0.07,3.9,True
+PROD_000701,OnePlus OnePlus 8 128GB White,Electronics,Smartphones,OnePlus,0.18,4.2,True
+PROD_000723,Xiaomi Mi 10 64GB Black,Electronics,Smartphones,Xiaomi,0.24,3.2,True
+PROD_000524,Samsung Galaxy Note 10 128GB White,Electronics,Smartphones,Samsung,0.16,4.6,True
+PROD_000671,Samsung Galaxy S20 256GB Blue,Electronics,Smartphones,Samsung,0.19,4.4,True
+PROD_000748,Realme Realme X50 Pro 64GB Blue,Electronics,Smartphones,Realme,0.24,3.6,True
+PROD_001721,Xiaomi Galaxy Tab 4GB RAM Black,Electronics,Tablets,Xiaomi,0.43,3.3,False
+PROD_000482,Apple iPhone 11 64GB White,Electronics,Smartphones,Apple,0.23,4.0,TRUE
+PROD_001852,Audio-Technica Neckband Deluxe,Electronics,Audio,Audio-Technica,0.54,3.7,True
+PROD_000535,OnePlus OnePlus 7 64GB White,Electronics,Smartphones,OnePlus,0.16,4.1,True
+PROD_000647,Apple iPhone 12 Pro 128GB White,Electronics,Smartphones,Apple,0.2,3.8,False
+PROD_000631,Oppo Reno 64GB Black,Electronics,Smartphones,Oppo,0.21,3.6,True
+PROD_000337,Apple iPhone XR 128GB Black,Electronics,Smartphones,Apple,0.21,3.2,False
+PROD_000381,Samsung Galaxy A8+ 256GB Black,Electronics,Smartphones,Samsung,0.22,3.3,True
+PROD_000782,Oppo A52 64GB Black,Electronics,Smartphones,Oppo,0.16,4.4,True
+PROD_000781,Oppo F17 128GB White,Electronics,Smartphones,Oppo,0.18,3.5,1
+PROD_000861,OnePlus OnePlus Nord 2 256GB White,Electronics,Smartphones,OnePlus,0.21,4.7,True
+PROD_001859,Skullcandy Earbuds,Electronics,Audio,Skullcandy,0.58,3.4,True
+PROD_000510,Samsung Galaxy S10 64GB Blue,Electronics,Smartphones,Samsung,0.24,4.0,TRUE
+PROD_000531,Samsung Galaxy A50 256GB Blue,Electronics,Smartphones,Samsung,0.2,3.5,True
+PROD_001572,ASUS Inspiron 8GB RAM Black,Electronics,Laptops,ASUS,1.37,4.2,True
+PROD_001969,Fire-Boltt Tracker Premium,Electronics,Smart Watch,Fire-Boltt,0.08,4.2,True
+PROD_001878,Apple Band Premium,Electronics,Smart Watch,Apple,0.05,3.5,0
+PROD_000712,OnePlus OnePlus Nord 64GB White,Electronics,Smartphones,OnePlus,0.21,3.9,True
+PROD_000784,Oppo A52 64GB White,Electronics,Smartphones,Oppo,0.17,3.5,True
+PROD_000843,Samsung Galaxy A52 128GB White,Electronics,Smartphones,Samsung,0.18,3.6,False
+PROD_000672,Samsung Galaxy S20 64GB Gold,Electronics,Smartphones,Samsung,0.15,3.6,False
+PROD_001999,LG OLED TV,Electronics,TV & Entertainment,LG,25.63,3.5,TRUE
+PROD_000761,Vivo V19 256GB Black,Electronics,Smartphones,Vivo,0.23,3.8,True
+PROD_001904,Xiaomi Tracker Premium,Electronics,Smart Watch,Xiaomi,0.06,4.1,False
+PROD_000598,Realme Realme XT 128GB Blue,Electronics,Smartphones,Realme,0.21,3.7,True
+PROD_000768,Vivo V20 128GB White,Electronics,Smartphones,Vivo,0.22,4.3,True
+PROD_000532,Samsung Galaxy A50 64GB Gold,Electronics,Smartphones,Samsung,0.17,4.0,True
+PROD_000736,Realme Realme 6 128GB Black,Electronics,Smartphones,Realme,0.23,4.6,True
+PROD_000609,Vivo V15 Pro 128GB White,Electronics,Smartphones,Vivo,0.25,3.3,True
+PROD_000680,Samsung Galaxy S20+ 256GB Blue,Electronics,Smartphones,Samsung,0.22,3.3,True
+PROD_000848,OnePlus OnePlus 9 128GB White,Electronics,Smartphones,OnePlus,0.2,4.1,False
+PROD_001918,Amazfit Sports Watch Premium,Electronics,Smart Watch,Amazfit,0.05,3.7,True
+PROD_000461,Oppo F9 128GB Black,Electronics,Smartphones,Oppo,0.19,4.3,TRUE
+PROD_000517,Samsung Galaxy S10+ 256GB White,Electronics,Smartphones,Samsung,0.16,3.5,True
+PROD_001912,Amazfit Band,Electronics,Smart Watch,Amazfit,0.04,3.7,True
+PROD_000595,Realme Realme XT 64GB White,Electronics,Smartphones,Realme,0.18,3.5,True
+PROD_000635,Oppo Reno 64GB Blue,Electronics,Smartphones,Oppo,0.21,4.0,True
+PROD_000528,Samsung Galaxy A50 128GB White,Electronics,Smartphones,Samsung,0.22,4.0,True
+PROD_000514,Samsung Galaxy S10+ 256GB Black,Electronics,Smartphones,Samsung,0.21,4.0,True
+PROD_000634,Oppo Reno 128GB White,Electronics,Smartphones,Oppo,0.25,3.6,True
+PROD_000425,Realme Realme 2 64GB Black,Electronics,Smartphones,Realme,0.2,4.1,True
+PROD_001656,Alienware VivoBook 4GB RAM Silver,Electronics,Laptops,Alienware,1.24,3.8,FALSE
+PROD_000937,Oppo A74 128GB Blue,Electronics,Smartphones,Oppo,0.23,3.9,True
+PROD_000417,Realme Realme 1 64GB Black,Electronics,Smartphones,Realme,0.15,4.6,True
+PROD_000353,Apple iPhone XS Max 64GB White,Electronics,Smartphones,Apple,0.19,3.4,True
+PROD_000677,Samsung Galaxy S20+ 128GB White,Electronics,Smartphones,Samsung,0.18,3.7,True
+PROD_000838,Samsung Galaxy Note 21 128GB White,Electronics,Smartphones,Samsung,0.18,4.6,False
+PROD_000904,Realme Realme Narzo 30 64GB Blue,Electronics,Smartphones,Realme,0.19,3.8,False
+PROD_000653,Apple iPhone 12 Pro Max 256GB White,Electronics,Smartphones,Apple,0.23,3.9,True
+PROD_000824,Samsung Galaxy S21 256GB Black,Electronics,Smartphones,Samsung,0.18,3.7,True
+PROD_000888,Realme Realme 8 256GB Black,Electronics,Smartphones,Realme,0.16,4.1,True
+PROD_000569,Xiaomi Mi A3 64GB Blue,Electronics,Smartphones,Xiaomi,0.21,3.7,True
+PROD_000443,Vivo V11 128GB White,Electronics,Smartphones,Vivo,0.2,4.0,True
+PROD_001879,Apple Tracker,Electronics,Smart Watch,Apple,0.07,4.5,True
+PROD_000627,Oppo F11 Pro 128GB Black,Electronics,Smartphones,Oppo,0.15,4.4,True
+PROD_000654,Apple iPhone 12 Pro Max 64GB Blue,Electronics,Smartphones,Apple,0.19,4.6,True
+PROD_000601,Vivo V15 64GB White,Electronics,Smartphones,Vivo,0.23,4.0,True
+PROD_001588,Acer ThinkPad 4GB RAM Silver,Electronics,Laptops,Acer,1.86,4.7,True
+PROD_000822,Samsung Galaxy S21 64GB Black,Electronics,Smartphones,Samsung,0.18,3.3,True
+PROD_001745,Realme Tab M10 4GB RAM Silver,Electronics,Tablets,Realme,0.57,3.1,True
+PROD_000455,Vivo Y95 128GB Black,Electronics,Smartphones,Vivo,0.22,4.3,False
+PROD_000872,Xiaomi Mi 11 256GB Blue,Electronics,Smartphones,Xiaomi,0.22,4.0,True
+PROD_000795,Apple iPhone 13 64GB Black,Electronics,Smartphones,Apple,0.19,3.8,True
+PROD_001664,Alienware MacBook 4GB RAM Silver,Electronics,Laptops,Alienware,1.62,3.0,True
+PROD_001850,Audio-Technica Neckband,Electronics,Audio,Audio-Technica,0.24,4.8,True
+PROD_001906,Xiaomi Sports Watch Premium,Electronics,Smart Watch,Xiaomi,0.07,4.2,False
+PROD_001608,Apple ThinkPad 4GB RAM Black,Electronics,Laptops,Apple,1.7,4.5,True
+PROD_000380,Samsung Galaxy A8+ 128GB Black,Electronics,Smartphones,Samsung,0.15,4.3,True
+PROD_000708,OnePlus OnePlus 8 Pro 128GB White,Electronics,Smartphones,OnePlus,0.2,3.6,True
+PROD_000758,Realme Realme Narzo 10 128GB Blue,Electronics,Smartphones,Realme,0.24,3.5,Yes
+PROD_001764,JBL Gaming Headset,Electronics,Audio,JBL,0.71,3.3,True
+PROD_000642,Apple iPhone 12 128GB White,Electronics,Smartphones,Apple,0.17,4.0,True
+PROD_000820,Apple iPhone 13 mini 128GB Blue,Electronics,Smartphones,Apple,0.23,3.7,True
+PROD_000441,Vivo V11 128GB Black,Electronics,Smartphones,Vivo,0.23,4.4,True
+PROD_001670,Alienware Ultrabook 4GB RAM Silver,Electronics,Laptops,Alienware,1.88,3.2,True
+PROD_001833,Sennheiser Bluetooth Speaker,Electronics,Audio,Sennheiser,0.41,3.5,True
+PROD_000412,Xiaomi Mi A2 64GB Black,Electronics,Smartphones,Xiaomi,0.23,3.3,True
+PROD_000576,Xiaomi Redmi K20 128GB White,Electronics,Smartphones,Xiaomi,0.15,4.7,No
+PROD_000395,OnePlus OnePlus 6T 64GB Blue,Electronics,Smartphones,OnePlus,0.18,4.0,True
+PROD_000738,Realme Realme 6 128GB White,Electronics,Smartphones,Realme,0.24,3.9,True
+PROD_001834,Sennheiser Bluetooth Speaker Premium,Electronics,Audio,Sennheiser,0.2,3.2,True
+PROD_000886,Realme Realme 8 64GB Black,Electronics,Smartphones,Realme,0.16,4.0,True
+PROD_000818,Apple iPhone 13 mini 256GB White,Electronics,Smartphones,Apple,0.17,3.4,True
+PROD_001743,Realme Galaxy Tab 8GB RAM Silver,Electronics,Tablets,Realme,0.67,4.0,True
+PROD_000840,Samsung Galaxy A52 64GB Black,Electronics,Smartphones,Samsung,0.2,4.0,True
+PROD_000835,Samsung Galaxy Note 21 64GB Black,Electronics,Smartphones,Samsung,0.16,4.5,TRUE
+PROD_000887,Realme Realme 8 128GB Black,Electronics,Smartphones,Realme,0.19,4.6,True
+PROD_001936,Garmin Band,Electronics,Smart Watch,Garmin,0.05,4.2,True
+PROD_000409,Xiaomi Redmi 5A 128GB White,Electronics,Smartphones,Xiaomi,0.2,3.4,True
+PROD_000854,OnePlus OnePlus 9 Pro 64GB White,Electronics,Smartphones,OnePlus,0.17,4.0,False
+PROD_000864,OnePlus OnePlus Nord 2 64GB Gold,Electronics,Smartphones,OnePlus,0.24,3.3,True
+PROD_000623,Oppo F11 64GB White,Electronics,Smartphones,Oppo,0.22,4.6,True
+PROD_000502,Apple iPhone 11 Pro Max 64GB Blue,Electronics,Smartphones,Apple,0.22,4.4,True
+PROD_000599,Vivo V15 64GB Black,Electronics,Smartphones,Vivo,0.19,4.1,True
+PROD_000541,OnePlus OnePlus 7 Pro 64GB Black,Electronics,Smartphones,OnePlus,0.24,3.6,True
+PROD_000676,Samsung Galaxy S20+ 64GB White,Electronics,Smartphones,Samsung,0.22,4.3,True
+PROD_000560,Xiaomi Redmi Note 7 64GB White,Electronics,Smartphones,Xiaomi,0.25,4.0,True
+PROD_000817,Apple iPhone 13 mini 128GB White,Electronics,Smartphones,Apple,0.16,3.9,True
+PROD_000464,Oppo F9 128GB White,Electronics,Smartphones,Oppo,0.18,3.6,False
+PROD_001989,Samsung Android TV Premium,Electronics,TV & Entertainment,Samsung,42.38,3.5,False
+PROD_000589,Realme Realme X 128GB White,Electronics,Smartphones,Realme,0.23,4.2,True
+PROD_000625,Oppo F11 256GB White,Electronics,Smartphones,Oppo,0.24,3.3,True
+PROD_000492,Apple iPhone 11 Pro 128GB White,Electronics,Smartphones,Apple,0.22,3.7,False
+PROD_000495,Apple iPhone 11 Pro 128GB Blue,Electronics,Smartphones,Apple,0.16,3.2,1
+PROD_000693,Samsung Galaxy M31 128GB White,Electronics,Smartphones,Samsung,0.18,3.9,True
+PROD_001532,HP Gaming 8GB RAM Black,Electronics,Laptops,HP,1.31,3.6,True
+PROD_000769,Vivo V20 256GB White,Electronics,Smartphones,Vivo,0.22,3.9,True
+PROD_001977,Samsung Smart TV,Electronics,TV & Entertainment,Samsung,33.83,3.6,True
+PROD_000810,Apple iPhone 13 Pro Max 128GB White,Electronics,Smartphones,Apple,0.24,4.2,True
+PROD_000759,Vivo V19 64GB Black,Electronics,Smartphones,Vivo,0.23,3.9,False
+PROD_000423,Realme Realme 1 64GB Gold,Electronics,Smartphones,Realme,0.23,4.2,True
+PROD_001862,Skullcandy Headphones,Electronics,Audio,Skullcandy,0.61,4.5,True
+PROD_000883,Xiaomi Poco F3 64GB White,Electronics,Smartphones,Xiaomi,0.16,4.2,True
+PROD_000802,Apple iPhone 13 Pro 64GB Black,Electronics,Smartphones,Apple,0.25,3.3,True
+PROD_000931,Oppo F19 128GB White,Electronics,Smartphones,Oppo,0.24,4.5,True
+PROD_000485,Apple iPhone 11 64GB Blue,Electronics,Smartphones,Apple,0.19,3.5,True
+PROD_000900,Realme Realme Narzo 30 64GB Black,Electronics,Smartphones,Realme,0.24,4.6,False
+PROD_000930,Oppo F19 64GB White,Electronics,Smartphones,Oppo,0.22,3.5,True
+PROD_000350,Apple iPhone XS Max 64GB Black,Electronics,Smartphones,Apple,0.23,4.3,False
+PROD_000490,Apple iPhone 11 Pro 256GB Black,Electronics,Smartphones,Apple,0.19,4.3,True
+PROD_000624,Oppo F11 128GB White,Electronics,Smartphones,Oppo,0.18,4.6,True
+PROD_001531,HP Gaming 8GB RAM Silver,Electronics,Laptops,HP,1.98,4.0,False
+PROD_001858,Audio-Technica Gaming Headset Deluxe,Electronics,Audio,Audio-Technica,0.53,3.1,False
+PROD_000499,Apple iPhone 11 Pro Max 64GB White,Electronics,Smartphones,Apple,0.2,3.6,True
+PROD_000754,Realme Realme Narzo 10 64GB White,Electronics,Smartphones,Realme,0.22,3.9,False
+PROD_000472,Oppo R17 Pro 64GB Black,Electronics,Smartphones,Oppo,0.16,3.4,True
+PROD_000944,Oppo Reno 6 128GB White,Electronics,Smartphones,Oppo,0.21,4.1,TRUE
+PROD_000915,Vivo X60 128GB White,Electronics,Smartphones,Vivo,0.16,3.6,True
+PROD_000371,Samsung Galaxy Note 9 64GB Black,Electronics,Smartphones,Samsung,0.17,3.7,1
+PROD_000345,Apple iPhone XS 128GB White,Electronics,Smartphones,Apple,0.19,4.0,True
+PROD_001809,Realme Gaming Headset Premium,Electronics,Audio,Realme,0.19,4.2,True
+PROD_000537,OnePlus OnePlus 7 256GB White,Electronics,Smartphones,OnePlus,0.25,3.4,True
+PROD_000553,OnePlus OnePlus 7T 64GB Blue,Electronics,Smartphones,OnePlus,0.19,3.7,1
+PROD_000668,Samsung Galaxy S20 128GB White,Electronics,Smartphones,Samsung,0.21,3.2,True
+PROD_000867,Xiaomi Mi 11 256GB Black,Electronics,Smartphones,Xiaomi,0.23,4.3,True
+PROD_000924,Vivo Y33s 128GB White,Electronics,Smartphones,Vivo,0.17,3.3,True
+PROD_000436,Realme Realme C1 128GB White,Electronics,Smartphones,Realme,0.22,4.5,True
+PROD_000933,Oppo A74 128GB Black,Electronics,Smartphones,Oppo,0.15,4.2,True
+PROD_000494,Apple iPhone 11 Pro 64GB Blue,Electronics,Smartphones,Apple,0.25,4.2,True
+PROD_000874,Xiaomi Redmi Note 10 128GB Black,Electronics,Smartphones,Xiaomi,0.15,3.5,True
+PROD_000545,OnePlus OnePlus 7 Pro 128GB White,Electronics,Smartphones,OnePlus,0.21,4.0,True
+PROD_000399,Xiaomi Poco F1 64GB White,Electronics,Smartphones,Xiaomi,0.16,3.7,True
+PROD_000603,Vivo V15 64GB Blue,Electronics,Smartphones,Vivo,0.16,4.1,True
+PROD_000351,Apple iPhone XS Max 128GB Black,Electronics,Smartphones,Apple,0.17,3.2,True
+PROD_000823,Samsung Galaxy S21 128GB Black,Electronics,Smartphones,Samsung,0.21,3.4,True
+PROD_002004,LG Chromecast,Electronics,TV & Entertainment,LG,18.82,4.2,True
+PROD_000362,Samsung Galaxy S9 128GB White,Electronics,Smartphones,Samsung,0.19,3.6,True
+PROD_000760,Vivo V19 128GB Black,Electronics,Smartphones,Vivo,0.16,3.6,True
+PROD_000669,Samsung Galaxy S20 64GB Blue,Electronics,Smartphones,Samsung,0.18,4.5,TRUE
+PROD_000405,Xiaomi Redmi 5A 64GB Black,Electronics,Smartphones,Xiaomi,0.18,4.3,True
+PROD_000615,Vivo S1 64GB White,Electronics,Smartphones,Vivo,0.19,3.8,True
+PROD_000496,Apple iPhone 11 Pro Max 64GB Black,Electronics,Smartphones,Apple,0.18,3.6,False
+PROD_000690,Samsung Galaxy M31 128GB Black,Electronics,Smartphones,Samsung,0.23,3.4,True
+PROD_000606,Vivo V15 Pro 128GB Black,Electronics,Smartphones,Vivo,0.22,3.7,True
+PROD_000369,Samsung Galaxy S9+ 128GB Blue,Electronics,Smartphones,Samsung,0.22,4.7,True
+PROD_000815,Apple iPhone 13 mini 128GB Black,Electronics,Smartphones,Apple,0.18,4.0,True
+PROD_000801,Apple iPhone 13 256GB Blue,Electronics,Smartphones,Apple,0.24,3.4,False
+PROD_001867,Skullcandy Neckband Premium,Electronics,Audio,Skullcandy,0.06,4.6,True
+PROD_000342,Apple iPhone XS 64GB Black,Electronics,Smartphones,Apple,0.19,4.6,False
+PROD_001744,Realme Galaxy Tab 8GB RAM Black,Electronics,Tablets,Realme,0.45,3.6,False
+PROD_000356,Apple iPhone XS Max 64GB Blue,Electronics,Smartphones,Apple,0.19,3.4,True
+PROD_001913,Amazfit Band Premium,Electronics,Smart Watch,Amazfit,0.04,4.8,True
+PROD_000565,Xiaomi Mi A3 128GB Black,Electronics,Smartphones,Xiaomi,0.19,3.7,True
+PROD_000447,Vivo V11 Pro 128GB Black,Electronics,Smartphones,Vivo,0.22,3.4,Yes
+PROD_001574,ASUS Pavilion 4GB RAM Black,Electronics,Laptops,ASUS,1.7,3.9,True
+PROD_000853,OnePlus OnePlus 9 Pro 128GB Black,Electronics,Smartphones,OnePlus,0.17,3.3,1
+PROD_000368,Samsung Galaxy S9+ 64GB Blue,Electronics,Smartphones,Samsung,0.22,3.8,True
+PROD_001952,Noise Band Deluxe,Electronics,Smart Watch,Noise,0.06,3.1,True
+PROD_001607,Apple ThinkPad 4GB RAM Silver,Electronics,Laptops,Apple,1.33,3.6,True
+PROD_000468,Oppo A3s 256GB Black,Electronics,Smartphones,Oppo,0.17,4.3,True
+PROD_000604,Vivo V15 128GB Blue,Electronics,Smartphones,Vivo,0.18,3.2,True
+PROD_000718,Xiaomi Redmi Note 9 64GB White,Electronics,Smartphones,Xiaomi,0.22,4.7,True
+PROD_001662,Alienware Aspire 8GB RAM Silver,Electronics,Laptops,Alienware,1.64,4.6,True
+PROD_001668,Alienware Gaming 8GB RAM Silver,Electronics,Laptops,Alienware,2.03,3.6,True
+PROD_000699,OnePlus OnePlus 8 256GB Black,Electronics,Smartphones,OnePlus,0.19,4.6,True
+PROD_000910,Vivo V21 64GB White,Electronics,Smartphones,Vivo,0.21,4.2,True
+PROD_000656,Apple iPhone 12 Pro Max 256GB Blue,Electronics,Smartphones,Apple,0.16,3.8,True
+PROD_000397,Xiaomi Poco F1 64GB Black,Electronics,Smartphones,Xiaomi,0.2,3.3,False
+PROD_000421,Realme Realme 1 64GB Blue,Electronics,Smartphones,Realme,0.25,3.6,True
+PROD_000936,Oppo A74 64GB Blue,Electronics,Smartphones,Oppo,0.23,4.0,True
+PROD_001580,ASUS Gaming 4GB RAM Silver,Electronics,Laptops,ASUS,1.62,4.4,True
+PROD_000715,Xiaomi Redmi Note 9 64GB Black,Electronics,Smartphones,Xiaomi,0.21,4.3,True
+PROD_000543,OnePlus OnePlus 7 Pro 256GB Black,Electronics,Smartphones,OnePlus,0.24,3.8,True
+PROD_000831,Samsung Galaxy S21+ 128GB Black,Electronics,Smartphones,Samsung,0.24,3.8,True
+PROD_000665,Samsung Galaxy S20 64GB Black,Electronics,Smartphones,Samsung,0.16,3.8,FALSE
+PROD_000691,Samsung Galaxy M31 256GB Black,Electronics,Smartphones,Samsung,0.23,3.3,True
+PROD_001822,OnePlus TWS,Electronics,Audio,OnePlus,0.65,4.8,True
+PROD_000811,Apple iPhone 13 Pro Max 256GB White,Electronics,Smartphones,Apple,0.24,3.5,True
+PROD_000469,Oppo A3s 64GB White,Electronics,Smartphones,Oppo,0.24,3.8,True
+PROD_001669,Alienware Gaming 8GB RAM Black,Electronics,Laptops,Alienware,1.51,4.7,True
+PROD_001911,Amazfit Watch Premium,Electronics,Smart Watch,Amazfit,0.05,4.0,False
+PROD_000704,OnePlus OnePlus 8 Pro 64GB Black,Electronics,Smartphones,OnePlus,0.18,3.8,False
+PROD_001836,Sennheiser Neckband,Electronics,Audio,Sennheiser,0.75,3.9,True
+PROD_000762,Vivo V19 64GB White,Electronics,Smartphones,Vivo,0.19,4.2,True
+PROD_000618,Vivo S1 128GB Blue,Electronics,Smartphones,Vivo,0.22,4.1,True
+PROD_001847,Audio-Technica Bluetooth Speaker,Electronics,Audio,Audio-Technica,0.07,3.7,1
+PROD_000619,Vivo S1 256GB Blue,Electronics,Smartphones,Vivo,0.22,4.3,True
+PROD_000571,Xiaomi Mi A3 256GB Blue,Electronics,Smartphones,Xiaomi,0.25,4.5,True
+PROD_000682,Samsung Galaxy Note 20 128GB Black,Electronics,Smartphones,Samsung,0.21,3.6,True
+PROD_000778,Oppo F17 128GB Black,Electronics,Smartphones,Oppo,0.16,4.2,True
+PROD_000590,Realme Realme X 256GB White,Electronics,Smartphones,Realme,0.21,3.3,True
+PROD_000839,Samsung Galaxy Note 21 256GB White,Electronics,Smartphones,Samsung,0.22,4.1,True
+PROD_000465,Oppo F9 256GB White,Electronics,Smartphones,Oppo,0.18,4.3,True
+PROD_000683,Samsung Galaxy Note 20 256GB Black,Electronics,Smartphones,Samsung,0.16,4.0,True
+PROD_000500,Apple iPhone 11 Pro Max 128GB White,Electronics,Smartphones,Apple,0.22,3.8,False
+PROD_000501,Apple iPhone 11 Pro Max 256GB White,Electronics,Smartphones,Apple,0.17,4.1,True
+PROD_000479,Oppo R17 Pro 64GB Gold,Electronics,Smartphones,Oppo,0.16,4.4,True
+PROD_000796,Apple iPhone 13 128GB Black,Electronics,Smartphones,Apple,0.22,4.2,True
+PROD_001535,Dell ThinkPad 4GB RAM Silver,Electronics,Laptops,Dell,2.32,3.2,True
+PROD_000650,Apple iPhone 12 Pro Max 128GB Black,Electronics,Smartphones,Apple,0.25,4.0,False
+PROD_000348,Apple iPhone XS 128GB Blue,Electronics,Smartphones,Apple,0.25,4.5,False
+PROD_000905,Realme Realme Narzo 30 128GB Blue,Electronics,Smartphones,Realme,0.23,3.9,True
+PROD_000787,Oppo Reno 4 Pro 64GB Black,Electronics,Smartphones,Oppo,0.19,4.2,True
+PROD_000557,Xiaomi Redmi Note 7 64GB Black,Electronics,Smartphones,Xiaomi,0.23,4.1,True
+PROD_000921,Vivo Y33s 128GB Black,Electronics,Smartphones,Vivo,0.23,3.4,True
+PROD_001794,Boat Gaming Headset Premium,Electronics,Audio,Boat,0.21,4.2,True
+PROD_001797,Realme Earbuds Deluxe,Electronics,Audio,Realme,0.21,3.8,False
+PROD_000600,Vivo V15 128GB Black,Electronics,Smartphones,Vivo,0.22,3.6,True
+PROD_000477,Oppo R17 Pro 128GB Blue,Electronics,Smartphones,Oppo,0.2,3.8,True
+PROD_000929,Oppo F19 128GB Black,Electronics,Smartphones,Oppo,0.22,3.3,True
+PROD_000923,Vivo Y33s 64GB White,Electronics,Smartphones,Vivo,0.18,3.6,True
+PROD_000870,Xiaomi Mi 11 64GB Blue,Electronics,Smartphones,Xiaomi,0.22,3.6,1
+PROD_000382,Samsung Galaxy A8+ 64GB White,Electronics,Smartphones,Samsung,0.24,4.1,True
+PROD_001666,Alienware MacBook 8GB RAM Silver,Electronics,Laptops,Alienware,1.84,3.4,False
+PROD_000651,Apple iPhone 12 Pro Max 64GB White,Electronics,Smartphones,Apple,0.17,3.9,True
+PROD_000498,Apple iPhone 11 Pro Max 256GB Black,Electronics,Smartphones,Apple,0.18,3.6,True
+PROD_001756,JBL Bluetooth Speaker,Electronics,Audio,JBL,0.75,3.4,True
+PROD_000746,Realme Realme X50 Pro 64GB White,Electronics,Smartphones,Realme,0.15,4.3,True
+PROD_001627,MSI ThinkPad 4GB RAM Black,Electronics,Laptops,MSI,2.61,3.7,Yes
+PROD_000343,Apple iPhone XS 128GB Black,Electronics,Smartphones,Apple,0.24,3.8,True
+PROD_000689,Samsung Galaxy M31 64GB Black,Electronics,Smartphones,Samsung,0.2,3.8,0
+PROD_000542,OnePlus OnePlus 7 Pro 128GB Black,Electronics,Smartphones,OnePlus,0.22,3.3,True
+PROD_000420,Realme Realme 1 128GB White,Electronics,Smartphones,Realme,0.23,3.6,True
+PROD_000503,Apple iPhone 11 Pro Max 128GB Blue,Electronics,Smartphones,Apple,0.15,4.3,True
+PROD_000454,Vivo Y95 64GB Black,Electronics,Smartphones,Vivo,0.2,3.5,True
+PROD_000451,Vivo V11 Pro 256GB White,Electronics,Smartphones,Vivo,0.23,4.0,True
+PROD_000632,Oppo Reno 128GB Black,Electronics,Smartphones,Oppo,0.24,4.3,False
+PROD_000925,Vivo Y33s 256GB White,Electronics,Smartphones,Vivo,0.18,3.7,True
+PROD_000558,Xiaomi Redmi Note 7 128GB Black,Electronics,Smartphones,Xiaomi,0.2,4.5,True
+PROD_001547,Dell MacBook 4GB RAM Black,Electronics,Laptops,Dell,1.63,3.4,True
+PROD_000809,Apple iPhone 13 Pro Max 64GB White,Electronics,Smartphones,Apple,0.19,3.3,True
+PROD_000341,Apple iPhone XR 128GB Blue,Electronics,Smartphones,Apple,0.23,4.1,True
+PROD_000755,Realme Realme Narzo 10 128GB White,Electronics,Smartphones,Realme,0.25,4.0,True
+PROD_001654,Alienware Pavilion 4GB RAM Silver,Electronics,Laptops,Alienware,1.85,3.6,1
+PROD_001559,Lenovo Aspire 4GB RAM Silver,Electronics,Laptops,Lenovo,1.66,3.9,False
+PROD_000480,Apple iPhone 11 64GB Black,Electronics,Smartphones,Apple,0.23,3.2,True
+PROD_000695,Samsung Galaxy M31 128GB Blue,Electronics,Smartphones,Samsung,0.23,4.2,True
+PROD_000355,Apple iPhone XS Max 256GB White,Electronics,Smartphones,Apple,0.18,4.1,True
+PROD_001602,Acer Gaming 4GB RAM Silver,Electronics,Laptops,Acer,1.76,4.2,True
+PROD_001848,Audio-Technica Bluetooth Speaker Premium,Electronics,Audio,Audio-Technica,0.55,3.1,True
+PROD_000879,Xiaomi Redmi Note 10 64GB Blue,Electronics,Smartphones,Xiaomi,0.24,4.4,True
+PROD_000721,Xiaomi Redmi Note 9 128GB Blue,Electronics,Smartphones,Xiaomi,0.15,4.1,True
+PROD_000344,Apple iPhone XS 64GB White,Electronics,Smartphones,Apple,0.18,4.1,True
+PROD_000679,Samsung Galaxy S20+ 128GB Blue,Electronics,Smartphones,Samsung,0.25,4.3,True
+PROD_000379,Samsung Galaxy A8+ 64GB Black,Electronics,Smartphones,Samsung,0.2,3.8,True
+PROD_000459,Vivo Y95 128GB Blue,Electronics,Smartphones,Vivo,0.19,3.9,TRUE
+PROD_000871,Xiaomi Mi 11 128GB Blue,Electronics,Smartphones,Xiaomi,0.18,3.8,True
+PROD_001810,Realme Gaming Headset Deluxe,Electronics,Audio,Realme,0.24,4.7,True
+PROD_000659,Apple iPhone SE (2nd gen) 256GB Black,Electronics,Smartphones,Apple,0.15,3.3,TRUE
+PROD_000460,Oppo F9 64GB Black,Electronics,Smartphones,Oppo,0.16,3.3,True
+PROD_000377,Samsung Galaxy Note 9 64GB Blue,Electronics,Smartphones,Samsung,0.17,4.2,True
+PROD_001624,Apple Ultrabook 8GB RAM Silver,Electronics,Laptops,Apple,2.04,4.7,True
+PROD_000352,Apple iPhone XS Max 256GB Black,Electronics,Smartphones,Apple,0.17,4.6,True
+PROD_000336,Apple iPhone XR 64GB Black,Electronics,Smartphones,Apple,0.22,3.9,True
+PROD_000800,Apple iPhone 13 128GB Blue,Electronics,Smartphones,Apple,0.2,4.6,1
+PROD_000770,Vivo Y20 64GB Black,Electronics,Smartphones,Vivo,0.21,3.8,True
+PROD_000833,Samsung Galaxy S21+ 64GB White,Electronics,Smartphones,Samsung,0.17,4.1,True
+PROD_001953,Noise Tracker,Electronics,Smart Watch,Noise,0.08,4.5,True
+PROD_001942,Garmin Sports Watch,Electronics,Smart Watch,Garmin,0.07,4.5,True
+PROD_001520,HP ThinkPad 4GB RAM Black,Electronics,Laptops,HP,1.72,3.3,True
+PROD_000880,Xiaomi Redmi Note 10 128GB Blue,Electronics,Smartphones,Xiaomi,0.24,3.5,FALSE
+PROD_000398,Xiaomi Poco F1 128GB Black,Electronics,Smartphones,Xiaomi,0.22,4.7,True
+PROD_000806,Apple iPhone 13 Pro Max 64GB Black,Electronics,Smartphones,Apple,0.2,3.9,True
+PROD_000511,Samsung Galaxy S10 128GB Blue,Electronics,Smartphones,Samsung,0.16,3.8,True
+PROD_000515,Samsung Galaxy S10+ 64GB White,Electronics,Smartphones,Samsung,0.17,3.4,True
+PROD_001933,Garmin Watch,Electronics,Smart Watch,Garmin,0.06,4.0,True
+PROD_000645,Apple iPhone 12 Pro 256GB Black,Electronics,Smartphones,Apple,0.22,3.4,False
+PROD_000785,Oppo A52 128GB White,Electronics,Smartphones,Oppo,0.19,4.5,True
+PROD_000594,Realme Realme XT 128GB Black,Electronics,Smartphones,Realme,0.22,3.3,1
+PROD_001550,Dell Ultrabook 4GB RAM Black,Electronics,Laptops,Dell,2.39,3.1,True
+PROD_000392,OnePlus OnePlus 6T 64GB White,Electronics,Smartphones,OnePlus,0.17,4.0,True
+PROD_000453,Vivo V11 Pro 128GB Blue,Electronics,Smartphones,Vivo,0.23,4.3,True
+PROD_001594,Acer Pavilion 8GB RAM Silver,Electronics,Laptops,Acer,2.46,3.4,False
+PROD_000884,Xiaomi Poco F3 128GB White,Electronics,Smartphones,Xiaomi,0.21,3.6,True
+PROD_001621,Apple Gaming 8GB RAM Silver,Electronics,Laptops,Apple,2.3,3.2,True
+PROD_000805,Apple iPhone 13 Pro 128GB White,Electronics,Smartphones,Apple,0.22,3.2,Yes
+PROD_001556,Lenovo Pavilion 4GB RAM Black,Electronics,Laptops,Lenovo,1.48,4.7,True
+PROD_000750,Realme Realme X50 Pro 256GB Blue,Electronics,Smartphones,Realme,0.16,3.8,True
+PROD_001650,Alienware ThinkPad 8GB RAM Black,Electronics,Laptops,Alienware,1.24,4.1,True
+PROD_000551,OnePlus OnePlus 7T 64GB White,Electronics,Smartphones,OnePlus,0.18,3.7,True
+PROD_000649,Apple iPhone 12 Pro Max 64GB Black,Electronics,Smartphones,Apple,0.17,4.4,False
+PROD_000836,Samsung Galaxy Note 21 128GB Black,Electronics,Smartphones,Samsung,0.2,3.8,False
+PROD_000819,Apple iPhone 13 mini 64GB Blue,Electronics,Smartphones,Apple,0.17,4.1,True
+PROD_000630,Oppo F11 Pro 128GB White,Electronics,Smartphones,Oppo,0.18,4.2,False
+PROD_000821,Apple iPhone 13 mini 256GB Blue,Electronics,Smartphones,Apple,0.25,3.5,False
+PROD_000697,OnePlus OnePlus 8 64GB Black,Electronics,Smartphones,OnePlus,0.25,4.1,True
+PROD_000473,Oppo R17 Pro 128GB Black,Electronics,Smartphones,Oppo,0.24,4.0,True
+PROD_000777,Oppo F17 64GB Black,Electronics,Smartphones,Oppo,0.19,4.6,True
+PROD_001845,Audio-Technica Headphones,Electronics,Audio,Audio-Technica,0.45,3.6,True
+PROD_000462,Oppo F9 256GB Black,Electronics,Smartphones,Oppo,0.21,3.4,True
+PROD_000803,Apple iPhone 13 Pro 128GB Black,Electronics,Smartphones,Apple,0.23,3.8,True
+PROD_000719,Xiaomi Redmi Note 9 128GB White,Electronics,Smartphones,Xiaomi,0.19,3.3,True
+PROD_001659,Alienware VivoBook 8GB RAM Black,Electronics,Laptops,Alienware,1.65,4.7,False
+PROD_001655,Alienware Pavilion 4GB RAM Black,Electronics,Laptops,Alienware,1.82,3.9,True
+PROD_000799,Apple iPhone 13 64GB Blue,Electronics,Smartphones,Apple,0.2,4.5,True
+PROD_000639,Apple iPhone 12 64GB Black,Electronics,Smartphones,Apple,0.18,3.9,False
+PROD_000798,Apple iPhone 13 128GB White,Electronics,Smartphones,Apple,0.21,4.1,True
+PROD_000724,Xiaomi Mi 10 128GB Black,Electronics,Smartphones,Xiaomi,0.16,4.6,True
+PROD_000636,Oppo Reno 128GB Blue,Electronics,Smartphones,Oppo,0.22,4.1,False
+PROD_000804,Apple iPhone 13 Pro 64GB White,Electronics,Smartphones,Apple,0.21,3.9,FALSE
+PROD_000939,Oppo A74 64GB Gold,Electronics,Smartphones,Oppo,0.19,3.6,True
+PROD_001801,Realme Bluetooth Speaker Premium,Electronics,Audio,Realme,0.28,4.4,True
+PROD_000591,Realme Realme X 64GB Blue,Electronics,Smartphones,Realme,0.19,3.8,True
+PROD_000566,Xiaomi Mi A3 64GB White,Electronics,Smartphones,Xiaomi,0.21,4.0,1
+PROD_001844,Audio-Technica Earbuds Premium,Electronics,Audio,Audio-Technica,0.78,4.4,True
+PROD_001554,Lenovo Inspiron 4GB RAM Silver,Electronics,Laptops,Lenovo,2.58,3.9,False
+PROD_001855,Audio-Technica TWS Deluxe,Electronics,Audio,Audio-Technica,0.22,3.0,True
+PROD_000365,Samsung Galaxy S9+ 256GB Black,Electronics,Smartphones,Samsung,0.17,3.3,True
+PROD_001754,JBL Headphones,Electronics,Audio,JBL,0.27,3.5,True
+PROD_000373,Samsung Galaxy Note 9 256GB Black,Electronics,Smartphones,Samsung,0.17,4.0,False
+PROD_000354,Apple iPhone XS Max 128GB White,Electronics,Smartphones,Apple,0.18,3.7,True
+PROD_001589,Acer ThinkPad 4GB RAM Black,Electronics,Laptops,Acer,2.6,4.0,True
+PROD_000747,Realme Realme X50 Pro 128GB White,Electronics,Smartphones,Realme,0.17,3.3,True
+PROD_001865,Skullcandy Bluetooth Speaker Premium,Electronics,Audio,Skullcandy,0.15,4.0,True
+PROD_000895,Realme Realme GT 64GB White,Electronics,Smartphones,Realme,0.18,3.9,False
+PROD_001812,OnePlus Earbuds Premium,Electronics,Audio,OnePlus,0.15,4.3,True
+PROD_000577,Xiaomi Redmi K20 256GB White,Electronics,Smartphones,Xiaomi,0.16,4.3,True
+PROD_000611,Vivo V15 Pro 64GB Blue,Electronics,Smartphones,Vivo,0.17,4.3,True
+PROD_000648,Apple iPhone 12 Pro 256GB White,Electronics,Smartphones,Apple,0.17,3.9,0
+PROD_000641,Apple iPhone 12 64GB White,Electronics,Smartphones,Apple,0.19,3.4,False
+PROD_000644,Apple iPhone 12 Pro 128GB Black,Electronics,Smartphones,Apple,0.21,4.5,True
+PROD_000433,Realme Realme C1 128GB Black,Electronics,Smartphones,Realme,0.16,4.3,True
+PROD_001962,Fire-Boltt Watch,Electronics,Smart Watch,Fire-Boltt,0.03,4.1,True
+PROD_000578,Realme Realme 3 64GB Black,Electronics,Smartphones,Realme,0.23,3.8,True
+PROD_002003,LG Fire Stick,Electronics,TV & Entertainment,LG,41.83,3.2,True
+PROD_000446,Vivo V11 Pro 64GB Black,Electronics,Smartphones,Vivo,0.19,3.8,False
+PROD_000774,Vivo Y20 256GB White,Electronics,Smartphones,Vivo,0.21,3.8,True
+PROD_000508,Samsung Galaxy S10 128GB White,Electronics,Smartphones,Samsung,0.22,3.6,False
+PROD_000493,Apple iPhone 11 Pro 256GB White,Electronics,Smartphones,Apple,0.16,4.3,True
+PROD_000507,Samsung Galaxy S10 64GB White,Electronics,Smartphones,Samsung,0.24,4.5,True
+PROD_000940,Oppo Reno 6 64GB Black,Electronics,Smartphones,Oppo,0.23,3.3,0
+PROD_000357,Apple iPhone XS Max 128GB Blue,Electronics,Smartphones,Apple,0.17,4.0,True
+PROD_000667,Samsung Galaxy S20 64GB White,Electronics,Smartphones,Samsung,0.2,3.5,True
+PROD_001630,MSI Inspiron 4GB RAM Black,Electronics,Laptops,MSI,2.38,4.4,True
+PROD_000481,Apple iPhone 11 128GB Black,Electronics,Smartphones,Apple,0.17,3.6,False
+PROD_001792,Boat TWS Premium,Electronics,Audio,Boat,0.24,3.0,True
+PROD_000488,Apple iPhone 11 Pro 64GB Black,Electronics,Smartphones,Apple,0.17,4.1,True
+PROD_000428,Realme Realme 2 64GB White,Electronics,Smartphones,Realme,0.24,4.2,True
+PROD_000450,Vivo V11 Pro 128GB White,Electronics,Smartphones,Vivo,0.22,4.3,False
+PROD_001968,Fire-Boltt Tracker,Electronics,Smart Watch,Fire-Boltt,0.06,3.0,TRUE
+PROD_000646,Apple iPhone 12 Pro 64GB White,Electronics,Smartphones,Apple,0.19,4.2,True
+PROD_000431,Realme Realme 2 128GB Blue,Electronics,Smartphones,Realme,0.25,4.3,True
+PROD_000424,Realme Realme 1 128GB Gold,Electronics,Smartphones,Realme,0.25,4.4,True
+PROD_000772,Vivo Y20 64GB White,Electronics,Smartphones,Vivo,0.17,4.3,True
+PROD_000640,Apple iPhone 12 128GB Black,Electronics,Smartphones,Apple,0.16,3.4,True
+PROD_000797,Apple iPhone 13 64GB White,Electronics,Smartphones,Apple,0.21,4.5,True
+PROD_000474,Oppo R17 Pro 64GB White,Electronics,Smartphones,Oppo,0.24,4.3,True
+PROD_001955,Noise Tracker Deluxe,Electronics,Smart Watch,Noise,0.07,3.6,False
+PROD_000922,Vivo Y33s 256GB Black,Electronics,Smartphones,Vivo,0.16,3.8,True
+PROD_000438,Realme Realme C1 64GB Blue,Electronics,Smartphones,Realme,0.22,4.7,True
+PROD_000643,Apple iPhone 12 Pro 64GB Black,Electronics,Smartphones,Apple,0.23,4.0,True
+PROD_000745,Realme Realme X50 Pro 256GB Black,Electronics,Smartphones,Realme,0.22,3.5,True
+PROD_000570,Xiaomi Mi A3 128GB Blue,Electronics,Smartphones,Xiaomi,0.19,4.1,True
+PROD_000882,Xiaomi Poco F3 128GB Black,Electronics,Smartphones,Xiaomi,0.25,3.8,True
+PROD_000339,Apple iPhone XR 128GB White,Electronics,Smartphones,Apple,0.22,3.4,True
+PROD_000735,Realme Realme 6 64GB Black,Electronics,Smartphones,Realme,0.19,4.6,True
+PROD_001566,Lenovo Ultrabook 4GB RAM Silver,Electronics,Laptops,Lenovo,1.88,3.6,True
+PROD_001840,Sennheiser TWS Premium,Electronics,Audio,Sennheiser,0.09,3.5,True
+PROD_000617,Vivo S1 64GB Blue,Electronics,Smartphones,Vivo,0.22,3.9,No
+PROD_001920,Amazfit Fitness Band,Electronics,Smart Watch,Amazfit,0.05,3.3,True
+PROD_000813,Apple iPhone 13 Pro Max 128GB Blue,Electronics,Smartphones,Apple,0.21,4.7,True
+PROD_001752,JBL Earbuds,Electronics,Audio,JBL,0.3,3.0,True
+PROD_001994,Samsung Chromecast Deluxe,Electronics,TV & Entertainment,Samsung,14.91,3.8,True
+PROD_000375,Samsung Galaxy Note 9 128GB White,Electronics,Smartphones,Samsung,0.25,4.2,True
+PROD_000878,Xiaomi Redmi Note 10 256GB White,Electronics,Smartphones,Xiaomi,0.19,3.3,1
+PROD_000445,Vivo V11 128GB Blue,Electronics,Smartphones,Vivo,0.22,3.2,TRUE
+PROD_001521,HP Inspiron 4GB RAM Silver,Electronics,Laptops,HP,2.1,3.7,1
+PROD_000807,Apple iPhone 13 Pro Max 128GB Black,Electronics,Smartphones,Apple,0.21,3.6,False
+PROD_000586,Realme Realme X 64GB Black,Electronics,Smartphones,Realme,0.25,3.2,No
+PROD_000979,Samsung Galaxy S22+ 128GB White,Electronics,Smartphones,Samsung,0.24,3.3,False
+PROD_001036,Realme Realme 9 64GB White,Electronics,Smartphones,Realme,0.19,3.7,True
+PROD_000950,Apple iPhone 14 256GB White,Electronics,Smartphones,Apple,0.23,3.9,True
+PROD_001626,MSI ThinkPad 4GB RAM Silver,Electronics,Laptops,MSI,2.31,4.0,False
+PROD_001039,Realme Realme 9 64GB Blue,Electronics,Smartphones,Realme,0.17,3.3,True
+PROD_001041,Realme Realme 9 256GB Blue,Electronics,Smartphones,Realme,0.22,3.8,True
+PROD_000989,Samsung Galaxy S22 Ultra 128GB Blue,Electronics,Smartphones,Samsung,0.23,4.6,True
+PROD_001005,OnePlus OnePlus Nord CE 2 64GB Black,Electronics,Smartphones,OnePlus,0.23,4.6,True
+PROD_000998,OnePlus OnePlus 10 Pro 128GB Black,Electronics,Smartphones,OnePlus,0.19,3.7,Yes
+PROD_001938,Garmin Band Deluxe,Electronics,Smart Watch,Garmin,0.03,3.7,True
+PROD_000973,Samsung Galaxy S22 256GB White,Electronics,Smartphones,Samsung,0.2,4.4,True
+PROD_001870,Skullcandy TWS Premium,Electronics,Audio,Skullcandy,0.4,4.0,FALSE
+PROD_000978,Samsung Galaxy S22+ 64GB White,Electronics,Smartphones,Samsung,0.17,4.7,True
+PROD_001019,Xiaomi Mi 12 128GB White,Electronics,Smartphones,Xiaomi,0.24,4.7,True
+PROD_001015,OnePlus OnePlus 10T 128GB White,Electronics,Smartphones,OnePlus,0.16,3.3,True
+PROD_001944,Garmin Sports Watch Deluxe,Electronics,Smart Watch,Garmin,0.07,4.1,True
+PROD_001068,iQOO iQOO Z6 64GB Black,Electronics,Smartphones,iQOO,0.16,3.9,True
+PROD_001058,Nothing Phone (1) 128GB White,Electronics,Smartphones,Nothing,0.15,4.6,True
+PROD_001732,OnePlus iPad 8GB RAM Silver,Electronics,Tablets,OnePlus,0.58,4.6,True
+PROD_000968,Samsung Galaxy S22 64GB Black,Electronics,Smartphones,Samsung,0.2,3.7,TRUE
+PROD_001053,Realme Realme C35 256GB Blue,Electronics,Smartphones,Realme,0.19,4.4,True
+PROD_001060,Nothing Phone (1) 128GB Blue,Electronics,Smartphones,Nothing,0.2,4.2,False
+PROD_001006,OnePlus OnePlus Nord CE 2 128GB Black,Electronics,Smartphones,OnePlus,0.19,3.5,True
+PROD_001018,Xiaomi Mi 12 64GB White,Electronics,Smartphones,Xiaomi,0.18,4.1,True
+PROD_001012,OnePlus OnePlus 10T 128GB Black,Electronics,Smartphones,OnePlus,0.17,3.5,True
+PROD_001023,Xiaomi Redmi Note 11 64GB White,Electronics,Smartphones,Xiaomi,0.19,4.2,True
+PROD_000957,Apple iPhone 14 Pro 256GB White,Electronics,Smartphones,Apple,0.18,4.3,True
+PROD_001043,Realme Realme GT 2 128GB Black,Electronics,Smartphones,Realme,0.18,3.2,TRUE
+PROD_001011,OnePlus OnePlus 10T 64GB Black,Electronics,Smartphones,OnePlus,0.17,4.2,True
+PROD_001046,Realme Realme C35 64GB Black,Electronics,Smartphones,Realme,0.2,4.5,True
+PROD_001057,Nothing Phone (1) 64GB White,Electronics,Smartphones,Nothing,0.21,3.7,True
+PROD_000971,Samsung Galaxy S22 64GB White,Electronics,Smartphones,Samsung,0.23,3.8,False
+PROD_001522,HP Inspiron 4GB RAM Black,Electronics,Laptops,HP,1.92,3.3,True
+PROD_001675,Apple iPad 8GB RAM Silver,Electronics,Tablets,Apple,0.38,4.6,True
+PROD_001051,Realme Realme C35 64GB Blue,Electronics,Smartphones,Realme,0.19,4.1,True
+PROD_001022,Xiaomi Redmi Note 11 128GB Black,Electronics,Smartphones,Xiaomi,0.17,3.3,True
+PROD_001054,Nothing Phone (1) 64GB Black,Electronics,Smartphones,Nothing,0.18,3.7,True
+PROD_000987,Samsung Galaxy S22 Ultra 128GB White,Electronics,Smartphones,Samsung,0.16,4.5,True
+PROD_001033,Xiaomi Poco F4 256GB Blue,Electronics,Smartphones,Xiaomi,0.22,3.9,True
+PROD_000970,Samsung Galaxy S22 256GB Black,Electronics,Smartphones,Samsung,0.22,3.4,True
+PROD_000963,Apple iPhone 14 Plus 64GB Black,Electronics,Smartphones,Apple,0.16,4.4,False
+PROD_001056,Nothing Phone (1) 256GB Black,Electronics,Smartphones,Nothing,0.15,4.3,True
+PROD_001044,Realme Realme GT 2 64GB White,Electronics,Smartphones,Realme,0.22,3.2,True
+PROD_001958,Noise Sports Watch Deluxe,Electronics,Smart Watch,Noise,0.06,3.6,True
+PROD_001017,Xiaomi Mi 12 128GB Black,Electronics,Smartphones,Xiaomi,0.23,4.6,True
+PROD_000983,Samsung Galaxy S22+ 64GB Gold,Electronics,Smartphones,Samsung,0.24,4.2,True
+PROD_000986,Samsung Galaxy S22 Ultra 64GB White,Electronics,Smartphones,Samsung,0.25,3.9,True
+PROD_000992,Samsung Galaxy A53 64GB White,Electronics,Smartphones,Samsung,0.17,3.3,True
+PROD_001059,Nothing Phone (1) 64GB Blue,Electronics,Smartphones,Nothing,0.19,3.7,False
+PROD_000975,Samsung Galaxy S22 128GB Blue,Electronics,Smartphones,Samsung,0.18,4.4,True
+PROD_001945,Garmin Fitness Band,Electronics,Smart Watch,Garmin,0.05,3.3,False
+PROD_001032,Xiaomi Poco F4 128GB Blue,Electronics,Smartphones,Xiaomi,0.16,3.5,False
+PROD_001003,OnePlus OnePlus 10 Pro 64GB Blue,Electronics,Smartphones,OnePlus,0.15,3.5,True
+PROD_001959,Noise Fitness Band,Electronics,Smart Watch,Noise,0.05,3.3,True
+PROD_001647,MSI Ultrabook 8GB RAM Silver,Electronics,Laptops,MSI,2.76,4.5,True
+PROD_001785,Boat Headphones Deluxe,Electronics,Audio,Boat,0.13,3.6,False
+PROD_001069,iQOO iQOO Z6 128GB Black,Electronics,Smartphones,iQOO,0.18,4.4,False
+PROD_000969,Samsung Galaxy S22 128GB Black,Electronics,Smartphones,Samsung,0.21,4.2,True
+PROD_001734,OnePlus Galaxy Tab 4GB RAM Black,Electronics,Tablets,OnePlus,0.68,4.0,True
+PROD_000984,Samsung Galaxy S22 Ultra 64GB Black,Electronics,Smartphones,Samsung,0.21,4.7,True
+PROD_001061,Nothing Phone (1) 64GB Gold,Electronics,Smartphones,Nothing,0.23,3.3,True
+PROD_001540,Dell Pavilion 4GB RAM Silver,Electronics,Laptops,Dell,1.75,4.5,True
+PROD_000960,Apple iPhone 14 Pro Max 256GB Black,Electronics,Smartphones,Apple,0.16,4.4,False
+PROD_001025,Xiaomi Redmi Note 11 64GB Blue,Electronics,Smartphones,Xiaomi,0.25,3.4,TRUE
+PROD_001020,Xiaomi Mi 12 256GB White,Electronics,Smartphones,Xiaomi,0.22,3.4,True
+PROD_001009,OnePlus OnePlus Nord CE 2 64GB Blue,Electronics,Smartphones,OnePlus,0.17,3.8,True
+PROD_001730,OnePlus iPad 4GB RAM Silver,Electronics,Tablets,OnePlus,0.49,4.2,1
+PROD_001741,Realme Galaxy Tab 4GB RAM Silver,Electronics,Tablets,Realme,0.69,4.0,False
+PROD_000974,Samsung Galaxy S22 64GB Blue,Electronics,Smartphones,Samsung,0.21,4.0,True
+PROD_001042,Realme Realme GT 2 64GB Black,Electronics,Smartphones,Realme,0.18,3.8,Yes
+PROD_001625,Apple Ultrabook 8GB RAM Black,Electronics,Laptops,Apple,1.85,3.3,True
+PROD_001008,OnePlus OnePlus Nord CE 2 128GB White,Electronics,Smartphones,OnePlus,0.19,3.2,True
+PROD_001735,OnePlus Tab M10 4GB RAM Silver,Electronics,Tablets,OnePlus,0.41,3.3,True
+PROD_000972,Samsung Galaxy S22 128GB White,Electronics,Smartphones,Samsung,0.23,4.2,True
+PROD_001631,MSI Inspiron 8GB RAM Silver,Electronics,Laptops,MSI,1.62,4.7,True
+PROD_001040,Realme Realme 9 128GB Blue,Electronics,Smartphones,Realme,0.2,3.3,True
+PROD_001987,Samsung QLED TV Premium,Electronics,TV & Entertainment,Samsung,15.62,3.3,TRUE
+PROD_001075,iQOO iQOO Z6 128GB Blue,Electronics,Smartphones,iQOO,0.23,4.6,Yes
+PROD_001048,Realme Realme C35 256GB Black,Electronics,Smartphones,Realme,0.23,3.8,True
+PROD_001004,OnePlus OnePlus 10 Pro 128GB Blue,Electronics,Smartphones,OnePlus,0.21,3.2,True
+PROD_000999,OnePlus OnePlus 10 Pro 256GB Black,Electronics,Smartphones,OnePlus,0.18,4.7,True
+PROD_000993,Samsung Galaxy A53 128GB White,Electronics,Smartphones,Samsung,0.24,4.1,True
+PROD_001028,Xiaomi Poco F4 128GB Black,Electronics,Smartphones,Xiaomi,0.23,3.7,True
+PROD_001030,Xiaomi Poco F4 128GB White,Electronics,Smartphones,Xiaomi,0.21,3.2,True
+PROD_001014,OnePlus OnePlus 10T 64GB White,Electronics,Smartphones,OnePlus,0.19,4.5,Yes
+PROD_000977,Samsung Galaxy S22+ 128GB Black,Electronics,Smartphones,Samsung,0.18,3.8,1
+PROD_001637,MSI VivoBook 8GB RAM Silver,Electronics,Laptops,MSI,2.4,3.2,True
+PROD_000997,OnePlus OnePlus 10 Pro 64GB Black,Electronics,Smartphones,OnePlus,0.17,3.7,True
+PROD_001038,Realme Realme 9 256GB White,Electronics,Smartphones,Realme,0.17,4.2,True
+PROD_001002,OnePlus OnePlus 10 Pro 256GB White,Electronics,Smartphones,OnePlus,0.23,4.1,True
+PROD_001029,Xiaomi Poco F4 64GB White,Electronics,Smartphones,Xiaomi,0.22,3.9,True
+PROD_001055,Nothing Phone (1) 128GB Black,Electronics,Smartphones,Nothing,0.22,4.4,False
+PROD_000947,Apple iPhone 14 256GB Black,Electronics,Smartphones,Apple,0.17,3.4,True
+PROD_001583,ASUS Gaming 8GB RAM Black,Electronics,Laptops,ASUS,2.41,3.9,True
+PROD_001533,HP Ultrabook 4GB RAM Silver,Electronics,Laptops,HP,2.27,3.9,True
+PROD_001013,OnePlus OnePlus 10T 256GB Black,Electronics,Smartphones,OnePlus,0.16,3.8,True
+PROD_000985,Samsung Galaxy S22 Ultra 128GB Black,Electronics,Smartphones,Samsung,0.18,4.0,True
+PROD_001807,Realme TWS Premium,Electronics,Audio,Realme,0.13,4.3,True
+PROD_000988,Samsung Galaxy S22 Ultra 64GB Blue,Electronics,Smartphones,Samsung,0.22,3.9,True
+PROD_001874,Skullcandy Gaming Headset Deluxe,Electronics,Audio,Skullcandy,0.18,3.4,True
+PROD_001045,Realme Realme GT 2 128GB White,Electronics,Smartphones,Realme,0.17,3.9,True
+PROD_001649,Alienware ThinkPad 8GB RAM Silver,Electronics,Laptops,Alienware,2.59,4.2,True
+PROD_001010,OnePlus OnePlus Nord CE 2 128GB Blue,Electronics,Smartphones,OnePlus,0.15,4.4,True
+PROD_001065,iQOO iQOO 9 128GB White,Electronics,Smartphones,iQOO,0.21,3.8,True
+PROD_000995,Samsung Galaxy A53 128GB Blue,Electronics,Smartphones,Samsung,0.19,3.6,True
+PROD_000976,Samsung Galaxy S22+ 64GB Black,Electronics,Smartphones,Samsung,0.15,3.6,False
+PROD_001525,HP Pavilion 4GB RAM Silver,Electronics,Laptops,HP,1.51,4.4,True
+PROD_001007,OnePlus OnePlus Nord CE 2 64GB White,Electronics,Smartphones,OnePlus,0.16,3.5,False
+PROD_001016,Xiaomi Mi 12 64GB Black,Electronics,Smartphones,Xiaomi,0.18,3.4,False
+PROD_001027,Xiaomi Poco F4 64GB Black,Electronics,Smartphones,Xiaomi,0.23,3.9,True
+PROD_001000,OnePlus OnePlus 10 Pro 64GB White,Electronics,Smartphones,OnePlus,0.21,4.4,True
+PROD_001885,Apple Fitness Band Deluxe,Electronics,Smart Watch,Apple,0.07,3.1,True
+PROD_001070,iQOO iQOO Z6 256GB Black,Electronics,Smartphones,iQOO,0.24,4.5,True
+PROD_000991,Samsung Galaxy A53 128GB Black,Electronics,Smartphones,Samsung,0.16,3.8,True
+PROD_000954,Apple iPhone 14 Pro 128GB Black,Electronics,Smartphones,Apple,0.24,3.4,False
+PROD_001895,Samsung Sports Watch Deluxe,Electronics,Smart Watch,Samsung,0.05,3.1,True
+PROD_001062,iQOO iQOO 9 64GB Black,Electronics,Smartphones,iQOO,0.17,3.7,True
+PROD_001034,Realme Realme 9 64GB Black,Electronics,Smartphones,Realme,0.21,4.4,False
+PROD_000990,Samsung Galaxy A53 64GB Black,Electronics,Smartphones,Samsung,0.21,4.1,True
+PROD_001837,Sennheiser Neckband Premium,Electronics,Audio,Sennheiser,0.3,3.4,True
+PROD_000952,Apple iPhone 14 128GB Blue,Electronics,Smartphones,Apple,0.19,4.4,True
+PROD_001063,iQOO iQOO 9 128GB Black,Electronics,Smartphones,iQOO,0.25,3.8,True
+PROD_001644,MSI Gaming 8GB RAM Silver,Electronics,Laptops,MSI,1.93,3.3,True
+PROD_000982,Samsung Galaxy S22+ 128GB Blue,Electronics,Smartphones,Samsung,0.23,3.7,False
+PROD_000980,Samsung Galaxy S22+ 256GB White,Electronics,Smartphones,Samsung,0.22,4.4,True
+PROD_001066,iQOO iQOO 9 64GB Blue,Electronics,Smartphones,iQOO,0.24,4.4,True
+PROD_000958,Apple iPhone 14 Pro Max 64GB Black,Electronics,Smartphones,Apple,0.21,3.2,True
+PROD_000948,Apple iPhone 14 64GB White,Electronics,Smartphones,Apple,0.25,3.5,True
+PROD_001001,OnePlus OnePlus 10 Pro 128GB White,Electronics,Smartphones,OnePlus,0.25,3.2,False
+PROD_001921,Amazfit Fitness Band Premium,Electronics,Smart Watch,Amazfit,0.08,3.2,True
+PROD_000951,Apple iPhone 14 64GB Blue,Electronics,Smartphones,Apple,0.22,3.9,True
+PROD_000945,Apple iPhone 14 64GB Black,Electronics,Smartphones,Apple,0.15,3.9,False
+PROD_001031,Xiaomi Poco F4 64GB Blue,Electronics,Smartphones,Xiaomi,0.18,4.3,True
+PROD_000946,Apple iPhone 14 128GB Black,Electronics,Smartphones,Apple,0.22,4.2,True
+PROD_000981,Samsung Galaxy S22+ 64GB Blue,Electronics,Smartphones,Samsung,0.2,4.3,False
+PROD_000964,Apple iPhone 14 Plus 128GB Black,Electronics,Smartphones,Apple,0.24,4.0,True
+PROD_001021,Xiaomi Redmi Note 11 64GB Black,Electronics,Smartphones,Xiaomi,0.24,3.3,True
+PROD_001047,Realme Realme C35 128GB Black,Electronics,Smartphones,Realme,0.24,4.1,False
+PROD_000961,Apple iPhone 14 Pro Max 64GB White,Electronics,Smartphones,Apple,0.16,3.8,True
+PROD_001584,ASUS Ultrabook 4GB RAM Silver,Electronics,Laptops,ASUS,1.97,4.2,False
+PROD_001064,iQOO iQOO 9 64GB White,Electronics,Smartphones,iQOO,0.19,3.4,Yes
+PROD_000965,Apple iPhone 14 Plus 256GB Black,Electronics,Smartphones,Apple,0.22,4.7,True
+PROD_000996,Samsung Galaxy A53 256GB Blue,Electronics,Smartphones,Samsung,0.19,4.1,True
+PROD_000994,Samsung Galaxy A53 64GB Blue,Electronics,Smartphones,Samsung,0.2,3.3,True
+PROD_001067,iQOO iQOO 9 128GB Blue,Electronics,Smartphones,iQOO,0.18,4.3,True
+PROD_000967,Apple iPhone 14 Plus 128GB White,Electronics,Smartphones,Apple,0.25,3.8,True
+PROD_001709,Lenovo Tab M10 8GB RAM Silver,Electronics,Tablets,Lenovo,0.54,3.2,True
+PROD_001576,ASUS VivoBook 8GB RAM Silver,Electronics,Laptops,ASUS,2.79,4.1,True
+PROD_001073,iQOO iQOO Z6 256GB White,Electronics,Smartphones,iQOO,0.18,4.4,False
+PROD_000956,Apple iPhone 14 Pro 128GB White,Electronics,Smartphones,Apple,0.18,4.5,True
+PROD_000949,Apple iPhone 14 128GB White,Electronics,Smartphones,Apple,0.16,3.2,True
+PROD_001049,Realme Realme C35 64GB White,Electronics,Smartphones,Realme,0.21,3.5,True
+PROD_001050,Realme Realme C35 128GB White,Electronics,Smartphones,Realme,0.17,3.7,True
+PROD_001026,Xiaomi Redmi Note 11 128GB Blue,Electronics,Smartphones,Xiaomi,0.16,4.1,True
+PROD_001074,iQOO iQOO Z6 64GB Blue,Electronics,Smartphones,iQOO,0.25,3.7,True
+PROD_000962,Apple iPhone 14 Pro Max 128GB White,Electronics,Smartphones,Apple,0.16,3.2,True
+PROD_001052,Realme Realme C35 128GB Blue,Electronics,Smartphones,Realme,0.17,4.0,True
+PROD_001889,Samsung Band,Electronics,Smart Watch,Samsung,0.06,3.8,0
+PROD_001963,Fire-Boltt Watch Premium,Electronics,Smart Watch,Fire-Boltt,0.05,4.0,True
+PROD_001037,Realme Realme 9 128GB White,Electronics,Smartphones,Realme,0.22,4.1,False
+PROD_001673,Alienware Ultrabook 8GB RAM Black,Electronics,Laptops,Alienware,2.71,3.4,False
+PROD_001786,Boat Bluetooth Speaker,Electronics,Audio,Boat,0.54,3.4,True
+PROD_001071,iQOO iQOO Z6 64GB White,Electronics,Smartphones,iQOO,0.22,4.6,True
+PROD_000955,Apple iPhone 14 Pro 64GB White,Electronics,Smartphones,Apple,0.22,4.4,False
+PROD_001970,Fire-Boltt Tracker Deluxe,Electronics,Smart Watch,Fire-Boltt,0.06,3.9,True
+PROD_000953,Apple iPhone 14 Pro 64GB Black,Electronics,Smartphones,Apple,0.2,4.5,True
+PROD_001024,Xiaomi Redmi Note 11 128GB White,Electronics,Smartphones,Xiaomi,0.25,3.3,False
+PROD_001757,JBL Bluetooth Speaker Premium,Electronics,Audio,JBL,0.23,3.5,True
+PROD_001827,Sennheiser Earbuds,Electronics,Audio,Sennheiser,0.76,3.0,True
+PROD_001035,Realme Realme 9 128GB Black,Electronics,Smartphones,Realme,0.22,4.1,True
+PROD_001622,Apple Gaming 8GB RAM Black,Electronics,Laptops,Apple,1.27,3.4,False
+PROD_001615,Apple Aspire 4GB RAM Silver,Electronics,Laptops,Apple,2.03,4.2,True
+PROD_000959,Apple iPhone 14 Pro Max 128GB Black,Electronics,Smartphones,Apple,0.22,4.0,True
+PROD_001072,iQOO iQOO Z6 128GB White,Electronics,Smartphones,iQOO,0.2,4.2,True
+PROD_001641,MSI MacBook 4GB RAM Silver,Electronics,Laptops,MSI,2.07,3.2,True
+PROD_000966,Apple iPhone 14 Plus 64GB White,Electronics,Smartphones,Apple,0.2,3.4,True
+PROD_001684,Apple Mi Pad 8GB RAM Black,Electronics,Tablets,Apple,0.42,3.3,True
+PROD_001158,Xiaomi Redmi Note 12 256GB White,Electronics,Smartphones,Xiaomi,0.23,4.1,True
+PROD_001189,Realme Realme C55 256GB White,Electronics,Smartphones,Realme,0.23,4.6,True
+PROD_001609,Apple Inspiron 4GB RAM Silver,Electronics,Laptops,Apple,2.77,3.7,True
+PROD_001088,Apple iPhone 15 Pro 128GB White,Electronics,Smartphones,Apple,0.2,4.0,True
+PROD_001143,OnePlus OnePlus 11R 128GB White,Electronics,Smartphones,OnePlus,0.21,4.4,True
+PROD_001160,Xiaomi Redmi Note 12 128GB Blue,Electronics,Smartphones,Xiaomi,0.16,3.7,True
+PROD_001161,Xiaomi Poco F5 64GB Black,Electronics,Smartphones,Xiaomi,0.2,4.2,True
+PROD_001201,Nothing Phone (2a) 64GB Black,Electronics,Smartphones,Nothing,0.24,4.2,True
+PROD_001115,Samsung Galaxy S23 Ultra 128GB Black,Electronics,Smartphones,Samsung,0.17,3.4,True
+PROD_001149,Xiaomi Mi 13 256GB Black,Electronics,Smartphones,Xiaomi,0.17,3.4,True
+PROD_001194,Nothing Phone (2) 128GB Black,Electronics,Smartphones,Nothing,0.22,3.7,True
+PROD_001795,Realme Earbuds,Electronics,Audio,Realme,0.64,3.8,True
+PROD_001119,Samsung Galaxy S23 Ultra 128GB Blue,Electronics,Smartphones,Samsung,0.19,4.4,TRUE
+PROD_001206,Nothing Phone (2a) 64GB Blue,Electronics,Smartphones,Nothing,0.19,4.4,True
+PROD_001147,Xiaomi Mi 13 64GB Black,Electronics,Smartphones,Xiaomi,0.15,3.3,True
+PROD_001132,OnePlus OnePlus Nord 3 128GB Black,Electronics,Smartphones,OnePlus,0.17,3.8,True
+PROD_001198,Nothing Phone (2) 256GB White,Electronics,Smartphones,Nothing,0.19,4.0,True
+PROD_001203,Nothing Phone (2a) 64GB White,Electronics,Smartphones,Nothing,0.24,3.5,True
+PROD_001798,Realme Headphones,Electronics,Audio,Realme,0.57,3.2,False
+PROD_001613,Apple Pavilion 8GB RAM Black,Electronics,Laptops,Apple,1.42,3.8,False
+PROD_001164,Xiaomi Poco F5 64GB White,Electronics,Smartphones,Xiaomi,0.24,4.0,True
+PROD_001128,OnePlus OnePlus 11 128GB White,Electronics,Smartphones,OnePlus,0.21,4.4,True
+PROD_001204,Nothing Phone (2a) 128GB White,Electronics,Smartphones,Nothing,0.16,3.8,True
+PROD_001695,Samsung Tab M10 8GB RAM Silver,Electronics,Tablets,Samsung,0.58,4.5,True
+PROD_001086,Apple iPhone 15 Pro 256GB Black,Electronics,Smartphones,Apple,0.2,4.7,True
+PROD_001078,Apple iPhone 15 64GB White,Electronics,Smartphones,Apple,0.16,3.5,True
+PROD_001176,Realme Realme 11 128GB Gold,Electronics,Smartphones,Realme,0.18,3.5,True
+PROD_001901,Xiaomi Band,Electronics,Smart Watch,Xiaomi,0.06,3.6,True
+PROD_001182,Realme Realme GT 3 64GB Blue,Electronics,Smartphones,Realme,0.21,4.1,True
+PROD_001171,Realme Realme 11 64GB White,Electronics,Smartphones,Realme,0.2,4.5,True
+PROD_001951,Noise Band Premium,Electronics,Smart Watch,Noise,0.07,3.2,False
+PROD_001105,Samsung Galaxy S23 256GB Black,Electronics,Smartphones,Samsung,0.18,3.2,True
+PROD_001137,OnePlus OnePlus Nord 3 128GB Blue,Electronics,Smartphones,OnePlus,0.21,4.3,True
+PROD_001130,OnePlus OnePlus 11 128GB Blue,Electronics,Smartphones,OnePlus,0.21,4.2,True
+PROD_001080,Apple iPhone 15 64GB Blue,Electronics,Smartphones,Apple,0.2,4.4,False
+PROD_001211,iQOO iQOO 11 256GB Black,Electronics,Smartphones,iQOO,0.21,4.2,True
+PROD_001658,Alienware VivoBook 8GB RAM Silver,Electronics,Laptops,Alienware,2.61,3.9,False
+PROD_001722,Xiaomi Tab M10 4GB RAM Silver,Electronics,Tablets,Xiaomi,0.43,4.3,False
+PROD_001219,iQOO iQOO Neo 7 128GB Blue,Electronics,Smartphones,iQOO,0.17,3.4,TRUE
+PROD_001167,Xiaomi Poco F5 128GB Blue,Electronics,Smartphones,Xiaomi,0.21,4.7,1
+PROD_001174,Realme Realme 11 128GB Blue,Electronics,Smartphones,Realme,0.18,4.5,True
+PROD_001187,Realme Realme C55 64GB White,Electronics,Smartphones,Realme,0.17,4.0,True
+PROD_001122,Samsung Galaxy A54 256GB Black,Electronics,Smartphones,Samsung,0.19,3.3,True
+PROD_001077,Apple iPhone 15 128GB Black,Electronics,Smartphones,Apple,0.18,4.5,FALSE
+PROD_001096,Apple iPhone 15 Pro Max 128GB White,Electronics,Smartphones,Apple,0.23,4.3,False
+PROD_001157,Xiaomi Redmi Note 12 128GB White,Electronics,Smartphones,Xiaomi,0.2,3.9,True
+PROD_001200,Nothing Phone (2) 128GB Blue,Electronics,Smartphones,Nothing,0.2,4.6,True
+PROD_001127,OnePlus OnePlus 11 64GB White,Electronics,Smartphones,OnePlus,0.18,4.2,True
+PROD_001135,OnePlus OnePlus Nord 3 128GB White,Electronics,Smartphones,OnePlus,0.17,4.5,True
+PROD_001166,Xiaomi Poco F5 64GB Blue,Electronics,Smartphones,Xiaomi,0.21,4.1,True
+PROD_001145,OnePlus OnePlus 11R 64GB Blue,Electronics,Smartphones,OnePlus,0.22,4.4,True
+PROD_001929,Fitbit Sports Watch,Electronics,Smart Watch,Fitbit,0.08,3.9,TRUE
+PROD_001106,Samsung Galaxy S23 64GB White,Electronics,Smartphones,Samsung,0.23,3.7,True
+PROD_001136,OnePlus OnePlus Nord 3 64GB Blue,Electronics,Smartphones,OnePlus,0.23,3.7,True
+PROD_001092,Apple iPhone 15 Pro Max 64GB Black,Electronics,Smartphones,Apple,0.24,4.2,True
+PROD_001604,Acer Gaming 8GB RAM Black,Electronics,Laptops,Acer,1.5,4.5,True
+PROD_001172,Realme Realme 11 128GB White,Electronics,Smartphones,Realme,0.16,3.3,False
+PROD_001116,Samsung Galaxy S23 Ultra 64GB White,Electronics,Smartphones,Samsung,0.15,4.4,False
+PROD_001173,Realme Realme 11 64GB Blue,Electronics,Smartphones,Realme,0.18,4.3,True
+PROD_001123,Samsung Galaxy A54 64GB White,Electronics,Smartphones,Samsung,0.24,3.4,True
+PROD_001163,Xiaomi Poco F5 256GB Black,Electronics,Smartphones,Xiaomi,0.22,3.9,False
+PROD_001202,Nothing Phone (2a) 128GB Black,Electronics,Smartphones,Nothing,0.18,3.7,True
+PROD_001205,Nothing Phone (2a) 256GB White,Electronics,Smartphones,Nothing,0.25,4.2,True
+PROD_001747,Realme Mi Pad 4GB RAM Silver,Electronics,Tablets,Realme,0.42,4.2,True
+PROD_001129,OnePlus OnePlus 11 64GB Blue,Electronics,Smartphones,OnePlus,0.17,3.6,True
+PROD_001109,Samsung Galaxy S23 128GB Blue,Electronics,Smartphones,Samsung,0.19,4.5,False
+PROD_001138,OnePlus OnePlus Nord 3 256GB Blue,Electronics,Smartphones,OnePlus,0.18,3.3,False
+PROD_001148,Xiaomi Mi 13 128GB Black,Electronics,Smartphones,Xiaomi,0.2,4.1,True
+PROD_001802,Realme Bluetooth Speaker Deluxe,Electronics,Audio,Realme,0.24,3.6,True
+PROD_001694,Samsung Tab M10 4GB RAM Silver,Electronics,Tablets,Samsung,0.43,4.5,True
+PROD_001140,OnePlus OnePlus 11R 128GB Black,Electronics,Smartphones,OnePlus,0.2,4.1,True
+PROD_001134,OnePlus OnePlus Nord 3 64GB White,Electronics,Smartphones,OnePlus,0.17,4.0,True
+PROD_001168,Xiaomi Poco F5 256GB Blue,Electronics,Smartphones,Xiaomi,0.23,4.1,True
+PROD_001712,Lenovo Pad 4GB RAM Silver,Electronics,Tablets,Lenovo,0.46,3.6,False
+PROD_001121,Samsung Galaxy A54 128GB Black,Electronics,Smartphones,Samsung,0.15,3.6,False
+PROD_001111,Samsung Galaxy S23+ 128GB Black,Electronics,Smartphones,Samsung,0.18,4.2,True
+PROD_001133,OnePlus OnePlus Nord 3 256GB Black,Electronics,Smartphones,OnePlus,0.24,4.3,True
+PROD_001578,ASUS Aspire 4GB RAM Silver,Electronics,Laptops,ASUS,1.69,3.3,True
+PROD_001814,OnePlus Headphones,Electronics,Audio,OnePlus,0.32,4.4,True
+PROD_001208,Nothing Phone (2a) 256GB Blue,Electronics,Smartphones,Nothing,0.23,3.8,True
+PROD_001104,Samsung Galaxy S23 128GB Black,Electronics,Smartphones,Samsung,0.25,4.5,True
+PROD_001144,OnePlus OnePlus 11R 256GB White,Electronics,Smartphones,OnePlus,0.21,3.6,True
+PROD_001120,Samsung Galaxy A54 64GB Black,Electronics,Smartphones,Samsung,0.2,3.3,TRUE
+PROD_001996,LG Smart TV Premium,Electronics,TV & Entertainment,LG,33.43,3.7,True
+PROD_001146,OnePlus OnePlus 11R 128GB Blue,Electronics,Smartphones,OnePlus,0.23,4.1,True
+PROD_001093,Apple iPhone 15 Pro Max 128GB Black,Electronics,Smartphones,Apple,0.23,3.6,TRUE
+PROD_001954,Noise Tracker Premium,Electronics,Smart Watch,Noise,0.08,3.2,False
+PROD_001185,Realme Realme C55 64GB Black,Electronics,Smartphones,Realme,0.22,3.6,True
+PROD_001651,Alienware Inspiron 4GB RAM Silver,Electronics,Laptops,Alienware,2.06,3.3,True
+PROD_001087,Apple iPhone 15 Pro 64GB White,Electronics,Smartphones,Apple,0.18,4.0,True
+PROD_001139,OnePlus OnePlus 11R 64GB Black,Electronics,Smartphones,OnePlus,0.17,4.5,True
+PROD_001825,OnePlus Gaming Headset,Electronics,Audio,OnePlus,0.64,3.2,True
+PROD_001151,Xiaomi Mi 13 128GB White,Electronics,Smartphones,Xiaomi,0.19,4.1,True
+PROD_001195,Nothing Phone (2) 256GB Black,Electronics,Smartphones,Nothing,0.2,3.5,True
+PROD_001894,Samsung Sports Watch Premium,Electronics,Smart Watch,Samsung,0.07,3.3,True
+PROD_001155,Xiaomi Redmi Note 12 256GB Black,Electronics,Smartphones,Xiaomi,0.24,4.6,True
+PROD_001527,HP Aspire 4GB RAM Silver,Electronics,Laptops,HP,2.15,3.7,False
+PROD_001196,Nothing Phone (2) 64GB White,Electronics,Smartphones,Nothing,0.18,3.9,True
+PROD_001170,Realme Realme 11 128GB Black,Electronics,Smartphones,Realme,0.23,3.6,True
+PROD_001103,Samsung Galaxy S23 64GB Black,Electronics,Smartphones,Samsung,0.25,4.3,True
+PROD_001715,Lenovo Slate 4GB RAM Black,Electronics,Tablets,Lenovo,0.57,3.7,True
+PROD_001126,OnePlus OnePlus 11 128GB Black,Electronics,Smartphones,OnePlus,0.21,4.4,True
+PROD_001114,Samsung Galaxy S23 Ultra 64GB Black,Electronics,Smartphones,Samsung,0.22,3.4,True
+PROD_001153,Xiaomi Redmi Note 12 64GB Black,Electronics,Smartphones,Xiaomi,0.19,3.3,True
+PROD_001629,MSI Inspiron 4GB RAM Silver,Electronics,Laptops,MSI,1.98,4.3,False
+PROD_001141,OnePlus OnePlus 11R 256GB Black,Electronics,Smartphones,OnePlus,0.18,3.9,True
+PROD_001131,OnePlus OnePlus Nord 3 64GB Black,Electronics,Smartphones,OnePlus,0.2,3.8,True
+PROD_001150,Xiaomi Mi 13 64GB White,Electronics,Smartphones,Xiaomi,0.15,3.8,True
+PROD_001598,Acer Aspire 4GB RAM Black,Electronics,Laptops,Acer,1.32,4.0,True
+PROD_001091,Apple iPhone 15 Pro 64GB Gold,Electronics,Smartphones,Apple,0.23,4.2,True
+PROD_001083,Apple iPhone 15 128GB Gold,Electronics,Smartphones,Apple,0.21,3.7,True
+PROD_001950,Noise Band,Electronics,Smart Watch,Noise,0.05,3.4,True
+PROD_001108,Samsung Galaxy S23 64GB Blue,Electronics,Smartphones,Samsung,0.17,4.0,True
+PROD_001552,Lenovo ThinkPad 4GB RAM Black,Electronics,Laptops,Lenovo,1.75,3.3,True
+PROD_001611,Apple Pavilion 4GB RAM Black,Electronics,Laptops,Apple,1.63,4.1,True
+PROD_001946,Garmin Fitness Band Premium,Electronics,Smart Watch,Garmin,0.05,4.8,True
+PROD_001218,iQOO iQOO Neo 7 64GB Blue,Electronics,Smartphones,iQOO,0.16,3.2,1
+PROD_001191,Realme Realme C55 128GB Blue,Electronics,Smartphones,Realme,0.24,3.7,True
+PROD_001178,Realme Realme GT 3 128GB Black,Electronics,Smartphones,Realme,0.2,4.4,True
+PROD_001192,Realme Realme C55 64GB Gold,Electronics,Smartphones,Realme,0.23,3.4,True
+PROD_001184,Realme Realme GT 3 64GB Gold,Electronics,Smartphones,Realme,0.25,4.7,False
+PROD_001085,Apple iPhone 15 Pro 128GB Black,Electronics,Smartphones,Apple,0.23,3.8,True
+PROD_001910,Amazfit Watch,Electronics,Smart Watch,Amazfit,0.06,3.8,False
+PROD_001175,Realme Realme 11 64GB Gold,Electronics,Smartphones,Realme,0.21,3.3,True
+PROD_001124,Samsung Galaxy A54 128GB White,Electronics,Smartphones,Samsung,0.25,3.8,True
+PROD_001154,Xiaomi Redmi Note 12 128GB Black,Electronics,Smartphones,Xiaomi,0.18,3.8,True
+PROD_001215,iQOO iQOO Neo 7 128GB Black,Electronics,Smartphones,iQOO,0.19,4.0,True
+PROD_001142,OnePlus OnePlus 11R 64GB White,Electronics,Smartphones,OnePlus,0.16,3.9,True
+PROD_001804,Realme Neckband Premium,Electronics,Audio,Realme,0.32,4.2,True
+PROD_001084,Apple iPhone 15 Pro 64GB Black,Electronics,Smartphones,Apple,0.18,3.6,False
+PROD_001125,OnePlus OnePlus 11 64GB Black,Electronics,Smartphones,OnePlus,0.16,4.6,False
+PROD_001156,Xiaomi Redmi Note 12 64GB White,Electronics,Smartphones,Xiaomi,0.24,3.8,True
+PROD_001169,Realme Realme 11 64GB Black,Electronics,Smartphones,Realme,0.19,3.6,True
+PROD_001648,Alienware ThinkPad 4GB RAM Silver,Electronics,Laptops,Alienware,2.42,3.5,False
+PROD_001199,Nothing Phone (2) 64GB Blue,Electronics,Smartphones,Nothing,0.19,4.4,False
+PROD_001181,Realme Realme GT 3 128GB White,Electronics,Smartphones,Realme,0.18,3.8,True
+PROD_001720,Xiaomi Galaxy Tab 4GB RAM Silver,Electronics,Tablets,Xiaomi,0.64,4.4,False
+PROD_001095,Apple iPhone 15 Pro Max 64GB White,Electronics,Smartphones,Apple,0.21,4.0,True
+PROD_001193,Nothing Phone (2) 64GB Black,Electronics,Smartphones,Nothing,0.18,3.5,False
+PROD_001967,Fire-Boltt Band Deluxe,Electronics,Smart Watch,Fire-Boltt,0.04,4.4,True
+PROD_001209,iQOO iQOO 11 64GB Black,Electronics,Smartphones,iQOO,0.24,3.5,True
+PROD_001207,Nothing Phone (2a) 128GB Blue,Electronics,Smartphones,Nothing,0.17,4.6,True
+PROD_001117,Samsung Galaxy S23 Ultra 128GB White,Electronics,Smartphones,Samsung,0.2,4.5,False
+PROD_001190,Realme Realme C55 64GB Blue,Electronics,Smartphones,Realme,0.24,4.2,True
+PROD_001180,Realme Realme GT 3 64GB White,Electronics,Smartphones,Realme,0.16,3.3,True
+PROD_001216,iQOO iQOO Neo 7 64GB White,Electronics,Smartphones,iQOO,0.24,3.6,True
+PROD_001214,iQOO iQOO Neo 7 64GB Black,Electronics,Smartphones,iQOO,0.18,4.0,False
+PROD_001107,Samsung Galaxy S23 128GB White,Electronics,Smartphones,Samsung,0.18,3.6,True
+PROD_001620,Apple Gaming 4GB RAM Silver,Electronics,Laptops,Apple,1.65,3.1,False
+PROD_001197,Nothing Phone (2) 128GB White,Electronics,Smartphones,Nothing,0.17,3.4,True
+PROD_001213,iQOO iQOO 11 128GB White,Electronics,Smartphones,iQOO,0.18,4.6,True
+PROD_001113,Samsung Galaxy S23+ 128GB White,Electronics,Smartphones,Samsung,0.23,3.3,False
+PROD_001152,Xiaomi Mi 13 256GB White,Electronics,Smartphones,Xiaomi,0.25,4.0,True
+PROD_001076,Apple iPhone 15 64GB Black,Electronics,Smartphones,Apple,0.16,4.2,Yes
+PROD_001162,Xiaomi Poco F5 128GB Black,Electronics,Smartphones,Xiaomi,0.15,3.7,Yes
+PROD_001183,Realme Realme GT 3 128GB Blue,Electronics,Smartphones,Realme,0.16,3.8,TRUE
+PROD_001212,iQOO iQOO 11 64GB White,Electronics,Smartphones,iQOO,0.23,3.3,True
+PROD_001853,Audio-Technica TWS,Electronics,Audio,Audio-Technica,0.13,3.1,True
+PROD_001217,iQOO iQOO Neo 7 128GB White,Electronics,Smartphones,iQOO,0.22,4.5,False
+PROD_001674,Apple iPad 4GB RAM Silver,Electronics,Tablets,Apple,0.64,3.9,True
+PROD_001101,Apple iPhone 15 Plus 64GB White,Electronics,Smartphones,Apple,0.19,4.2,True
+PROD_001690,Samsung iPad 4GB RAM Black,Electronics,Tablets,Samsung,0.56,3.2,True
+PROD_001082,Apple iPhone 15 64GB Gold,Electronics,Smartphones,Apple,0.24,3.4,True
+PROD_001555,Lenovo Pavilion 4GB RAM Silver,Electronics,Laptops,Lenovo,2.8,4.3,True
+PROD_001098,Apple iPhone 15 Plus 64GB Black,Electronics,Smartphones,Apple,0.21,4.3,True
+PROD_001988,Samsung Android TV,Electronics,TV & Entertainment,Samsung,21.56,4.4,False
+PROD_001780,Boat Earbuds,Electronics,Audio,Boat,0.45,3.1,True
+PROD_001179,Realme Realme GT 3 256GB Black,Electronics,Smartphones,Realme,0.16,3.3,True
+PROD_001118,Samsung Galaxy S23 Ultra 64GB Blue,Electronics,Smartphones,Samsung,0.19,4.1,1
+PROD_001689,Samsung iPad 4GB RAM Silver,Electronics,Tablets,Samsung,0.68,4.4,FALSE
+PROD_001971,Fire-Boltt Sports Watch,Electronics,Smart Watch,Fire-Boltt,0.08,3.8,True
+PROD_001186,Realme Realme C55 128GB Black,Electronics,Smartphones,Realme,0.17,3.3,True
+PROD_001112,Samsung Galaxy S23+ 64GB White,Electronics,Smartphones,Samsung,0.22,3.6,True
+PROD_001097,Apple iPhone 15 Pro Max 256GB White,Electronics,Smartphones,Apple,0.17,4.3,True
+PROD_001984,Samsung OLED TV Premium,Electronics,TV & Entertainment,Samsung,12.09,4.6,False
+PROD_001081,Apple iPhone 15 128GB Blue,Electronics,Smartphones,Apple,0.24,3.8,1
+PROD_001079,Apple iPhone 15 128GB White,Electronics,Smartphones,Apple,0.21,3.8,True
+PROD_001165,Xiaomi Poco F5 128GB White,Electronics,Smartphones,Xiaomi,0.22,3.4,True
+PROD_001110,Samsung Galaxy S23+ 64GB Black,Electronics,Smartphones,Samsung,0.23,3.7,True
+PROD_001177,Realme Realme GT 3 64GB Black,Electronics,Smartphones,Realme,0.16,4.5,True
+PROD_001100,Apple iPhone 15 Plus 256GB Black,Electronics,Smartphones,Apple,0.15,3.8,True
+PROD_001089,Apple iPhone 15 Pro 64GB Blue,Electronics,Smartphones,Apple,0.17,3.3,True
+PROD_001099,Apple iPhone 15 Plus 128GB Black,Electronics,Smartphones,Apple,0.25,3.5,True
+PROD_001210,iQOO iQOO 11 128GB Black,Electronics,Smartphones,iQOO,0.22,3.4,False
+PROD_001159,Xiaomi Redmi Note 12 64GB Blue,Electronics,Smartphones,Xiaomi,0.21,4.1,True
+PROD_001102,Apple iPhone 15 Plus 128GB White,Electronics,Smartphones,Apple,0.24,3.2,True
+PROD_001090,Apple iPhone 15 Pro 128GB Blue,Electronics,Smartphones,Apple,0.19,3.8,True
+PROD_001094,Apple iPhone 15 Pro Max 256GB Black,Electronics,Smartphones,Apple,0.21,3.9,False
+PROD_001188,Realme Realme C55 128GB White,Electronics,Smartphones,Realme,0.18,3.5,True
+PROD_001357,Nothing Phone (2a) Plus 64GB Blue,Electronics,Smartphones,Nothing,0.15,4.1,True
+PROD_001294,OnePlus OnePlus Nord 4 128GB Black,Electronics,Smartphones,OnePlus,0.23,4.6,True
+PROD_001956,Noise Sports Watch,Electronics,Smart Watch,Noise,0.05,3.8,True
+PROD_001273,Samsung Galaxy A55 64GB Black,Electronics,Smartphones,Samsung,0.2,4.3,True
+PROD_001298,OnePlus OnePlus Nord 4 128GB Blue,Electronics,Smartphones,OnePlus,0.16,3.2,True
+PROD_001364,iQOO iQOO 12 128GB White,Electronics,Smartphones,iQOO,0.23,3.9,True
+PROD_001657,Alienware VivoBook 4GB RAM Black,Electronics,Laptops,Alienware,2.41,4.1,True
+PROD_001339,Realme Realme P1 256GB Black,Electronics,Smartphones,Realme,0.24,3.5,True
+PROD_001285,OnePlus OnePlus 12R 64GB Black,Electronics,Smartphones,OnePlus,0.19,4.5,True
+PROD_001322,Xiaomi Poco F6 64GB Blue,Electronics,Smartphones,Xiaomi,0.17,4.6,Yes
+PROD_001274,Samsung Galaxy A55 128GB Black,Electronics,Smartphones,Samsung,0.22,3.9,True
+PROD_001288,OnePlus OnePlus 12R 64GB White,Electronics,Smartphones,OnePlus,0.19,3.9,True
+PROD_001319,Xiaomi Poco F6 64GB White,Electronics,Smartphones,Xiaomi,0.2,4.6,False
+PROD_001767,Sony Earbuds Premium,Electronics,Audio,Sony,0.07,4.6,True
+PROD_001348,Nothing Phone (2a) 128GB White,Electronics,Smartphones,Nothing,0.23,3.9,True
+PROD_001328,Realme Realme 12 256GB White,Electronics,Smartphones,Realme,0.2,4.2,True
+PROD_001338,Realme Realme P1 128GB Black,Electronics,Smartphones,Realme,0.16,4.5,False
+PROD_001346,Nothing Phone (2a) 256GB Black,Electronics,Smartphones,Nothing,0.23,3.6,True
+PROD_001308,Xiaomi Redmi Note 13 64GB Black,Electronics,Smartphones,Xiaomi,0.21,4.1,True
+PROD_001255,Samsung Galaxy S24 64GB Blue,Electronics,Smartphones,Samsung,0.19,3.7,True
+PROD_001371,iQOO iQOO Neo 9 64GB White,Electronics,Smartphones,iQOO,0.21,4.3,True
+PROD_001770,Sony Headphones Premium,Electronics,Audio,Sony,0.06,4.0,True
+PROD_001250,Samsung Galaxy S24 64GB Black,Electronics,Smartphones,Samsung,0.16,3.9,True
+PROD_001293,OnePlus OnePlus Nord 4 64GB Black,Electronics,Smartphones,OnePlus,0.21,4.4,False
+PROD_001881,Apple Sports Watch,Electronics,Smart Watch,Apple,0.08,4.4,True
+PROD_001287,OnePlus OnePlus 12R 256GB Black,Electronics,Smartphones,OnePlus,0.21,4.6,False
+PROD_001284,OnePlus OnePlus 12 128GB Gold,Electronics,Smartphones,OnePlus,0.24,4.4,True
+PROD_001282,OnePlus OnePlus 12 128GB Blue,Electronics,Smartphones,OnePlus,0.17,3.4,True
+PROD_001300,OnePlus OnePlus Nord 4 64GB Gold,Electronics,Smartphones,OnePlus,0.22,4.0,True
+PROD_001982,Samsung 4K TV Deluxe,Electronics,TV & Entertainment,Samsung,35.09,4.4,False
+PROD_001234,Apple iPhone 16 64GB Black,Electronics,Smartphones,Apple,0.22,3.7,True
+PROD_001345,Nothing Phone (2a) 128GB Black,Electronics,Smartphones,Nothing,0.21,3.8,True
+PROD_001297,OnePlus OnePlus Nord 4 64GB Blue,Electronics,Smartphones,OnePlus,0.18,3.3,True
+PROD_001323,Xiaomi Poco F6 128GB Blue,Electronics,Smartphones,Xiaomi,0.17,4.0,1
+PROD_001301,Xiaomi Mi 14 64GB Black,Electronics,Smartphones,Xiaomi,0.19,4.2,True
+PROD_001252,Samsung Galaxy S24 64GB White,Electronics,Smartphones,Samsung,0.18,4.5,False
+PROD_001316,Xiaomi Poco F6 64GB Black,Electronics,Smartphones,Xiaomi,0.2,3.2,False
+PROD_001805,Realme Neckband Deluxe,Electronics,Audio,Realme,0.12,3.5,False
+PROD_001291,OnePlus OnePlus 12R 64GB Blue,Electronics,Smartphones,OnePlus,0.22,4.5,True
+PROD_001243,Apple iPhone 16 Plus 128GB Black,Electronics,Smartphones,Apple,0.22,3.4,False
+PROD_001312,Xiaomi Redmi Note 13 128GB White,Electronics,Smartphones,Xiaomi,0.21,4.4,True
+PROD_001311,Xiaomi Redmi Note 13 64GB White,Electronics,Smartphones,Xiaomi,0.17,3.4,True
+PROD_001296,OnePlus OnePlus Nord 4 128GB White,Electronics,Smartphones,OnePlus,0.22,4.4,True
+PROD_001350,Nothing Phone (2a) 64GB Blue,Electronics,Smartphones,Nothing,0.19,4.0,False
+PROD_001347,Nothing Phone (2a) 64GB White,Electronics,Smartphones,Nothing,0.16,4.1,False
+PROD_001628,MSI ThinkPad 8GB RAM Silver,Electronics,Laptops,MSI,1.72,4.7,True
+PROD_001305,Xiaomi Mi 14 128GB White,Electronics,Smartphones,Xiaomi,0.17,3.8,False
+PROD_001260,Samsung Galaxy S24+ 256GB Black,Electronics,Smartphones,Samsung,0.23,3.9,True
+PROD_001238,Apple iPhone 16 128GB White,Electronics,Smartphones,Apple,0.21,4.6,True
+PROD_001299,OnePlus OnePlus Nord 4 256GB Blue,Electronics,Smartphones,OnePlus,0.25,4.7,True
+PROD_001330,Realme Realme GT 6 128GB Black,Electronics,Smartphones,Realme,0.18,3.5,True
+PROD_001353,Nothing Phone (2a) Plus 128GB Black,Electronics,Smartphones,Nothing,0.16,3.2,False
+PROD_001769,Sony Headphones,Electronics,Audio,Sony,0.22,3.2,True
+PROD_001270,Samsung Galaxy S24 Ultra 64GB Blue,Electronics,Smartphones,Samsung,0.19,4.3,True
+PROD_001283,OnePlus OnePlus 12 64GB Gold,Electronics,Smartphones,OnePlus,0.2,3.9,True
+PROD_001370,iQOO iQOO Neo 9 256GB Black,Electronics,Smartphones,iQOO,0.19,3.2,False
+PROD_001262,Samsung Galaxy S24+ 128GB White,Electronics,Smartphones,Samsung,0.21,4.0,True
+PROD_001272,Samsung Galaxy S24 Ultra 256GB Blue,Electronics,Smartphones,Samsung,0.17,4.3,True
+PROD_001341,Realme Realme P1 128GB White,Electronics,Smartphones,Realme,0.16,3.8,True
+PROD_001343,Realme Realme P1 128GB Blue,Electronics,Smartphones,Realme,0.18,3.3,True
+PROD_001335,Realme Realme GT 6 64GB Gold,Electronics,Smartphones,Realme,0.25,3.6,True
+PROD_001246,Apple iPhone 16 Plus 128GB White,Electronics,Smartphones,Apple,0.18,4.3,True
+PROD_001251,Samsung Galaxy S24 128GB Black,Electronics,Smartphones,Samsung,0.17,4.7,False
+PROD_001266,Samsung Galaxy S24 Ultra 64GB Black,Electronics,Smartphones,Samsung,0.23,4.5,True
+PROD_001313,Xiaomi Redmi Note 13 64GB Blue,Electronics,Smartphones,Xiaomi,0.16,4.3,False
+PROD_001356,Nothing Phone (2a) Plus 256GB White,Electronics,Smartphones,Nothing,0.19,4.3,1
+PROD_001248,Apple iPhone 16 Plus 64GB Blue,Electronics,Smartphones,Apple,0.2,4.5,True
+PROD_001237,Apple iPhone 16 64GB White,Electronics,Smartphones,Apple,0.21,4.6,True
+PROD_001324,Realme Realme 12 64GB Black,Electronics,Smartphones,Realme,0.18,3.3,True
+PROD_001225,Apple iPhone 15 Pro Max 256GB White,Electronics,Smartphones,Apple,0.16,3.3,True
+PROD_001368,iQOO iQOO Neo 9 64GB Black,Electronics,Smartphones,iQOO,0.17,3.7,True
+PROD_001277,OnePlus OnePlus 12 64GB Black,Electronics,Smartphones,OnePlus,0.16,4.4,True
+PROD_001271,Samsung Galaxy S24 Ultra 128GB Blue,Electronics,Smartphones,Samsung,0.17,4.2,True
+PROD_001221,Apple iPhone 15 Pro Max 128GB Black,Electronics,Smartphones,Apple,0.16,3.6,True
+PROD_001254,Samsung Galaxy S24 256GB White,Electronics,Smartphones,Samsung,0.22,3.3,True
+PROD_001700,Samsung Slate 4GB RAM Black,Electronics,Tablets,Samsung,0.69,3.5,True
+PROD_001590,Acer Inspiron 4GB RAM Silver,Electronics,Laptops,Acer,2.58,4.2,True
+PROD_001326,Realme Realme 12 64GB White,Electronics,Smartphones,Realme,0.21,3.5,True
+PROD_001829,Sennheiser Earbuds Deluxe,Electronics,Audio,Sennheiser,0.76,4.4,True
+PROD_001295,OnePlus OnePlus Nord 4 64GB White,Electronics,Smartphones,OnePlus,0.24,3.7,False
+PROD_001245,Apple iPhone 16 Plus 64GB White,Electronics,Smartphones,Apple,0.15,3.7,Yes
+PROD_001359,Nothing Phone (2a) Plus 256GB Blue,Electronics,Smartphones,Nothing,0.22,3.5,True
+PROD_001286,OnePlus OnePlus 12R 128GB Black,Electronics,Smartphones,OnePlus,0.23,4.7,True
+PROD_001292,OnePlus OnePlus 12R 128GB Blue,Electronics,Smartphones,OnePlus,0.18,4.4,True
+PROD_001317,Xiaomi Poco F6 128GB Black,Electronics,Smartphones,Xiaomi,0.17,3.5,True
+PROD_001926,Fitbit Band Premium,Electronics,Smart Watch,Fitbit,0.07,3.8,True
+PROD_001256,Samsung Galaxy S24 128GB Blue,Electronics,Smartphones,Samsung,0.17,3.7,False
+PROD_001355,Nothing Phone (2a) Plus 128GB White,Electronics,Smartphones,Nothing,0.17,4.6,False
+PROD_001362,iQOO iQOO 12 256GB Black,Electronics,Smartphones,iQOO,0.17,4.1,True
+PROD_001344,Nothing Phone (2a) 64GB Black,Electronics,Smartphones,Nothing,0.19,3.3,True
+PROD_001290,OnePlus OnePlus 12R 256GB White,Electronics,Smartphones,OnePlus,0.19,3.7,True
+PROD_001358,Nothing Phone (2a) Plus 128GB Blue,Electronics,Smartphones,Nothing,0.15,3.8,True
+PROD_001281,OnePlus OnePlus 12 64GB Blue,Electronics,Smartphones,OnePlus,0.2,3.4,True
+PROD_001703,Lenovo iPad 4GB RAM Black,Electronics,Tablets,Lenovo,0.6,4.4,True
+PROD_001332,Realme Realme GT 6 128GB White,Electronics,Smartphones,Realme,0.18,3.5,False
+PROD_001777,Sony TWS Premium,Electronics,Audio,Sony,0.42,3.5,False
+PROD_001815,OnePlus Headphones Premium,Electronics,Audio,OnePlus,0.55,4.7,True
+PROD_001823,OnePlus TWS Premium,Electronics,Audio,OnePlus,0.26,3.0,Yes
+PROD_001306,Xiaomi Mi 14 64GB Blue,Electronics,Smartphones,Xiaomi,0.16,4.0,True
+PROD_001265,Samsung Galaxy S24+ 64GB Gold,Electronics,Smartphones,Samsung,0.25,4.4,True
+PROD_001253,Samsung Galaxy S24 128GB White,Electronics,Smartphones,Samsung,0.18,4.0,True
+PROD_001365,iQOO iQOO 12 256GB White,Electronics,Smartphones,iQOO,0.2,3.5,True
+PROD_001354,Nothing Phone (2a) Plus 64GB White,Electronics,Smartphones,Nothing,0.17,4.3,True
+PROD_001342,Realme Realme P1 64GB Blue,Electronics,Smartphones,Realme,0.16,4.4,True
+PROD_001351,Nothing Phone (2a) 128GB Blue,Electronics,Smartphones,Nothing,0.23,3.8,True
+PROD_001268,Samsung Galaxy S24 Ultra 64GB White,Electronics,Smartphones,Samsung,0.15,3.8,True
+PROD_001276,Samsung Galaxy A55 128GB White,Electronics,Smartphones,Samsung,0.16,3.9,True
+PROD_001289,OnePlus OnePlus 12R 128GB White,Electronics,Smartphones,OnePlus,0.22,4.7,True
+PROD_001261,Samsung Galaxy S24+ 64GB White,Electronics,Smartphones,Samsung,0.25,3.3,True
+PROD_001374,iQOO iQOO Neo 9 64GB Blue,Electronics,Smartphones,iQOO,0.2,3.2,True
+PROD_001331,Realme Realme GT 6 64GB White,Electronics,Smartphones,Realme,0.22,3.5,True
+PROD_001369,iQOO iQOO Neo 9 128GB Black,Electronics,Smartphones,iQOO,0.24,4.6,False
+PROD_001310,Xiaomi Redmi Note 13 256GB Black,Electronics,Smartphones,Xiaomi,0.22,4.5,False
+PROD_001236,Apple iPhone 16 256GB Black,Electronics,Smartphones,Apple,0.19,3.6,True
+PROD_001352,Nothing Phone (2a) Plus 64GB Black,Electronics,Smartphones,Nothing,0.21,4.1,True
+PROD_001267,Samsung Galaxy S24 Ultra 128GB Black,Electronics,Smartphones,Samsung,0.22,3.7,True
+PROD_001789,Boat Neckband Premium,Electronics,Audio,Boat,0.55,4.5,True
+PROD_001976,Fire-Boltt Fitness Band Deluxe,Electronics,Smart Watch,Fire-Boltt,0.08,4.6,True
+PROD_001941,Garmin Tracker Deluxe,Electronics,Smart Watch,Garmin,0.07,4.5,True
+PROD_001553,Lenovo ThinkPad 8GB RAM Silver,Electronics,Laptops,Lenovo,2.62,3.8,True
+PROD_001224,Apple iPhone 15 Pro Max 128GB White,Electronics,Smartphones,Apple,0.24,3.9,True
+PROD_001336,Realme Realme GT 6 128GB Gold,Electronics,Smartphones,Realme,0.24,3.6,True
+PROD_001309,Xiaomi Redmi Note 13 128GB Black,Electronics,Smartphones,Xiaomi,0.17,3.7,True
+PROD_001367,iQOO iQOO 12 128GB Blue,Electronics,Smartphones,iQOO,0.21,4.0,True
+PROD_001302,Xiaomi Mi 14 128GB Black,Electronics,Smartphones,Xiaomi,0.21,3.2,True
+PROD_001247,Apple iPhone 16 Plus 256GB White,Electronics,Smartphones,Apple,0.17,3.4,1
+PROD_001264,Samsung Galaxy S24+ 128GB Blue,Electronics,Smartphones,Samsung,0.17,3.8,True
+PROD_001931,Fitbit Fitness Band,Electronics,Smart Watch,Fitbit,0.03,4.6,False
+PROD_001263,Samsung Galaxy S24+ 64GB Blue,Electronics,Smartphones,Samsung,0.17,3.5,True
+PROD_001811,OnePlus Earbuds,Electronics,Audio,OnePlus,0.41,3.6,True
+PROD_001279,OnePlus OnePlus 12 64GB White,Electronics,Smartphones,OnePlus,0.21,3.9,True
+PROD_001333,Realme Realme GT 6 64GB Blue,Electronics,Smartphones,Realme,0.19,3.9,True
+PROD_001275,Samsung Galaxy A55 64GB White,Electronics,Smartphones,Samsung,0.18,4.6,True
+PROD_001239,Apple iPhone 16 64GB Blue,Electronics,Smartphones,Apple,0.2,4.2,True
+PROD_001964,Fire-Boltt Watch Deluxe,Electronics,Smart Watch,Fire-Boltt,0.04,3.1,False
+PROD_001280,OnePlus OnePlus 12 128GB White,Electronics,Smartphones,OnePlus,0.21,3.3,True
+PROD_001363,iQOO iQOO 12 64GB White,Electronics,Smartphones,iQOO,0.2,3.9,Yes
+PROD_001819,OnePlus Neckband,Electronics,Audio,OnePlus,0.77,3.8,True
+PROD_001334,Realme Realme GT 6 128GB Blue,Electronics,Smartphones,Realme,0.21,3.3,True
+PROD_001228,Apple iPhone 15 Pro 64GB Black,Electronics,Smartphones,Apple,0.15,4.3,False
+PROD_001893,Samsung Sports Watch,Electronics,Smart Watch,Samsung,0.05,3.3,False
+PROD_001349,Nothing Phone (2a) 256GB White,Electronics,Smartphones,Nothing,0.17,3.7,True
+PROD_001857,Audio-Technica Gaming Headset Premium,Electronics,Audio,Audio-Technica,0.57,3.1,True
+PROD_001340,Realme Realme P1 64GB White,Electronics,Smartphones,Realme,0.24,3.5,True
+PROD_001231,Apple iPhone 15 Pro 128GB White,Electronics,Smartphones,Apple,0.25,4.0,True
+PROD_001244,Apple iPhone 16 Plus 256GB Black,Electronics,Smartphones,Apple,0.15,4.5,True
+PROD_001269,Samsung Galaxy S24 Ultra 128GB White,Electronics,Smartphones,Samsung,0.23,3.7,True
+PROD_001307,Xiaomi Mi 14 128GB Blue,Electronics,Smartphones,Xiaomi,0.25,4.0,True
+PROD_001544,Dell Aspire 4GB RAM Silver,Electronics,Laptops,Dell,2.48,3.7,Yes
+PROD_001278,OnePlus OnePlus 12 128GB Black,Electronics,Smartphones,OnePlus,0.16,4.2,True
+PROD_001304,Xiaomi Mi 14 64GB White,Electronics,Smartphones,Xiaomi,0.22,4.3,True
+PROD_001325,Realme Realme 12 128GB Black,Electronics,Smartphones,Realme,0.19,4.4,1
+PROD_001773,Sony Bluetooth Speaker Premium,Electronics,Audio,Sony,0.22,3.7,True
+PROD_001813,OnePlus Earbuds Deluxe,Electronics,Audio,OnePlus,0.47,4.3,Yes
+PROD_001241,Apple iPhone 16 64GB Gold,Electronics,Smartphones,Apple,0.16,3.3,True
+PROD_001242,Apple iPhone 16 Plus 64GB Black,Electronics,Smartphones,Apple,0.18,3.4,TRUE
+PROD_001360,iQOO iQOO 12 64GB Black,Electronics,Smartphones,iQOO,0.21,4.4,True
+PROD_001320,Xiaomi Poco F6 128GB White,Electronics,Smartphones,Xiaomi,0.15,4.7,False
+PROD_001222,Apple iPhone 15 Pro Max 256GB Black,Electronics,Smartphones,Apple,0.17,3.4,True
+PROD_001240,Apple iPhone 16 128GB Blue,Electronics,Smartphones,Apple,0.24,4.6,True
+PROD_001842,Sennheiser Gaming Headset Premium,Electronics,Audio,Sennheiser,0.57,4.8,True
+PROD_001220,Apple iPhone 15 Pro Max 64GB Black,Electronics,Smartphones,Apple,0.2,4.5,True
+PROD_001519,HP ThinkPad 4GB RAM Silver,Electronics,Laptops,HP,2.09,3.0,1
+PROD_001303,Xiaomi Mi 14 256GB Black,Electronics,Smartphones,Xiaomi,0.21,4.1,True
+PROD_001366,iQOO iQOO 12 64GB Blue,Electronics,Smartphones,iQOO,0.24,3.7,False
+PROD_001233,Apple iPhone 15 Pro 128GB Blue,Electronics,Smartphones,Apple,0.18,3.8,False
+PROD_001373,iQOO iQOO Neo 9 256GB White,Electronics,Smartphones,iQOO,0.25,3.2,True
+PROD_001315,Xiaomi Redmi Note 13 256GB Blue,Electronics,Smartphones,Xiaomi,0.21,3.4,True
+PROD_001259,Samsung Galaxy S24+ 128GB Black,Electronics,Smartphones,Samsung,0.22,3.5,True
+PROD_001372,iQOO iQOO Neo 9 128GB White,Electronics,Smartphones,iQOO,0.25,4.6,Yes
+PROD_001327,Realme Realme 12 128GB White,Electronics,Smartphones,Realme,0.24,4.4,True
+PROD_001227,Apple iPhone 15 Pro Max 128GB Blue,Electronics,Smartphones,Apple,0.16,3.9,True
+PROD_001361,iQOO iQOO 12 128GB Black,Electronics,Smartphones,iQOO,0.24,4.2,True
+PROD_001232,Apple iPhone 15 Pro 64GB Blue,Electronics,Smartphones,Apple,0.25,3.4,True
+PROD_001257,Samsung Galaxy S24 256GB Blue,Electronics,Smartphones,Samsung,0.19,4.1,False
+PROD_001226,Apple iPhone 15 Pro Max 64GB Blue,Electronics,Smartphones,Apple,0.17,3.3,True
+PROD_001318,Xiaomi Poco F6 256GB Black,Electronics,Smartphones,Xiaomi,0.24,4.1,True
+PROD_001623,Apple Ultrabook 4GB RAM Silver,Electronics,Laptops,Apple,2.18,3.5,True
+PROD_001258,Samsung Galaxy S24+ 64GB Black,Electronics,Smartphones,Samsung,0.16,4.2,True
+PROD_001314,Xiaomi Redmi Note 13 128GB Blue,Electronics,Smartphones,Xiaomi,0.21,3.7,0
+PROD_001229,Apple iPhone 15 Pro 128GB Black,Electronics,Smartphones,Apple,0.2,3.9,True
+PROD_001646,MSI Ultrabook 4GB RAM Black,Electronics,Laptops,MSI,2.76,3.8,True
+PROD_001375,iQOO iQOO Neo 9 128GB Blue,Electronics,Smartphones,iQOO,0.2,4.7,TRUE
+PROD_001718,Xiaomi iPad 4GB RAM Silver,Electronics,Tablets,Xiaomi,0.62,3.7,Yes
+PROD_001991,Samsung Fire Stick Premium,Electronics,TV & Entertainment,Samsung,28.9,3.6,True
+PROD_001223,Apple iPhone 15 Pro Max 64GB White,Electronics,Smartphones,Apple,0.18,4.7,True
+PROD_001860,Skullcandy Earbuds Premium,Electronics,Audio,Skullcandy,0.3,3.8,True
+PROD_001235,Apple iPhone 16 128GB Black,Electronics,Smartphones,Apple,0.16,4.5,Yes
+PROD_001726,Xiaomi Pad 4GB RAM Silver,Electronics,Tablets,Xiaomi,0.34,3.2,True
+PROD_001337,Realme Realme P1 64GB Black,Electronics,Smartphones,Realme,0.23,4.2,True
+PROD_001616,Apple Aspire 4GB RAM Black,Electronics,Laptops,Apple,1.74,3.7,True
+PROD_001230,Apple iPhone 15 Pro 64GB White,Electronics,Smartphones,Apple,0.24,3.7,1
+PROD_001249,Apple iPhone 16 Plus 128GB Blue,Electronics,Smartphones,Apple,0.22,4.5,True
+PROD_001321,Xiaomi Poco F6 256GB White,Electronics,Smartphones,Xiaomi,0.23,3.9,True
+PROD_001329,Realme Realme GT 6 64GB Black,Electronics,Smartphones,Realme,0.19,4.0,True
+PROD_001443,OnePlus OnePlus Nord 5 64GB Blue,Electronics,Smartphones,OnePlus,0.19,4.0,True
+PROD_001508,iQOO iQOO 13 256GB White,Electronics,Smartphones,iQOO,0.22,3.3,True
+PROD_001490,Nothing Phone (3) 128GB Black,Electronics,Smartphones,Nothing,0.24,4.0,True
+PROD_001450,Xiaomi Mi 15 64GB Blue,Electronics,Smartphones,Xiaomi,0.17,3.4,False
+PROD_001638,MSI VivoBook 8GB RAM Black,Electronics,Laptops,MSI,1.84,3.6,False
+PROD_001483,Realme Realme GT 7 256GB White,Electronics,Smartphones,Realme,0.22,4.5,True
+PROD_001485,Realme Realme P2 128GB Black,Electronics,Smartphones,Realme,0.17,3.5,True
+PROD_001438,OnePlus OnePlus Nord 5 64GB Black,Electronics,Smartphones,OnePlus,0.23,4.2,False
+PROD_001473,Realme Realme 13 128GB White,Electronics,Smartphones,Realme,0.18,3.5,True
+PROD_001494,Nothing Phone (3) 256GB White,Electronics,Smartphones,Nothing,0.16,4.0,1
+PROD_001448,Xiaomi Mi 15 64GB White,Electronics,Smartphones,Xiaomi,0.17,3.7,True
+PROD_001456,Xiaomi Redmi Note 14 256GB Black,Electronics,Smartphones,Xiaomi,0.21,4.5,True
+PROD_001511,iQOO iQOO Neo 10 64GB Black,Electronics,Smartphones,iQOO,0.22,4.6,True
+PROD_001461,Xiaomi Redmi Note 14 256GB Blue,Electronics,Smartphones,Xiaomi,0.19,3.8,True
+PROD_001903,Xiaomi Tracker,Electronics,Smart Watch,Xiaomi,0.04,3.9,True
+PROD_001446,Xiaomi Mi 15 64GB Black,Electronics,Smartphones,Xiaomi,0.22,4.3,True
+PROD_001517,iQOO iQOO Neo 10 128GB Blue,Electronics,Smartphones,iQOO,0.17,4.3,True
+PROD_001886,Samsung Watch,Electronics,Smart Watch,Samsung,0.05,3.0,True
+PROD_001460,Xiaomi Redmi Note 14 128GB Blue,Electronics,Smartphones,Xiaomi,0.19,3.9,True
+PROD_001424,OnePlus OnePlus 13 256GB Black,Electronics,Smartphones,OnePlus,0.19,4.7,True
+PROD_001495,Nothing Phone (2b) 64GB Black,Electronics,Smartphones,Nothing,0.21,3.3,True
+PROD_001396,Apple iPhone 16 Plus 64GB White,Electronics,Smartphones,Apple,0.19,3.4,True
+PROD_001880,Apple Tracker Premium,Electronics,Smart Watch,Apple,0.05,3.1,True
+PROD_001593,Acer Pavilion 4GB RAM Black,Electronics,Laptops,Acer,1.66,4.6,True
+PROD_001476,Realme Realme 13 128GB Blue,Electronics,Smartphones,Realme,0.21,3.5,True
+PROD_001474,Realme Realme 13 256GB White,Electronics,Smartphones,Realme,0.2,4.1,True
+PROD_001423,OnePlus OnePlus 13 128GB Black,Electronics,Smartphones,OnePlus,0.16,4.3,True
+PROD_001437,OnePlus OnePlus 13R 64GB Gold,Electronics,Smartphones,OnePlus,0.2,3.6,True
+PROD_001818,OnePlus Bluetooth Speaker Deluxe,Electronics,Audio,OnePlus,0.66,4.4,True
+PROD_001439,OnePlus OnePlus Nord 5 128GB Black,Electronics,Smartphones,OnePlus,0.17,4.6,True
+PROD_001445,OnePlus OnePlus Nord 5 256GB Blue,Electronics,Smartphones,OnePlus,0.19,3.8,True
+PROD_001501,Nothing Phone (2b) 128GB Blue,Electronics,Smartphones,Nothing,0.22,4.3,True
+PROD_001974,Fire-Boltt Fitness Band,Electronics,Smart Watch,Fire-Boltt,0.04,4.2,True
+PROD_001518,iQOO iQOO Neo 10 64GB Gold,Electronics,Smartphones,iQOO,0.2,3.6,True
+PROD_001502,Nothing Phone (2b) 256GB Blue,Electronics,Smartphones,Nothing,0.19,4.7,True
+PROD_001435,OnePlus OnePlus 13R 64GB Blue,Electronics,Smartphones,OnePlus,0.21,3.4,False
+PROD_001419,Samsung Galaxy A56 256GB Black,Electronics,Smartphones,Samsung,0.23,4.0,True
+PROD_001470,Realme Realme 13 64GB Black,Electronics,Smartphones,Realme,0.19,4.2,True
+PROD_001451,Xiaomi Mi 15 128GB Blue,Electronics,Smartphones,Xiaomi,0.25,4.5,True
+PROD_001434,OnePlus OnePlus 13R 256GB White,Electronics,Smartphones,OnePlus,0.16,3.5,False
+PROD_001426,OnePlus OnePlus 13 128GB White,Electronics,Smartphones,OnePlus,0.17,4.3,False
+PROD_001478,Realme Realme GT 7 64GB Black,Electronics,Smartphones,Realme,0.21,4.0,True
+PROD_001606,Acer Ultrabook 8GB RAM Silver,Electronics,Laptops,Acer,1.47,4.1,True
+PROD_001431,OnePlus OnePlus 13R 128GB Black,Electronics,Smartphones,OnePlus,0.18,4.3,True
+PROD_001405,Samsung Galaxy S25 128GB White,Electronics,Smartphones,Samsung,0.17,4.4,True
+PROD_001379,Apple iPhone 16 128GB White,Electronics,Smartphones,Apple,0.23,4.1,True
+PROD_001453,Xiaomi Mi 15 64GB Gold,Electronics,Smartphones,Xiaomi,0.24,3.3,True
+PROD_001416,Samsung Galaxy S25 Ultra 256GB White,Electronics,Smartphones,Samsung,0.18,3.3,True
+PROD_001406,Samsung Galaxy S25+ 64GB Black,Electronics,Smartphones,Samsung,0.24,3.7,True
+PROD_001500,Nothing Phone (2b) 64GB Blue,Electronics,Smartphones,Nothing,0.21,4.3,True
+PROD_001459,Xiaomi Redmi Note 14 64GB Blue,Electronics,Smartphones,Xiaomi,0.16,4.3,True
+PROD_001498,Nothing Phone (2b) 64GB White,Electronics,Smartphones,Nothing,0.19,3.6,False
+PROD_001414,Samsung Galaxy S25 Ultra 64GB White,Electronics,Smartphones,Samsung,0.18,3.6,True
+PROD_001440,OnePlus OnePlus Nord 5 256GB Black,Electronics,Smartphones,OnePlus,0.2,4.0,True
+PROD_001452,Xiaomi Mi 15 256GB Blue,Electronics,Smartphones,Xiaomi,0.16,3.7,True
+PROD_001472,Realme Realme 13 64GB White,Electronics,Smartphones,Realme,0.19,3.9,False
+PROD_001466,Xiaomi Poco F7 128GB White,Electronics,Smartphones,Xiaomi,0.2,3.3,True
+PROD_001716,Lenovo Slate 8GB RAM Silver,Electronics,Tablets,Lenovo,0.5,3.7,True
+PROD_001411,Samsung Galaxy S25+ 256GB White,Electronics,Smartphones,Samsung,0.19,4.4,True
+PROD_001471,Realme Realme 13 128GB Black,Electronics,Smartphones,Realme,0.17,3.2,True
+PROD_001432,OnePlus OnePlus 13R 64GB White,Electronics,Smartphones,OnePlus,0.16,3.8,True
+PROD_001883,Apple Fitness Band,Electronics,Smart Watch,Apple,0.04,3.4,True
+PROD_001441,OnePlus OnePlus Nord 5 64GB White,Electronics,Smartphones,OnePlus,0.19,3.8,True
+PROD_001427,OnePlus OnePlus 13 256GB White,Electronics,Smartphones,OnePlus,0.2,4.6,True
+PROD_001762,JBL TWS,Electronics,Audio,JBL,0.47,4.5,False
+PROD_001380,Apple iPhone 16 256GB White,Electronics,Smartphones,Apple,0.18,3.8,True
+PROD_001417,Samsung Galaxy A56 64GB Black,Electronics,Smartphones,Samsung,0.25,3.6,True
+PROD_001484,Realme Realme P2 64GB Black,Electronics,Smartphones,Realme,0.15,3.8,True
+PROD_001468,Xiaomi Poco F7 128GB Blue,Electronics,Smartphones,Xiaomi,0.17,3.5,True
+PROD_001492,Nothing Phone (3) 64GB White,Electronics,Smartphones,Nothing,0.18,3.2,True
+PROD_001645,MSI Ultrabook 4GB RAM Silver,Electronics,Laptops,MSI,2.11,4.3,False
+PROD_001422,OnePlus OnePlus 13 64GB Black,Electronics,Smartphones,OnePlus,0.2,3.9,No
+PROD_001497,Nothing Phone (2b) 256GB Black,Electronics,Smartphones,Nothing,0.24,3.9,True
+PROD_001493,Nothing Phone (3) 128GB White,Electronics,Smartphones,Nothing,0.21,4.0,False
+PROD_001467,Xiaomi Poco F7 64GB Blue,Electronics,Smartphones,Xiaomi,0.2,4.0,True
+PROD_001391,Apple iPhone 16 Pro Max 128GB Blue,Electronics,Smartphones,Apple,0.17,4.6,1
+PROD_001714,Lenovo Slate 4GB RAM Silver,Electronics,Tablets,Lenovo,0.39,4.7,True
+PROD_001528,HP Aspire 4GB RAM Black,Electronics,Laptops,HP,1.61,4.5,False
+PROD_001436,OnePlus OnePlus 13R 128GB Blue,Electronics,Smartphones,OnePlus,0.25,4.1,True
+PROD_001653,Alienware Inspiron 8GB RAM Silver,Electronics,Laptops,Alienware,1.27,4.3,True
+PROD_001442,OnePlus OnePlus Nord 5 128GB White,Electronics,Smartphones,OnePlus,0.15,3.5,False
+PROD_001458,Xiaomi Redmi Note 14 128GB White,Electronics,Smartphones,Xiaomi,0.18,4.5,False
+PROD_001457,Xiaomi Redmi Note 14 64GB White,Electronics,Smartphones,Xiaomi,0.2,3.4,True
+PROD_001378,Apple iPhone 16 64GB White,Electronics,Smartphones,Apple,0.22,4.4,True
+PROD_001489,Nothing Phone (3) 64GB Black,Electronics,Smartphones,Nothing,0.18,4.1,True
+PROD_001514,iQOO iQOO Neo 10 64GB White,Electronics,Smartphones,iQOO,0.24,3.9,True
+PROD_001507,iQOO iQOO 13 128GB White,Electronics,Smartphones,iQOO,0.23,4.4,False
+PROD_001385,Apple iPhone 16 Pro Max 64GB Black,Electronics,Smartphones,Apple,0.21,3.2,False
+PROD_001401,Samsung Galaxy S25 64GB Black,Electronics,Smartphones,Samsung,0.23,4.6,True
+PROD_001455,Xiaomi Redmi Note 14 128GB Black,Electronics,Smartphones,Xiaomi,0.21,4.3,1
+PROD_001429,OnePlus OnePlus 13 128GB Blue,Electronics,Smartphones,OnePlus,0.21,4.2,True
+PROD_001463,Xiaomi Poco F7 128GB Black,Electronics,Smartphones,Xiaomi,0.22,4.1,True
+PROD_001462,Xiaomi Poco F7 64GB Black,Electronics,Smartphones,Xiaomi,0.22,3.6,True
+PROD_001421,Samsung Galaxy A56 128GB White,Electronics,Smartphones,Samsung,0.16,3.2,True
+PROD_001499,Nothing Phone (2b) 128GB White,Electronics,Smartphones,Nothing,0.17,3.9,True
+PROD_001430,OnePlus OnePlus 13R 64GB Black,Electronics,Smartphones,OnePlus,0.24,3.2,False
+PROD_001482,Realme Realme GT 7 128GB White,Electronics,Smartphones,Realme,0.2,3.7,True
+PROD_001420,Samsung Galaxy A56 64GB White,Electronics,Smartphones,Samsung,0.18,3.8,True
+PROD_001387,Apple iPhone 16 Pro Max 64GB White,Electronics,Smartphones,Apple,0.22,4.4,True
+PROD_001491,Nothing Phone (3) 256GB Black,Electronics,Smartphones,Nothing,0.21,3.4,True
+PROD_001449,Xiaomi Mi 15 128GB White,Electronics,Smartphones,Xiaomi,0.2,4.1,True
+PROD_001496,Nothing Phone (2b) 128GB Black,Electronics,Smartphones,Nothing,0.22,4.7,True
+PROD_001403,Samsung Galaxy S25 256GB Black,Electronics,Smartphones,Samsung,0.2,3.9,Yes
+PROD_001398,Apple iPhone 16 Plus 64GB Blue,Electronics,Smartphones,Apple,0.18,3.7,True
+PROD_001635,MSI VivoBook 4GB RAM Silver,Electronics,Laptops,MSI,1.9,4.1,True
+PROD_001402,Samsung Galaxy S25 128GB Black,Electronics,Smartphones,Samsung,0.2,3.8,True
+PROD_001384,Apple iPhone 16 Pro 128GB White,Electronics,Smartphones,Apple,0.16,4.6,True
+PROD_001937,Garmin Band Premium,Electronics,Smart Watch,Garmin,0.05,4.2,True
+PROD_001465,Xiaomi Poco F7 64GB White,Electronics,Smartphones,Xiaomi,0.16,3.5,False
+PROD_001407,Samsung Galaxy S25+ 128GB Black,Electronics,Smartphones,Samsung,0.18,3.3,True
+PROD_001771,Sony Headphones Deluxe,Electronics,Audio,Sony,0.79,3.5,True
+PROD_001487,Realme Realme P2 64GB White,Electronics,Smartphones,Realme,0.23,3.6,False
+PROD_001799,Realme Headphones Premium,Electronics,Audio,Realme,0.1,4.5,True
+PROD_001475,Realme Realme 13 64GB Blue,Electronics,Smartphones,Realme,0.21,4.0,True
+PROD_001868,Skullcandy Neckband Deluxe,Electronics,Audio,Skullcandy,0.4,4.2,0
+PROD_001376,Apple iPhone 16 64GB Black,Electronics,Smartphones,Apple,0.19,3.6,True
+PROD_001509,iQOO iQOO 13 64GB Blue,Electronics,Smartphones,iQOO,0.23,4.0,1
+PROD_001477,Realme Realme 13 256GB Blue,Electronics,Smartphones,Realme,0.2,4.3,True
+PROD_001410,Samsung Galaxy S25+ 128GB White,Electronics,Smartphones,Samsung,0.23,3.5,True
+PROD_001413,Samsung Galaxy S25 Ultra 128GB Black,Electronics,Smartphones,Samsung,0.17,4.4,True
+PROD_001408,Samsung Galaxy S25+ 256GB Black,Electronics,Smartphones,Samsung,0.21,3.7,True
+PROD_001480,Realme Realme GT 7 256GB Black,Electronics,Smartphones,Realme,0.18,4.0,True
+PROD_001565,Lenovo Gaming 8GB RAM Silver,Electronics,Laptops,Lenovo,1.38,3.4,True
+PROD_001395,Apple iPhone 16 Plus 256GB Black,Electronics,Smartphones,Apple,0.25,4.6,True
+PROD_001667,Alienware Gaming 4GB RAM Silver,Electronics,Laptops,Alienware,1.36,4.0,True
+PROD_001992,Samsung Chromecast,Electronics,TV & Entertainment,Samsung,30.54,4.5,Yes
+PROD_001425,OnePlus OnePlus 13 64GB White,Electronics,Smartphones,OnePlus,0.17,4.3,True
+PROD_001377,Apple iPhone 16 128GB Black,Electronics,Smartphones,Apple,0.25,3.7,1
+PROD_001388,Apple iPhone 16 Pro Max 128GB White,Electronics,Smartphones,Apple,0.2,3.9,True
+PROD_001866,Skullcandy Neckband,Electronics,Audio,Skullcandy,0.3,4.1,True
+PROD_001503,iQOO iQOO 13 64GB Black,Electronics,Smartphones,iQOO,0.22,4.1,True
+PROD_001481,Realme Realme GT 7 64GB White,Electronics,Smartphones,Realme,0.23,4.2,False
+PROD_001551,Lenovo ThinkPad 4GB RAM Silver,Electronics,Laptops,Lenovo,2.57,3.9,True
+PROD_001404,Samsung Galaxy S25 64GB White,Electronics,Smartphones,Samsung,0.19,3.7,True
+PROD_001526,HP VivoBook 4GB RAM Silver,Electronics,Laptops,HP,1.97,3.7,False
+PROD_001877,Apple Band,Electronics,Smart Watch,Apple,0.08,4.3,1
+PROD_001510,iQOO iQOO 13 128GB Blue,Electronics,Smartphones,iQOO,0.22,4.7,True
+PROD_001433,OnePlus OnePlus 13R 128GB White,Electronics,Smartphones,OnePlus,0.19,3.3,True
+PROD_001386,Apple iPhone 16 Pro Max 128GB Black,Electronics,Smartphones,Apple,0.16,3.2,True
+PROD_001412,Samsung Galaxy S25 Ultra 64GB Black,Electronics,Smartphones,Samsung,0.21,3.9,True
+PROD_001678,Apple Galaxy Tab 4GB RAM Black,Electronics,Tablets,Apple,0.53,4.1,True
+PROD_001479,Realme Realme GT 7 128GB Black,Electronics,Smartphones,Realme,0.2,4.1,True
+PROD_001740,Realme iPad 4GB RAM Black,Electronics,Tablets,Realme,0.48,3.1,False
+PROD_001390,Apple iPhone 16 Pro Max 64GB Blue,Electronics,Smartphones,Apple,0.21,3.5,False
+PROD_001469,Xiaomi Poco F7 64GB Gold,Electronics,Smartphones,Xiaomi,0.17,4.2,True
+PROD_001513,iQOO iQOO Neo 10 256GB Black,Electronics,Smartphones,iQOO,0.16,3.7,True
+PROD_001428,OnePlus OnePlus 13 64GB Blue,Electronics,Smartphones,OnePlus,0.24,3.3,True
+PROD_001681,Apple Tab M10 4GB RAM Black,Electronics,Tablets,Apple,0.36,3.8,True
+PROD_001869,Skullcandy TWS,Electronics,Audio,Skullcandy,0.46,3.4,True
+PROD_001415,Samsung Galaxy S25 Ultra 128GB White,Electronics,Smartphones,Samsung,0.16,3.4,True
+PROD_001586,ASUS Ultrabook 8GB RAM Silver,Electronics,Laptops,ASUS,1.8,4.6,True
+PROD_001444,OnePlus OnePlus Nord 5 128GB Blue,Electronics,Smartphones,OnePlus,0.2,3.8,False
+PROD_001394,Apple iPhone 16 Plus 128GB Black,Electronics,Smartphones,Apple,0.23,3.6,True
+PROD_001506,iQOO iQOO 13 64GB White,Electronics,Smartphones,iQOO,0.16,3.9,TRUE
+PROD_001504,iQOO iQOO 13 128GB Black,Electronics,Smartphones,iQOO,0.17,4.6,True
+PROD_001972,Fire-Boltt Sports Watch Premium,Electronics,Smart Watch,Fire-Boltt,0.04,4.5,True
+PROD_001393,Apple iPhone 16 Plus 64GB Black,Electronics,Smartphones,Apple,0.22,4.5,True
+PROD_001575,ASUS VivoBook 4GB RAM Silver,Electronics,Laptops,ASUS,2.3,4.1,True
+PROD_001515,iQOO iQOO Neo 10 128GB White,Electronics,Smartphones,iQOO,0.21,4.7,True
+PROD_001464,Xiaomi Poco F7 256GB Black,Electronics,Smartphones,Xiaomi,0.21,4.0,1
+PROD_001383,Apple iPhone 16 Pro 64GB White,Electronics,Smartphones,Apple,0.23,3.5,True
+PROD_001779,Sony Gaming Headset Premium,Electronics,Audio,Sony,0.27,4.5,True
+PROD_001381,Apple iPhone 16 Pro 64GB Black,Electronics,Smartphones,Apple,0.16,4.0,True
+PROD_001454,Xiaomi Redmi Note 14 64GB Black,Electronics,Smartphones,Xiaomi,0.19,4.5,True
+PROD_001516,iQOO iQOO Neo 10 64GB Blue,Electronics,Smartphones,iQOO,0.2,4.7,True
+PROD_001389,Apple iPhone 16 Pro Max 256GB White,Electronics,Smartphones,Apple,0.2,4.3,True
+PROD_001488,Realme Realme P2 128GB White,Electronics,Smartphones,Realme,0.18,4.1,1
+PROD_001418,Samsung Galaxy A56 128GB Black,Electronics,Smartphones,Samsung,0.16,3.2,False
+PROD_001447,Xiaomi Mi 15 128GB Black,Electronics,Smartphones,Xiaomi,0.23,4.3,True
+PROD_001633,MSI Pavilion 4GB RAM Silver,Electronics,Laptops,MSI,2.62,3.5,False
+PROD_001382,Apple iPhone 16 Pro 128GB Black,Electronics,Smartphones,Apple,0.22,4.2,True
+PROD_001543,Dell VivoBook 4GB RAM Silver,Electronics,Laptops,Dell,2.05,3.7,True
+PROD_001392,Apple iPhone 16 Pro Max 256GB Blue,Electronics,Smartphones,Apple,0.21,3.6,True
+PROD_001399,Apple iPhone 16 Plus 128GB Blue,Electronics,Smartphones,Apple,0.19,3.8,True
+PROD_001400,Apple iPhone 16 Plus 256GB Blue,Electronics,Smartphones,Apple,0.2,3.4,True
+PROD_001397,Apple iPhone 16 Plus 128GB White,Electronics,Smartphones,Apple,0.25,4.6,True
+PROD_001791,Boat TWS,Electronics,Audio,Boat,0.07,3.8,False
+PROD_001512,iQOO iQOO Neo 10 128GB Black,Electronics,Smartphones,iQOO,0.16,3.7,False
+PROD_001486,Realme Realme P2 256GB Black,Electronics,Smartphones,Realme,0.18,4.5,True
+PROD_001409,Samsung Galaxy S25+ 64GB White,Electronics,Smartphones,Samsung,0.19,3.6,True
+PROD_001505,iQOO iQOO 13 256GB Black,Electronics,Smartphones,iQOO,0.15,3.5,True
